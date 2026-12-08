@@ -1,0 +1,31 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Builds
+dist/
+build/
+_site/
+
+# Large media (use Git LFS instead)
+*.psd
+*.ai
+*.afdesign
+*.afphoto
+*.afpub
+*.mov
+*.mp4
+*.wav
+*.aiff

@@ -1,0 +1,152 @@
+/* Filmix UI Kit — tokens y componentes
+   MIT · Filmix
+   https://github.com/TU-USUARIO/filmix */
+
+:root {
+  --fx-font: ui-monospace, "Cascadia Mono", "JetBrains Mono", Consolas, monospace;
+  --fx-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --fx-bg: #0a0c09;
+  --fx-panel: #121610;
+  --fx-panel-2: #171c14;
+  --fx-ink: #e9eee2;
+  --fx-muted: #87917e;
+  --fx-line: #283022;
+  --fx-accent: #c6f24e;
+  --fx-accent-ink: #101403;
+  --fx-warn: #ffb055;
+  --fx-info: #7dd3fc;
+  --fx-radius: 2px;
+  --fx-space: 1rem;
+}
+
+html[data-theme="light"] {
+  --fx-bg: #f2efe4;
+  --fx-panel: #fffdf4;
+  --fx-panel-2: #f7f3e7;
+  --fx-ink: #141810;
+  --fx-muted: #626a5a;
+  --fx-line: #cfc9b7;
+  --fx-accent: #4e7200;
+  --fx-accent-ink: #fffdf4;
+  --fx-warn: #9a4b00;
+  --fx-info: #075985;
+}
+
+@media (prefers-color-scheme: light) {
+  html:not([data-theme]) {
+    --fx-bg: #f2efe4;
+    --fx-panel: #fffdf4;
+    --fx-panel-2: #f7f3e7;
+    --fx-ink: #141810;
+    --fx-muted: #626a5a;
+    --fx-line: #cfc9b7;
+    --fx-accent: #4e7200;
+    --fx-accent-ink: #fffdf4;
+    --fx-warn: #9a4b00;
+    --fx-info: #075985;
+  }
+}
+
+.fx-scope,
+fx-card,
+fx-badge {
+  box-sizing: border-box;
+}
+
+fx-card,
+.fx-card {
+  display: block;
+  border: 1px solid var(--fx-line);
+  border-radius: var(--fx-radius);
+  background: var(--fx-panel);
+  padding: 1rem;
+  color: var(--fx-ink);
+  font-family: var(--fx-sans);
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+
+fx-card:hover,
+.fx-card:hover {
+  border-color: var(--fx-accent);
+  transform: translateY(-2px);
+}
+
+fx-badge,
+.fx-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid var(--fx-line);
+  border-radius: var(--fx-radius);
+  padding: 0.1rem 0.4rem;
+  font-family: var(--fx-font);
+  font-size: 0.62rem;
+  line-height: 1.6;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fx-muted);
+  background: transparent;
+  vertical-align: middle;
+}
+
+fx-badge[data-tone="accent"],
+.fx-badge[data-tone="accent"] {
+  border-color: var(--fx-accent);
+  background: var(--fx-accent);
+  color: var(--fx-accent-ink);
+}
+
+fx-badge[data-tone="warn"],
+.fx-badge[data-tone="warn"] {
+  border-color: var(--fx-warn);
+  color: var(--fx-warn);
+}
+
+fx-badge[data-tone="info"],
+.fx-badge[data-tone="info"] {
+  border-color: var(--fx-info);
+  color: var(--fx-info);
+}
+
+.fx-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.5rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--fx-line);
+  border-radius: var(--fx-radius);
+  background: transparent;
+  color: var(--fx-ink);
+  font-family: var(--fx-font);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.fx-button:hover {
+  border-color: var(--fx-accent);
+  color: var(--fx-accent);
+}
+
+.fx-button[data-variant="solid"] {
+  background: var(--fx-accent);
+  border-color: var(--fx-accent);
+  color: var(--fx-accent-ink);
+}
+
+.fx-stack {
+  display: grid;
+  gap: var(--fx-space);
+}
+
+.fx-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.fx-muted { color: var(--fx-muted); }

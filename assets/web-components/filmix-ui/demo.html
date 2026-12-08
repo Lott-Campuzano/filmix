@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filmix UI Kit — demo</title>
+  <link rel="stylesheet" href="filmix-ui.css">
+  <script src="filmix-ui.js" defer></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 2rem;
+      background: var(--fx-bg);
+      color: var(--fx-ink);
+      font-family: var(--fx-sans);
+      transition: background 160ms ease, color 160ms ease;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-family: var(--fx-font); font-size: 1.4rem; letter-spacing: -0.02em; }
+    .demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+    .demo-card h3 { margin: 0.4rem 0 0.3rem; font-size: 1.1rem; }
+    .demo-card p { margin: 0; color: var(--fx-muted); font-size: 0.86rem; }
+    .toolbar { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 1rem 0 1.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>&lt;/&gt; Filmix UI Kit</h1>
+    <p class="fx-muted">Tokens + <code>&lt;fx-badge&gt;</code> + <code>&lt;fx-card&gt;</code>. Cambia el tema para ver los tokens.</p>
+
+    <div class="toolbar">
+      <button class="fx-button" type="button" data-theme-set="light">Día</button>
+      <button class="fx-button" type="button" data-theme-set="dark">Noche</button>
+      <button class="fx-button" type="button" data-theme-set="auto">Auto</button>
+    </div>
+
+    <div class="demo-grid">
+      <fx-card class="demo-card">
+        <fx-badge tone="accent">CC0</fx-badge>
+        <h3>Neon Drift</h3>
+        <p>Receta de bajo para Vital. Synthwave, 90 BPM.</p>
+      </fx-card>
+      <fx-card class="demo-card">
+        <fx-badge tone="info">MIT</fx-badge>
+        <h3>Filmix UI Kit</h3>
+        <p>Tokens y componentes sin build.</p>
+      </fx-card>
+      <fx-card class="demo-card">
+        <fx-badge tone="warn">Revisión</fx-badge>
+        <h3>Zine Grid</h3>
+        <p>Checklist de impresión para un fanzine A5.</p>
+      </fx-card>
+    </div>
+  </main>
+
+  <script>
+    document.querySelectorAll("[data-theme-set]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var value = button.getAttribute("data-theme-set");
+        if (value === "auto") {
+          document.documentElement.removeAttribute("data-theme");
+        } else {
+          document.documentElement.setAttribute("data-theme", value);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

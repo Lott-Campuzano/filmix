@@ -1,0 +1,64 @@
+{
+  "format": "filmix-vital-recipe",
+  "formatVersion": 1,
+  "name": "Neon Drift",
+  "author": "Filmix",
+  "created": "2026-12-07",
+  "license": "CC0-1.0",
+  "tags": ["bass", "synthwave", "starter"],
+  "tempoHint": 90,
+  "signal": {
+    "osc1": {
+      "wave": "saw",
+      "unison": 3,
+      "detune": 0.08,
+      "octave": 0,
+      "gain": 0.55,
+      "pan": 0
+    },
+    "osc2": {
+      "wave": "square",
+      "unison": 1,
+      "detune": 0,
+      "octave": -1,
+      "gain": 0.22,
+      "pan": 0
+    },
+    "sub": {
+      "wave": "sine",
+      "octave": 0,
+      "gain": 0.35
+    },
+    "noise": {
+      "gain": 0
+    }
+  },
+  "filter": {
+    "type": "lowpass24",
+    "cutoffHz": 420,
+    "resonance": 0.18,
+    "drive": 0.05,
+    "keytrack": 0.25
+  },
+  "envelopes": {
+    "amp": { "attack": 0.005, "decay": 0.2, "sustain": 0.8, "release": 0.35 },
+    "filter": { "attack": 0.01, "decay": 0.28, "sustain": 0.35, "release": 0.4 }
+  },
+  "lfos": [
+    { "name": "slow-drift", "shape": "sine", "rateHz": 0.12, "amount": 0.06, "target": "filter.cutoff" }
+  ],
+  "effects": [
+    { "type": "chorus", "rateHz": 0.18, "depth": 0.22, "mix": 0.18 },
+    { "type": "delay", "time": "1/8", "feedback": 0.22, "mix": 0.12, "lowpassHz": 4000 },
+    { "type": "reverb", "size": "small", "mix": 0.1 }
+  ],
+  "macros": {
+    "1": { "name": "OPEN", "target": "filter.cutoffHz", "min": 420, "max": 1400 },
+    "2": { "name": "SPACE", "target": "effects.delay.mix", "min": 0.12, "max": 0.3 }
+  },
+  "notes": [
+    "Construir a mano en Vital; no es un preset nativo .vital.",
+    "High-pass a 28-32 Hz si el kick ocupa el sub.",
+    "Para una versión más oscura: cutoff 300 Hz y resonancia 0.24."
+  ]
+}

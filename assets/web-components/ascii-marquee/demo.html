@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ASCII Marquee — demo</title>
+  <script src="ascii-marquee.js" defer></script>
+  <style>
+    :root {
+      --fx-line: #283022;
+      --fx-ink: #e9eee2;
+      --fx-marquee-bg: #0a0c09;
+      color-scheme: dark;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      gap: 1.5rem;
+      background: #0a0c09;
+      color: #e9eee2;
+      font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+      padding: 2rem;
+    }
+    main { width: min(760px, 100%); }
+    h1 { font-size: 1.2rem; letter-spacing: -0.02em; }
+    p { color: #87917e; font-size: 0.82rem; }
+    fx-ascii-marquee { border: 1px solid #283022; }
+    button {
+      border: 1px solid #3d4a32;
+      background: transparent;
+      color: #e9eee2;
+      padding: 0.5rem 0.7rem;
+      font: inherit;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    button:hover { border-color: #c6f24e; color: #c6f24e; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>&lt;fx-ascii-marquee&gt;</h1>
+    <p>Pasa el ratón para pausar. Usa los botones o la API para controlarlo.</p>
+
+    <fx-ascii-marquee id="demo" speed="24" label="Especialidades de Filmix">
+      <span>VITAL PRESETS</span><span>◆</span>
+      <span>AFFINITY ASSETS</span><span>◆</span>
+      <span>DAVINCI RESOLVE</span><span>◆</span>
+      <span>WEB COMPONENTS</span><span>◆</span>
+      <span>CC0 / MIT</span><span>◆</span>
+      <span>SOLO EL OWNER PUBLICA</span><span>◆</span>
+    </fx-ascii-marquee>
+
+    <p style="margin-top:1rem">
+      <button type="button" id="toggle">Pausar</button>
+      <button type="button" id="slow">Más lento</button>
+      <button type="button" id="fast">Más rápido</button>
+    </p>
+  </main>
+
+  <script>
+    var marquee = document.getElementById("demo");
+    var toggle = document.getElementById("toggle");
+
+    toggle.addEventListener("click", function () {
+      marquee.toggle();
+      toggle.textContent = marquee.hasAttribute("paused") ? "Reanudar" : "Pausar";
+    });
+
+    document.getElementById("slow").addEventListener("click", function () {
+      marquee.speed = Math.min(60, marquee.speed + 6);
+    });
+
+    document.getElementById("fast").addEventListener("click", function () {
+      marquee.speed = Math.max(6, marquee.speed - 6);
+    });
+  </script>
+</body>
+</html>

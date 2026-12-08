@@ -1,0 +1,22 @@
+{
+  "name": "Paper & Ink",
+  "author": "Filmix",
+  "license": "CC0-1.0",
+  "created": "2026-12-05",
+  "colors": [
+    { "name": "Paper", "hex": "#F3EDE0", "role": "background" },
+    { "name": "Bone", "hex": "#E4D9C3", "role": "surface" },
+    { "name": "Clay", "hex": "#C8A98A", "role": "line" },
+    { "name": "Rust", "hex": "#A4552F", "role": "accent" },
+    { "name": "Gold", "hex": "#C9973F", "role": "detail" },
+    { "name": "Moss", "hex": "#5F6B4A", "role": "accent-secondary" },
+    { "name": "Graphite", "hex": "#4A4F45", "role": "text-muted" },
+    { "name": "Ink", "hex": "#1D211C", "role": "text" }
+  ],
+  "combinations": [
+    ["Paper", "Ink", "Rust"],
+    ["Bone", "Ink", "Gold"],
+    ["Paper", "Graphite", "Moss"],
+    ["Ink", "Paper", "Clay"]
+  ]
+}

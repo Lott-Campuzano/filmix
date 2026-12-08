@@ -1,0 +1,47 @@
+/* Paper & Ink — Filmix
+   Paleta editorial CC0 1.0
+   https://github.com/TU-USUARIO/filmix */
+
+:root {
+  --pi-paper: #f3ede0;
+  --pi-bone: #e4d9c3;
+  --pi-clay: #c8a98a;
+  --pi-rust: #a4552f;
+  --pi-gold: #c9973f;
+  --pi-moss: #5f6b4a;
+  --pi-graphite: #4a4f45;
+  --pi-ink: #1d211c;
+
+  --pi-bg: var(--pi-paper);
+  --pi-surface: var(--pi-bone);
+  --pi-text: var(--pi-ink);
+  --pi-muted: var(--pi-graphite);
+  --pi-accent: var(--pi-rust);
+  --pi-line: color-mix(in srgb, var(--pi-clay) 70%, transparent);
+}
+
+.pi-page {
+  background: var(--pi-bg);
+  color: var(--pi-text);
+}
+
+.pi-rule {
+  border: 0;
+  border-top: 1px solid var(--pi-line);
+}
+
+.pi-accent { color: var(--pi-accent); }
+
+.pi-caption {
+  color: var(--pi-muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+}
+
+.pi-swatch {
+  display: inline-block;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid color-mix(in srgb, var(--pi-ink) 20%, transparent);
+  background: var(--pi-paper);
+}

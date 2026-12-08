@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-theme-mode="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filmix — panel del owner</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#08040f">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://api.github.com; base-uri 'self'; form-action 'self'">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/doto-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/pixelify-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/theme-boot.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/site.config.js"></script>
+  <script src="owner.js" defer></script>
+</head>
+<body class="owner-page">
+  <a class="skip-link" href="#owner-main">Saltar al panel</a>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="index.html" aria-label="Filmix, volver al sitio">
+        <span class="brand-mark" aria-hidden="true">FX</span>
+        <span class="brand-text">FILMIX<span class="brand-sub">consola del owner</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación del owner">
+        <a href="index.html">Sitio público</a>
+        <a href="docs/PUBLISHING.md">Guía</a>
+        <a href="docs/ARCHITECTURE.md">Arquitectura</a>
+      </nav>
+      <div class="head-actions">
+        <span class="clock" id="clock" aria-hidden="true">--:--</span>
+        <button type="button" class="theme-btn" id="theme-toggle">
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">[◐]</span>
+          <span id="theme-label">Auto</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="owner-main" class="owner-wrap">
+    <div class="wrap">
+      <h1>PANEL DEL OWNER.</h1>
+
+      <div class="owner-warning">
+        <strong>Token fine-grained</strong> limitado a este repositorio, con
+        <code>Contents</code> e <code>Issues: Read and write</code>. No lo compartas;
+        revócalo en GitHub si se filtra.
+      </div>
+
+      <form class="panel-form owner-login" id="login-form" novalidate>
+        <div class="form-head">
+          <span>conectar repositorio</span>
+          <span class="form-tag">api</span>
+        </div>
+        <div class="form-grid">
+          <label class="field">
+            <span class="field-label">Repositorio (usuario/repo) *</span>
+            <input name="repo" id="login-repo" type="text" required placeholder="tu-usuario/filmix" autocomplete="off" spellcheck="false">
+          </label>
+          <label class="field">
+            <span class="field-label">Rama *</span>
+            <input name="branch" id="login-branch" type="text" required value="main" autocomplete="off" spellcheck="false">
+          </label>
+          <label class="field">
+            <span class="field-label">Token fine-grained *</span>
+            <input name="token" id="login-token" type="password" required autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+          </label>
+          <label class="check">
+            <input name="remember" id="login-remember" type="checkbox" checked>
+            <span>Recordar en esta pestaña (sessionStorage). Se borra al cerrar la pestaña.</span>
+          </label>
+        </div>
+        <div class="form-foot">
+          <p class="form-hint">Solo se envía a api.github.com.</p>
+          <button class="btn btn-primary" type="submit" id="connect-btn">Conectar <span aria-hidden="true">→</span></button>
+        </div>
+        <p class="form-status" id="login-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <section class="owner-workspace" id="owner-workspace" hidden aria-label="Panel conectado">
+        <div class="owner-topbar">
+          <span>
+            <span class="owner-badge">conectado</span>
+            <span id="owner-repo-label">—</span>
+            <span aria-hidden="true"> · </span>
+            <span id="owner-branch-label">main</span>
+          </span>
+          <span>
+            <a class="text-link" id="owner-repo-link" href="#" target="_blank" rel="noopener noreferrer">Abrir repo ↗</a>
+            <button class="btn btn-small" type="button" id="disconnect-btn">Desconectar</button>
+          </span>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Secciones del panel">
+          <button class="tab" type="button" role="tab" id="tab-publish" aria-selected="true" aria-controls="panel-publish" data-tab="publish">Publicar</button>
+          <button class="tab" type="button" role="tab" id="tab-requests" aria-selected="false" aria-controls="panel-requests" data-tab="requests">Solicitudes <span id="requests-count"></span></button>
+          <button class="tab" type="button" role="tab" id="tab-licenses" aria-selected="false" aria-controls="panel-licenses" data-tab="licenses">Licencias</button>
+        </div>
+
+        <section class="owner-panel" id="panel-publish" role="tabpanel" aria-labelledby="tab-publish">
+          <form class="panel-form" id="publish-form" novalidate>
+            <div class="form-head">
+              <span>nuevo asset</span>
+              <span class="form-tag" id="slug-preview">slug</span>
+            </div>
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">Categoría *</span>
+                <select name="category" id="publish-category" required></select>
+              </label>
+              <label class="field">
+                <span class="field-label">Título *</span>
+                <input name="title" id="publish-title" type="text" required maxlength="80" placeholder="Neon Drift">
+              </label>
+              <label class="field field-wide">
+                <span class="field-label">Resumen corto *</span>
+                <textarea name="summary" rows="2" required maxlength="220" placeholder="Una frase para la tarjeta del catálogo."></textarea>
+              </label>
+              <label class="field field-wide">
+                <span class="field-label">Descripción larga *</span>
+                <textarea name="description" rows="4" required maxlength="2000" placeholder="Qué incluye, cómo se usa, para quién es."></textarea>
+              </label>
+              <label class="field">
+                <span class="field-label">Etiquetas (coma)</span>
+                <input name="tags" type="text" maxlength="160" placeholder="bass, synthwave, starter">
+              </label>
+              <label class="field">
+                <span class="field-label">Versión</span>
+                <input name="version" type="text" value="1.0.0" maxlength="20" pattern="\d+\.\d+\.\d+">
+              </label>
+              <label class="field">
+                <span class="field-label">Licencia base *</span>
+                <select name="license" required>
+                  <option value="CC0-1.0">CC0 1.0 — dominio público</option>
+                  <option value="MIT">MIT — código</option>
+                  <option value="CC-BY-4.0">CC BY 4.0 — atribución</option>
+                  <option value="CUSTOM">A medida</option>
+                </select>
+              </label>
+              <label class="field">
+                <span class="field-label">Archivos *</span>
+                <input name="files" id="publish-files" type="file" multiple required>
+              </label>
+              <label class="field field-wide">
+                <span class="field-label">Nota de licencia</span>
+                <textarea name="licenseNote" rows="2" maxlength="500" placeholder="Si se deja vacío, se usa el texto estándar de la licencia."></textarea>
+              </label>
+              <label class="field field-wide">
+                <span class="field-label">README propio (opcional)</span>
+                <input name="readme" id="publish-readme" type="file" accept=".md,text/markdown">
+              </label>
+              <div class="field field-wide">
+                <span class="field-label">Vista previa de archivos</span>
+                <div class="file-input-list" id="file-preview">Ningún archivo seleccionado.</div>
+              </div>
+              <label class="check field-wide">
+                <input name="rights" type="checkbox" required>
+                <span>Confirmo que tengo derechos para publicar estos archivos y que la licencia declarada es correcta.</span>
+              </label>
+            </div>
+            <div class="form-foot">
+              <p class="form-hint">Se creará un commit atómico con los archivos, <code>catalog.json</code> y <code>catalog.js</code>.</p>
+              <button class="btn btn-primary" type="submit" id="publish-btn">Publicar asset <span aria-hidden="true">↗</span></button>
+            </div>
+            <p class="form-status" id="publish-status" role="status" aria-live="polite"></p>
+            <div class="owner-success" id="publish-success" hidden></div>
+          </form>
+          <p class="owner-note">
+            Límite: 20 MB por archivo. Si la rama está protegida contra pushes directos, este panel fallará;
+            usa el CLI <code>tools/publish.mjs</code> y abre un pull request.
+          </p>
+        </section>
+
+        <section class="owner-panel" id="panel-requests" role="tabpanel" aria-labelledby="tab-requests" hidden>
+          <div class="owner-topbar">
+            <p class="muted">Issues abiertos con etiquetas de solicitud o títulos de Filmix.</p>
+            <button class="btn btn-small" type="button" id="refresh-issues">Actualizar</button>
+          </div>
+          <div class="issue-list" id="issue-list">
+            <p class="muted">Conecta el repositorio para cargar solicitudes.</p>
+          </div>
+          <p class="owner-note">Cerrar un issue no publica nada: solo marca la solicitud como resuelta. Para publicar, usa la pestaña Publicar o el CLI.</p>
+        </section>
+
+        <section class="owner-panel" id="panel-licenses" role="tabpanel" aria-labelledby="tab-licenses" hidden>
+          <form class="panel-form" id="license-form" novalidate>
+            <div class="form-head">
+              <span>emitir licencia</span>
+              <span class="form-tag">registro público</span>
+            </div>
+            <div class="form-grid">
+              <label class="field field-wide">
+                <span class="field-label">Asset *</span>
+                <select name="assetId" id="license-asset" required></select>
+              </label>
+              <label class="field">
+                <span class="field-label">Titular *</span>
+                <input name="holder" type="text" required maxlength="120" placeholder="Nombre o estudio">
+              </label>
+              <label class="field">
+                <span class="field-label">Tipo de uso *</span>
+                <select name="scope" required>
+                  <option value="commercial">Comercial</option>
+                  <option value="personal">Proyecto personal</option>
+                  <option value="client">Trabajo para cliente</option>
+                  <option value="education">Educación</option>
+                  <option value="redistribution">Redistribución</option>
+                  <option value="other">Otro</option>
+                </select>
+              </label>
+              <label class="field">
+                <span class="field-label">Proyecto</span>
+                <input name="project" type="text" maxlength="120" placeholder="Cortometraje, álbum, web…">
+              </label>
+              <label class="field">
+                <span class="field-label">Issue relacionado</span>
+                <input name="issue" type="text" maxlength="20" placeholder="Número de issue">
+              </label>
+              <label class="field field-wide">
+                <span class="field-label">Notas (públicas en el JSON)</span>
+                <textarea name="notes" rows="2" maxlength="600" placeholder="Términos acordados, restricciones, fecha de revisión…"></textarea>
+              </label>
+              <label class="check field-wide">
+                <input name="public" type="checkbox" checked>
+                <span>Mostrar el nombre del titular. El JSON del repositorio es público: si lo desmarcas, se guardará como «Titular privado».</span>
+              </label>
+            </div>
+            <div class="form-foot">
+              <p class="form-hint">Se añade a <code>data/license-grants.json</code> con un ID LIC-AAAA-0000.</p>
+              <button class="btn btn-primary" type="submit" id="license-btn">Emitir licencia <span aria-hidden="true">↗</span></button>
+            </div>
+            <p class="form-status" id="license-status-owner" role="status" aria-live="polite"></p>
+            <div class="owner-success" id="license-success" hidden></div>
+          </form>
+          <p class="owner-note">El registro y las notas son públicos en el repositorio. No incluyas datos personales que el titular no haya autorizado.</p>
+        </section>
+
+        <pre class="owner-log" id="owner-log" aria-label="Registro de actividad"></pre>
+      </section>
+
+      <p class="owner-note owner-note-top">
+        ¿Primera vez? Lee <a href="docs/PUBLISHING.md">docs/PUBLISHING.md</a>.
+        Para configurar el repo público, edita <code>assets/site.config.js</code>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap foot-bottom foot-bottom-plain">
+      <span>Filmix · owner</span>
+      <a href="index.html">Volver al sitio ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

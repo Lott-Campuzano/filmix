@@ -1,0 +1,59 @@
+{
+  "format": "filmix-vital-recipe",
+  "formatVersion": 1,
+  "name": "Glass Choir",
+  "author": "Filmix",
+  "created": "2026-12-06",
+  "license": "CC0-1.0",
+  "tags": ["pad", "ambient", "score"],
+  "signal": {
+    "osc1": {
+      "wave": "spectral",
+      "unison": 5,
+      "detune": 0.12,
+      "octave": 0,
+      "gain": 0.4,
+      "pan": 0
+    },
+    "osc2": {
+      "wave": "triangle",
+      "unison": 1,
+      "detune": 0,
+      "octave": 1,
+      "gain": 0.16,
+      "pan": 0
+    },
+    "noise": {
+      "type": "band",
+      "centerHz": 2800,
+      "gain": 0.04
+    }
+  },
+  "filter": {
+    "type": "lowpass12",
+    "cutoffHz": 1800,
+    "resonance": 0.12,
+    "keytrack": 0.2
+  },
+  "envelopes": {
+    "amp": { "attack": 1.8, "decay": 2.5, "sustain": 0.75, "release": 4.5 },
+    "filter": { "attack": 2.2, "decay": 3, "sustain": 0.5, "release": 4 }
+  },
+  "lfos": [
+    { "name": "air-drift", "shape": "sine", "rateHz": 0.07, "amount": 0.18, "target": "filter.cutoff" },
+    { "name": "pan-drift", "shape": "sine", "rateHz": 0.11, "amount": 0.25, "target": "osc2.pan" }
+  ],
+  "effects": [
+    { "type": "chorus", "rateHz": 0.09, "depth": 0.35, "mix": 0.3 },
+    { "type": "reverb", "size": "hall", "mix": 0.42, "predelayMs": 30, "lowCutHz": 180 }
+  ],
+  "macros": {
+    "1": { "name": "AIR", "target": "filter.cutoffHz", "min": 1200, "max": 4200 },
+    "2": { "name": "DRIFT", "target": "osc1.detune", "min": 0.12, "max": 0.22 }
+  },
+  "notes": [
+    "High-pass entre 180 y 250 Hz al mezclar.",
+    "Bajar la macro AIR antes que el fader si compite con la voz.",
+    "Para una capa extra, duplicar una octava abajo con seno suave."
+  ]
+}

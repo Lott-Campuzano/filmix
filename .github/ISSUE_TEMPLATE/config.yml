@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Guía de solicitudes
+    url: https://github.com/TU-USUARIO/filmix/blob/main/docs/REQUESTS.md
+    about: Cómo pedir una carga o una licencia y qué revisa el owner.
+  - name: Seguridad
+    url: https://github.com/TU-USUARIO/filmix/blob/main/SECURITY.md
+    about: No abras un issue público con detalles explotables.
+  - name: Documentación
+    url: https://github.com/TU-USUARIO/filmix/blob/main/README.md
+    about: Arquitectura, publicación, tema y especificación de assets.
