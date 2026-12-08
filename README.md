@@ -83,26 +83,18 @@ chmod +x serve.sh
 
 ---
 
-## Configurar tu repositorio
+## Repositorio y despliegue
 
-1. Crea un repositorio público llamado `filmix`.
-2. Edita `assets/site.config.js`:
+El sitio vive en [Lott-Campuzano/filmix](https://github.com/Lott-Campuzano/filmix) y se
+publica en <https://lott-campuzano.github.io/filmix/>. `assets/site.config.js` y
+`.github/ISSUE_TEMPLATE/config.yml` ya apuntan a ese repositorio.
 
-```js
-window.FILMIX_CONFIG = {
-  repo: "tu-usuario/filmix",
-  branch: "main",
-  siteUrl: "",
-  contactEmail: "",
-  version: "1.0.0",
-  requests: { uploads: true, licenses: true }
-};
-```
+Si haces un fork:
 
-3. Sustituye `TU-USUARIO` en `.github/ISSUE_TEMPLATE/config.yml` por tu usuario real.
-4. Sube el proyecto a la rama `main`.
-5. En GitHub: **Settings → Pages → Source: GitHub Actions**.
-6. Crea las etiquetas `asset-request`, `upload-request` y `license-request` en
+1. Edita `assets/site.config.js` con tu usuario y tu URL de Pages.
+2. Sustituye `Lott-Campuzano` en `.github/ISSUE_TEMPLATE/config.yml` por tu usuario.
+3. En GitHub: **Settings → Pages → Source: GitHub Actions**.
+4. Crea las etiquetas `asset-request`, `upload-request` y `license-request` en
    **Issues → Labels**.
 
 El workflow `.github/workflows/pages.yml` valida y despliega en cada push.
