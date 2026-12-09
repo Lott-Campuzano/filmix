@@ -622,7 +622,7 @@
       state.catalog = catalog;
       populateAssetSelect();
 
-      setStatus(status, "Asset publicado. GitHub Pages lo desplegará en unos minutos.", false);
+      setStatus(status, "Asset publicado. El sitio lo mostrará cuando despliegue el commit.", false);
       log("Publicado " + id + " · commit " + commit.sha.slice(0, 7));
 
       if (success) {
@@ -996,11 +996,14 @@
 
   function siteUrl() {
     if (CONFIG.siteUrl) return String(CONFIG.siteUrl).replace(/\/?$/, "/");
-    var parts = state.repo.split("/");
-    var owner = parts[0];
-    var repo = parts[1];
-    if (repo.toLowerCase() === (owner + ".github.io").toLowerCase()) return "https://" + owner + ".github.io/";
-    return "https://" + owner + ".github.io/" + repo + "/";
+    try {
+      if (location.origin && location.origin !== "null") {
+        return location.origin + location.pathname.replace(/[^/]*$/, "");
+      }
+    } catch (error) {
+      /* sin location: usa la raíz relativa */
+    }
+    return "/";
   }
 
   /* — Sesión — */

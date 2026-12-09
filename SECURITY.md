@@ -63,7 +63,7 @@ divulgación pública. Como el proyecto lo mantiene una persona, no hay SLA form
 
 - Ataques de denegación de servicio contra GitHub.
 - Ingeniería social contra el owner.
-- Vulnerabilidades en GitHub Pages, GitHub Issues o la API de GitHub.
+- Vulnerabilidades en el sitio publicado, GitHub Issues o la API de GitHub.
 - Contenido de terceros publicado por error: repórtalo como issue normal si no hay
   riesgo de seguridad.
 

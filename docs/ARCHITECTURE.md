@@ -21,7 +21,7 @@ en GitHub.
 
 ```text
                          ┌──────────────────────────────┐
-                         │        GitHub Pages          │
+                         │      Hosting estático        │
                          │  index.html · styles.css     │
                          │  app.js · assets/catalog.js  │
                          └──────────────┬───────────────┘
@@ -162,7 +162,7 @@ falta.
 
 ## 8. Decisiones registradas
 
-- **Estático primero.** GitHub Pages es gratis, rápido y auditable.
+- **Estático primero.** Un hosting estático es gratis, rápido y auditable.
 - **Un asset, una carpeta, un README.** Facilita revisar y descargar.
 - **Licencia base visible + solicitud.** Evita ambigüedad y deja rastro.
 - **Catálogo generado.** `catalog.js` se deriva de JSON; nunca se edita a mano.

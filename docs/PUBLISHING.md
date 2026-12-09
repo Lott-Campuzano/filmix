@@ -166,17 +166,21 @@ Reglas rápidas:
 
 La especificación completa está en [`ASSET-SPEC.md`](ASSET-SPEC.md).
 
-## 6. Despliegue en GitHub Pages
+## 6. Despliegue en Vercel
+
+El sitio no necesita build: Vercel sirve los archivos tal cual desde la raíz.
 
 1. Sube el proyecto a `main`.
-2. En GitHub: **Settings** → **Pages** → **Build and deployment** → **Source:
-   GitHub Actions**.
-3. El workflow `.github/workflows/pages.yml` se ejecuta en cada push a `main`.
-4. El workflow `.github/workflows/validate.yml` valida el catálogo en pushes y pull
-   requests.
+2. En Vercel, **Add New → Project** e importa `Lott-Campuzano/filmix`.
+3. Configuración: framework **Other**, *Build Command* vacío y *Output Directory*
+   la raíz (`.`).
+4. Deploy. Cada push a `main` publica automáticamente.
+5. Copia la URL de producción en `siteUrl` de `assets/site.config.js` para que el
+   panel del owner enlace al sitio correcto.
 
-Si Pages no está activado, el workflow de deploy falla con un error de configuración,
-no con un error del catálogo.
+El workflow `.github/workflows/validate.yml` valida el catálogo en pushes y pull
+requests. Si el despliegue falla, revisa primero la validación y luego los logs de
+Vercel.
 
 ### Probar en local
 

@@ -79,25 +79,28 @@ chmod +x serve.sh
 
 > El catálogo se carga desde `assets/catalog.js` para funcionar incluso abriendo el
 > archivo directamente, pero las solicitudes y el registro de licencias necesitan un
-> servidor local o GitHub Pages.
+> servidor local o un hosting estático.
 
 ---
 
 ## Repositorio y despliegue
 
-El sitio vive en [Lott-Campuzano/filmix](https://github.com/Lott-Campuzano/filmix) y se
-publica en <https://lott-campuzano.github.io/filmix/>. `assets/site.config.js` y
+El código vive en [Lott-Campuzano/filmix](https://github.com/Lott-Campuzano/filmix). Es
+un sitio estático sin build, pensado para desplegarse en Vercel (o cualquier hosting
+estático) apuntando a la raíz del repositorio. `assets/site.config.js` y
 `.github/ISSUE_TEMPLATE/config.yml` ya apuntan a ese repositorio.
 
 Si haces un fork:
 
-1. Edita `assets/site.config.js` con tu usuario y tu URL de Pages.
+1. Edita `assets/site.config.js` con tu usuario y la URL pública de tu sitio.
 2. Sustituye `Lott-Campuzano` en `.github/ISSUE_TEMPLATE/config.yml` por tu usuario.
-3. En GitHub: **Settings → Pages → Source: GitHub Actions**.
+3. Importa el repo en Vercel: framework **Other**, sin build command y salida en la
+   raíz. Cada push a `main` publica automáticamente.
 4. Crea las etiquetas `asset-request`, `upload-request` y `license-request` en
    **Issues → Labels**.
 
-El workflow `.github/workflows/pages.yml` valida y despliega en cada push.
+El workflow `.github/workflows/validate.yml` valida el catálogo en cada push y pull
+request; el despliegue lo hace el hosting.
 
 ---
 
@@ -191,7 +194,6 @@ filmix/
 │  ├─ publish.mjs
 │  └─ generate-luts.py
 ├─ .github/
-│  ├─ workflows/pages.yml
 │  ├─ workflows/validate.yml
 │  ├─ ISSUE_TEMPLATE/
 │  └─ pull_request_template.md
