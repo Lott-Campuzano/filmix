@@ -9,15 +9,15 @@
     "version": "2026.12.19"
   },
   "queue": {
-    "total": 1000,
+    "total": 999,
     "bySource": {
-      "github": 500,
+      "github": 499,
       "npm": 450,
       "openvsx": 50
     },
     "byCategory": {
       "design": 337,
-      "code": 151,
+      "code": 150,
       "audio": 149,
       "fonts": 102,
       "video": 74,
@@ -27,7 +27,7 @@
       "textures": 23
     },
     "byLicense": {
-      "MIT": 689,
+      "MIT": 688,
       "Apache-2.0": 117,
       "GPL-3.0": 53,
       "AGPL-3.0": 25,

@@ -49697,12 +49697,6 @@
         "Código abierto"
       ],
       "repo": "https://github.com/Lott-Campuzano/conception-reboot",
-      "links": [
-        {
-          "label": "Demo",
-          "url": "https://conception-v2.vercel.app"
-        }
-      ],
       "cost": "none",
       "account": "none",
       "verified": "2026-12-19",
@@ -50931,53 +50925,57 @@
       "updated": "2026-12-19"
     },
     {
-      "id": "repo-auto-git",
-      "title": "auto-git",
-      "category": "tools",
+      "version": "1.0.0",
+      "updated": "2026-12-19",
+      "verified": "2026-12-19",
+      "licenseNote": "MIT: uso, modificación y redistribución permitidos conservando el aviso de copyright y la licencia.",
+      "files": [],
+      "id": "code-animejs",
+      "title": "Anime.js",
+      "category": "code",
       "origin": "external",
-      "summary": "Práctica de automatización con GitHub: scripts para ejercitar el flujo de trabajo de Git y sus acciones.",
-      "description": "auto-git es un proyecto de código abierto de Lott-Campuzano publicado bajo licencia CC0-1.0. Practica de automatizacion con Github. Lenguaje principal: JavaScript.",
+      "summary": "Motor de animación JavaScript ligero para HTML, CSS, SVG y canvas con líneas de tiempo y primitivas encadenables.",
+      "description": "Anime.js anima propiedades CSS, atributos SVG, objetos JavaScript y dibujos en canvas con una API pequeña y componible. Incluye líneas de tiempo, easings, animaciones basadas en scroll y utilidades para stagger. Funciona en cualquier navegador moderno y se puede usar desde npm o CDN.",
       "tags": [
-        "git",
-        "github",
-        "automatizacion",
+        "animación",
         "javascript",
-        "codigo-abierto"
+        "svg",
+        "canvas",
+        "línea de tiempo"
       ],
       "formats": [
-        "Repositorio",
-        "Código fuente"
+        "JS",
+        "npm"
       ],
-      "license": "CC0-1.0",
-      "author": "Lott-Campuzano",
+      "license": "MIT",
+      "author": "Julian Garnier",
       "source": {
-        "site": "GitHub",
-        "url": "https://github.com/Lott-Campuzano/auto-git",
-        "editor": "Lott-Campuzano",
-        "thanks": "Gracias a Lott-Campuzano por publicar auto-git como código abierto bajo CC0-1.0."
+        "site": "Anime.js",
+        "url": "https://animejs.com/",
+        "editor": "Julian Garnier",
+        "thanks": "Gracias a Julian Garnier por mantener Anime.js con una licencia MIT clara."
       },
+      "repo": "https://github.com/juliangarnier/anime",
       "preview": {
         "kind": "code",
-        "label": "AU",
+        "label": "AN",
         "palette": [
-          "#0b0b0a",
-          "#f4f1e9",
-          "#c8ff3d"
+          "#181715",
+          "#ece8dd",
+          "#e06a4b"
         ]
       },
       "platforms": [
-        "Node.js",
-        "GitHub Actions"
+        "Web",
+        "Node.js"
       ],
       "compatibility": [
-        "Git",
-        "Código abierto"
+        "Navegador",
+        "SVG",
+        "Canvas"
       ],
-      "repo": "https://github.com/Lott-Campuzano/auto-git",
       "cost": "none",
-      "account": "none",
-      "verified": "2026-12-19",
-      "updated": "2026-12-19"
+      "account": "none"
     }
   ]
 }
