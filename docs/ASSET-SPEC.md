@@ -8,8 +8,8 @@ antes de construir.
 
 ```json
 {
-  "version": "2026.12.08",
-  "updated": "2026-12-09",
+  "version": "2026.12.19",
+  "updated": "2026-12-19",
   "categories": [
     {
       "id": "fonts",
@@ -107,7 +107,7 @@ Categorías actuales: `fonts`, `video`, `audio`, `color`, `textures`, `design`,
 
 ```json
 {
-  "preview": { "kind": "wave", "label": "DX", "palette": ["#0b0b0a", "#f4f1e9", "#c8ff3d"] },
+  "preview": { "kind": "wave", "label": "DX", "palette": ["#181715", "#ece8dd", "#e06a4b"] },
   "media": {
     "poster": "https://opengraph.githubassets.com/1/asb2m10/dexed",
     "sample": { "type": "audio", "url": "https://cdn.freesound.org/previews/…mp3" }
@@ -118,7 +118,9 @@ Categorías actuales: `fonts`, `video`, `audio`, `color`, `textures`, `design`,
 - `poster` puede ser https o una ruta `/assets/`.
 - `sample.type` es `video` o `audio`; la URL debe ser reproducible.
 - Si no hay póster, la tarjeta pinta el fallback CSS con `preview`.
-- Los dominios de medios deben estar permitidos en la CSP de `vercel.json`.
+- La CSP de `src/layouts/BaseLayout.astro` permite imágenes `https:` y medios
+  `https:`; si se añade un tipo de medio nuevo (por ejemplo un `iframe`), hay
+  que ampliar la directiva correspondiente.
 
 ## Registro de permisos
 

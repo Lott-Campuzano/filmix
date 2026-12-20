@@ -18,11 +18,12 @@ import {
 } from "../../lib/catalog";
 import { licenseKindLabel } from "../../lib/licenses";
 import { site } from "../../lib/site";
+import { asset as assetUrl, href } from "../../lib/paths";
 
 export function getStaticPaths() {
-  return assets.map((asset) => ({
-    params: { id: asset.id },
-    props: { asset },
+  return assets.map((item) => ({
+    params: { id: item.id },
+    props: { asset: item },
   }));
 }
 
@@ -55,7 +56,7 @@ const meta = [
   ["Fuente", sourceName(asset)],
   ["Sistemas", platformLabel(asset)],
   ["Funciona en", compatibilityLabel(asset)],
-  ["Coste adicional", costLabel[asset.cost || "unknown"]],
+  ["Coste del recurso", costLabel[asset.cost || "unknown"]],
   ["Cuenta", accountLabel[asset.account || "none"]],
   ["Formatos", (asset.formats ?? []).join(" · ") || "—"],
   ["Versión", asset.version || "—"],
@@ -70,30 +71,26 @@ const meta = [
   image={asset.media?.poster}
 >
   <nav class="shell pt-6" aria-label="Migas de pan">
-    <ol class="flex flex-wrap items-center gap-2 font-pixel text-[10px] uppercase tracking-[0.14em] text-muted">
-      <li><a class="hover:text-accent" href="/catalogo">Catálogo</a></li>
+    <ol class="breadcrumbs">
+      <li><a href={href("/catalogo")}>Catálogo</a></li>
       <li aria-hidden="true">/</li>
-      <li><a class="hover:text-accent" href={`/catalogo?c=${category.id}`}>{category.name}</a></li>
+      <li><a href={href(`/catalogo?c=${category.id}`)}>{category.name}</a></li>
       <li aria-hidden="true">/</li>
-      <li class="text-fg" aria-current="page">{asset.title}</li>
+      <li aria-current="page">{asset.title}</li>
     </ol>
   </nav>
 
-  <article class="shell py-8 sm:py-10">
-    <div class="grid gap-8 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,0.75fr)] lg:items-start">
+  <article class="shell pt-6 pb-12">
+    <div class="detail-grid">
       <div>
-        <div class="flex flex-wrap items-center gap-2">
-          <span class="badge badge-accent">{category.name}</span>
-          <span class={`badge badge-kind badge-kind-${license.kind}`}>{licenseKindLabel[license.kind]}</span>
-          <span class="badge">{license.short}</span>
-          <span class="badge">{local ? "Original FLMX" : "Enlace externo"}</span>
-          {asset.legacy && <span class="badge badge-legacy">Legacy</span>}
-          {(asset.tags ?? []).slice(0, 3).map((tag) => (
-            <span class="tag">{tag}</span>
-          ))}
+        <div class="tag-row">
+          <span class="tag">{category.name}</span>
+          <span class="tag">{license.short}</span>
+          <span class="tag">{local ? "Original FLMX" : "Fuente externa"}</span>
+          {asset.legacy && <span class="tag">Legacy</span>}
         </div>
 
-        <h1 class="display mt-5 text-[clamp(2.8rem,7vw,5.5rem)]">{asset.title}</h1>
+        <h1 class="title-xl mt-5">{asset.title}</h1>
         <p class="lede mt-4 max-w-2xl">{asset.summary}</p>
 
         <div class="detail-media mt-7">
@@ -122,12 +119,12 @@ const meta = [
               <audio controls preload="none" src={asset.media.sample.url}>
                 Tu navegador no reproduce audio HTML5.
               </audio>
-              <p class="font-pixel text-[10px] uppercase tracking-[0.14em] text-muted">
+              <p class="mono-label">
                 Muestra alojada en el sitio original. No se redistribuye el archivo.
               </p>
             </div>
           ) : (
-            <MediaPreview asset={asset} eager />
+            <MediaPreview asset={asset} eager large />
           )}
         </div>
 
@@ -136,13 +133,13 @@ const meta = [
         </div>
 
         {asset.files && asset.files.length > 0 && (
-          <section class="mt-8 border border-line bg-panel p-4">
-            <h2 class="font-pixel text-[10px] uppercase tracking-[0.18em] text-accent">Archivos del repositorio</h2>
+          <section class="panel mt-8 p-5">
+            <h2 class="panel-title">Archivos del repositorio</h2>
             <ul class="file-list">
               {asset.files.map((file) => (
                 <li>
                   <span>{file.label}</span>
-                  <a href={`/${file.path}`} download>Descargar ↓</a>
+                  <a href={assetUrl(`/${file.path}`)} download>Descargar ↓</a>
                 </li>
               ))}
             </ul>
@@ -153,14 +150,16 @@ const meta = [
           </section>
         )}
 
-        <section class="mt-8">
-          <h2 class="font-display text-2xl font-black">Licencia, en claro</h2>
-          <div class="callout mt-3">
-            <p class="font-pixel text-[10px] uppercase tracking-[0.16em] text-accent">{license.name}</p>
-            <p class="mt-2 text-sm leading-relaxed text-muted">{asset.licenseNote || license.summary}</p>
+        <section class="mt-10">
+          <h2 class="title-md">Licencia, en claro.</h2>
+          <div class="callout mt-4">
+            <p class="panel-title accent">{license.name}</p>
             <p class="mt-2 text-sm leading-relaxed text-muted">{license.summary}</p>
-            <div class="mt-3 grid gap-2 border-t border-line/70 pt-3 text-sm text-muted sm:grid-cols-2">
-              <p><strong class="text-fg">Coste adicional:</strong> {costLabel[asset.cost || "unknown"]}</p>
+            {asset.licenseNote && asset.licenseNote !== license.summary && (
+              <p class="mt-2 text-sm leading-relaxed text-muted">{asset.licenseNote}</p>
+            )}
+            <div class="mt-4 grid gap-2 border-t border-line pt-4 text-sm text-muted sm:grid-cols-2">
+              <p><strong class="text-fg">Coste del recurso:</strong> {costLabel[asset.cost || "unknown"]}</p>
               <p><strong class="text-fg">Cuenta:</strong> {accountLabel[asset.account || "none"]}</p>
             </div>
             {(asset.costNote || asset.accountNote) && (
@@ -174,73 +173,57 @@ const meta = [
           </div>
         </section>
 
-        <section class="mt-8" id="credito">
-          <h2 class="font-display text-2xl font-black">Crédito listo para copiar</h2>
-          <div class="mt-3 border border-line bg-panel p-4">
+        <section class="mt-10" id="credito">
+          <h2 class="title-md">Crédito listo para copiar.</h2>
+          <div class="copy-box mt-4">
             <p class="text-sm leading-relaxed text-muted">{credit}</p>
-            <button
-              type="button"
-              class="btn btn-small mt-3"
-              data-copy-credit={credit}
-            >
+            <button type="button" class="btn btn-small mt-4" data-copy-credit={credit}>
               Copiar crédito
             </button>
           </div>
         </section>
       </div>
 
-      <aside class="flex flex-col gap-4 lg:sticky lg:top-24">
-        <div class="border border-line bg-panel p-4">
+      <aside class="detail-aside">
+        <div class="panel p-5">
           <p class="kicker">De dónde viene</p>
-          <div class="source-box mt-3">
-            <h3 class="font-display text-xl font-black">{sourceName(asset)}</h3>
-            <dl>
+          <h2 class="mt-3 font-display text-xl font-bold tracking-tight">{sourceName(asset)}</h2>
+          <dl class="source-list mt-4">
+            <div>
               <dt>Sitio</dt>
               <dd>{asset.source?.site || "—"}</dd>
+            </div>
+            <div>
               <dt>Editor</dt>
               <dd>{asset.source?.editor || authorName(asset)}</dd>
+            </div>
+            <div>
               <dt>Autor</dt>
               <dd>{authorName(asset)}</dd>
-            </dl>
-            {asset.source?.thanks && <p class="source-thanks">{asset.source.thanks}</p>}
-          </div>
+            </div>
+          </dl>
+          {asset.source?.thanks && <p class="source-thanks">{asset.source.thanks}</p>}
 
-          <div class="mt-3 flex flex-col gap-2">
+          <div class="detail-actions mt-4">
             {sourceLink && (
-              <a
-                class="btn btn-primary justify-between"
-                href={sourceLink}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a class="btn btn-primary btn-block" href={sourceLink} target="_blank" rel="noopener noreferrer">
                 {local ? "Ver el proyecto" : "Ir al sitio oficial"} <span aria-hidden="true">↗</span>
               </a>
             )}
             {asset.repo && asset.repo !== sourceLink && (
-              <a
-                class="btn justify-between"
-                href={asset.repo}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <a class="btn btn-block" href={asset.repo} target="_blank" rel="noopener noreferrer">
                 Repositorio <span aria-hidden="true">↗</span>
               </a>
             )}
-            <button
-              type="button"
-              class="btn justify-between"
-              data-kit={asset.id}
-              data-title={asset.title}
-              aria-pressed="false"
-            >
-              Añadir a mi kit <span aria-hidden="true">+</span>
+            <button type="button" class="btn btn-block" data-kit={asset.id} data-title={asset.title} aria-pressed="false">
+              <span data-kit-label>Añadir a mi kit</span> <span data-kit-icon aria-hidden="true">+</span>
             </button>
           </div>
         </div>
 
-        <div class="border border-line bg-panel p-4">
+        <div class="panel p-5">
           <p class="kicker">Ficha técnica</p>
-          <dl class="detail-meta mt-3">
+          <dl class="meta-list mt-3">
             {meta.map(([label, value]) => (
               <div>
                 <dt>{label}</dt>
@@ -250,13 +233,24 @@ const meta = [
           </dl>
         </div>
 
+        {asset.tags && asset.tags.length > 0 && (
+          <div class="panel p-5">
+            <p class="kicker">Etiquetas</p>
+            <div class="tag-row mt-3">
+              {asset.tags.map((tag) => (
+                <a class="tag" href={href(`/catalogo?q=${encodeURIComponent(tag)}`)}>{tag}</a>
+              ))}
+            </div>
+          </div>
+        )}
+
         {asset.links && asset.links.length > 0 && (
-          <div class="border border-line bg-panel p-4">
+          <div class="panel p-5">
             <p class="kicker">Enlaces</p>
             <ul class="mt-3 space-y-2 text-sm">
-              {asset.links.map((link) => (
+              {asset.links.map((item) => (
                 <li>
-                  <a class="link" href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>
+                  <a class="link" href={item.url} target="_blank" rel="noopener noreferrer">{item.label} ↗</a>
                 </li>
               ))}
             </ul>
@@ -270,10 +264,10 @@ const meta = [
     <div class="shell grid gap-8 py-12 lg:grid-cols-[0.85fr_1.15fr]">
       <div>
         <p class="kicker">Solicitud</p>
-        <h2 class="display mt-3 text-4xl">¿Necesitas un permiso concreto?</h2>
+        <h2 class="title-md mt-3">¿Necesitas un permiso concreto?</h2>
         <p class="mt-4 text-sm leading-relaxed text-muted">
           Esta ficha ya indica la licencia base. Si tu caso no encaja —por ejemplo, redistribuir
-          dentro de un producto, usarlo en un cliente o adaptarlo— envía una solicitud. El owner
+          dentro de un producto, usarlo en un encargo o adaptarlo— envía una solicitud. El owner
           responde en público y, si la concede, queda registrada en el registro de licencias.
         </p>
         <p class="mt-3 text-sm leading-relaxed text-muted">
@@ -284,7 +278,7 @@ const meta = [
 
       <form
         id="license-form"
-        class="border border-line bg-bg p-5"
+        class="form-panel"
         data-asset-title={asset.title}
         data-license-name={license.name}
       >
@@ -336,19 +330,19 @@ const meta = [
 
         <div class="mt-4 flex flex-wrap items-center gap-2">
           <button type="submit" class="btn btn-primary btn-small">Enviar solicitud →</button>
-          <a class="btn btn-small" href="/pedir">Ver requisitos</a>
+          <a class="btn btn-small" href={href("/pedir")}>Ver requisitos</a>
         </div>
         <div id="license-status" class="status" role="status"></div>
       </form>
     </div>
   </section>
 
-  <section class="shell py-12">
-    <div class="flex items-end justify-between gap-4">
-      <h2 class="display text-3xl">También te puede servir</h2>
-      <a class="btn btn-small" href={`/catalogo?c=${category.id}`}>Ver {category.name} ↗</a>
+  <section class="shell section-tight">
+    <div class="section-head">
+      <h2 class="title-md">También te puede servir.</h2>
+      <a class="btn btn-small" href={href(`/catalogo?c=${category.id}`)}>Ver {category.name} →</a>
     </div>
-    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="asset-grid">
       {related.map((item) => (
         <AssetCard asset={item} />
       ))}

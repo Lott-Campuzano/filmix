@@ -1,42 +1,40 @@
 ---
 import { navigation, site } from "../lib/site";
+import { href, stripBase } from "../lib/paths";
 
-const pathname = Astro.url.pathname;
-const isActive = (href: string) =>
-  pathname === href || (href !== "/" && pathname.startsWith(`${href}/`));
+const pathname = stripBase(Astro.url.pathname);
+const isActive = (target: string) =>
+  pathname === target ||
+  pathname === `${target}/` ||
+  (target !== "/" && pathname.startsWith(`${target}/`));
 ---
 
-<header class="sticky top-0 z-50 border-b border-line bg-bg/85 backdrop-blur-md">
+<header class="site-header">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <div class="shell flex h-16 items-center justify-between gap-3">
-    <a
-      href="/"
-      class="font-display text-[30px] font-black leading-none tracking-[-0.06em] text-fg transition hover:text-accent"
-      aria-label={`${site.name}, inicio`}
-    >FLMX</a>
+  <div class="shell site-header-inner">
+    <a href={href("/")} class="brand" aria-label={`${site.name}, inicio`}>
+      FLMX<span class="brand-dot" aria-hidden="true"></span>
+    </a>
 
-    <nav class="hidden items-center gap-5 md:flex" aria-label="Navegación principal">
+    <nav class="nav" aria-label="Navegación principal">
       {navigation.map((item) => (
         <a
-          href={item.href}
-          class:list={[
-            "font-pixel text-[11px] uppercase tracking-[0.18em] transition",
-            isActive(item.href) ? "text-accent" : "text-muted hover:text-fg",
-          ]}
+          href={href(item.href)}
+          class:list={["nav-link", isActive(item.href) && "is-active"]}
           aria-current={isActive(item.href) ? "page" : undefined}
         >{item.label}</a>
       ))}
     </nav>
 
-    <div class="flex items-center gap-1.5">
+    <div class="header-actions">
       <button
         type="button"
         id="kit-open"
         class="btn btn-small hidden sm:inline-flex"
         aria-haspopup="dialog"
       >
-        Mi kit <span id="kit-count" class="bg-accent px-1.5 py-0.5 font-pixel text-[9px] text-onaccent">0</span>
+        Mi kit <span id="kit-count" class="kit-count">0</span>
       </button>
 
       <button
@@ -45,14 +43,15 @@ const isActive = (href: string) =>
         class="btn btn-small"
         aria-live="polite"
         aria-label="Cambiar tema"
+        title="Cambiar entre tema automático, de día y de noche"
       >
-        <span id="theme-icon" aria-hidden="true">[◐]</span>
-        <span id="theme-label" class="hidden sm:inline">Auto</span>
+        <span id="theme-icon" aria-hidden="true">◐</span>
+        <span id="theme-label" class="theme-label">Auto</span>
       </button>
 
       <button
         type="button"
-        class="btn btn-small md:hidden"
+        class="btn btn-small menu-toggle"
         data-menu-toggle
         aria-expanded="false"
         aria-controls="mobile-nav"
@@ -60,20 +59,16 @@ const isActive = (href: string) =>
     </div>
   </div>
 
-  <nav id="mobile-nav" class="shell hidden border-t border-line py-3 md:hidden" aria-label="Navegación móvil" hidden>
-    <div class="flex flex-col">
-      {navigation.map((item) => (
-        <a
-          href={item.href}
-          class:list={[
-            "border-b border-line/60 py-2.5 font-pixel text-xs uppercase tracking-[0.16em] last:border-0",
-            isActive(item.href) ? "text-accent" : "text-muted",
-          ]}
-        >{item.label}</a>
-      ))}
-      <button type="button" class="mt-2 text-left font-pixel text-xs uppercase tracking-[0.16em] text-accent" id="kit-open-mobile">
-        Mi kit · <span id="kit-count-mobile">0</span>
-      </button>
-    </div>
+  <nav id="mobile-nav" class="shell mobile-nav" aria-label="Navegación móvil" hidden>
+    {navigation.map((item) => (
+      <a
+        href={href(item.href)}
+        class:list={["mobile-nav-link", isActive(item.href) && "is-active"]}
+        aria-current={isActive(item.href) ? "page" : undefined}
+      >{item.label}</a>
+    ))}
+    <button type="button" class="btn btn-small mt-3" id="kit-open-mobile">
+      Mi kit · <span id="kit-count-mobile">0</span>
+    </button>
   </nav>
 </header>

@@ -1,0 +1,55 @@
+name: discover-daily
+
+on:
+  schedule:
+    # Cada día a las 04:23 UTC.
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Candidatos pendientes objetivo (máx. 2000)"
+        required: false
+        default: "1000"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discover-daily
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    name: buscar recursos abiertos
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Buscar candidatos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FLMX_TARGET: ${{ github.event.inputs.target || '1000' }}
+        run: node tools/discover-daily.mjs
+
+      - name: Resumen
+        run: |
+          node -e "const l=require('./tools/inbox/latest.json'); console.log('Cola:', l.queue.total, '| nuevas altas:', l.run.added, '| por fuente:', JSON.stringify(l.queue.bySource)); console.log('Errores:', l.run.errors.length);"
+
+      - name: Guardar cola de revisión
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/inbox
+          if git diff --cached --quiet; then
+            echo "La cola no ha cambiado."
+          else
+            git commit -m "chore(inbox): candidatos diarios $(date -u +%F)"
+            git push
+          fi

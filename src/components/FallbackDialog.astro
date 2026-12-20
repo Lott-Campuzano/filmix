@@ -1,9 +1,13 @@
+---
+import { site } from "../lib/site";
+---
+
 <dialog id="fallback-dialog" aria-labelledby="fallback-title">
   <div class="dialog-inner">
     <div class="dialog-head">
       <div>
         <p class="kicker">Solicitud preparada</p>
-        <h2 id="fallback-title" class="text-3xl">Copia la solicitud.</h2>
+        <h2 id="fallback-title" class="title-md mt-2">Copia la solicitud.</h2>
       </div>
       <button type="button" class="dialog-close" data-close-dialog aria-label="Cerrar">×</button>
     </div>
@@ -22,7 +26,13 @@
     <div class="modal-actions">
       <button type="button" class="btn btn-primary btn-small" id="fallback-copy">Copiar texto</button>
       <a class="btn btn-small" id="fallback-mail" hidden>Abrir correo</a>
-      <a class="btn btn-small" id="fallback-github" href="https://github.com/Lott-Campuzano/filmix/issues/new" target="_blank" rel="noopener noreferrer">Abrir GitHub ↗</a>
+      <a
+        class="btn btn-small"
+        id="fallback-github"
+        href={`https://github.com/${site.repo}/issues/new`}
+        target="_blank"
+        rel="noopener noreferrer"
+      >Abrir GitHub ↗</a>
       <button type="button" class="btn btn-small" data-close-dialog>Cerrar</button>
     </div>
   </div>

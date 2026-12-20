@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-20T05:01:07.137Z",
+  "runId": "2026-12-20",
+  "target": 1000,
+  "durationMs": 206942,
+  "catalog": {
+    "assets": 1000,
+    "version": "2026.12.19"
+  },
+  "queue": {
+    "total": 1000,
+    "bySource": {
+      "github": 500,
+      "npm": 450,
+      "openvsx": 50
+    },
+    "byCategory": {
+      "design": 337,
+      "code": 151,
+      "audio": 149,
+      "fonts": 102,
+      "video": 74,
+      "extensions": 73,
+      "tools": 55,
+      "color": 36,
+      "textures": 23
+    },
+    "byLicense": {
+      "MIT": 689,
+      "Apache-2.0": 117,
+      "GPL-3.0": 53,
+      "AGPL-3.0": 25,
+      "OFL-1.1": 20,
+      "BSD-3-Clause": 19,
+      "ISC": 15,
+      "LGPL-2.1": 9,
+      "CC0-1.0": 9,
+      "BSD-2-Clause": 8,
+      "GPL-2.0": 8,
+      "LGPL-3.0": 7,
+      "MPL-2.0": 6,
+      "Unlicense": 4,
+      "Zlib": 4,
+      "CC-BY-4.0": 2,
+      "CC-BY-SA-4.0": 2,
+      "0BSD": 1,
+      "EUPL-1.2": 1,
+      "EPL-2.0": 1
+    },
+    "newest": [
+      "npm-fontkit",
+      "npm-tw-animate-css",
+      "npm-canvas",
+      "npm-railroad-diagrams",
+      "npm-react-colorful",
+      "npm-napi-rs-canvas",
+      "npm-webpack-bundle-analyzer",
+      "npm-postcss-svgo",
+      "npm-mapbox-tiny-sdf",
+      "npm-capsizecss-unpack",
+      "npm-property-information",
+      "npm-svg-pathdata",
+      "npm-stackblur-canvas",
+      "npm-fontkitten",
+      "npm-fontace",
+      "npm-react-smooth",
+      "npm-retext-smartypants",
+      "npm-qrcode",
+      "npm-resvg-resvg-js",
+      "npm-roughjs",
+      "npm-exceljs",
+      "npm-tailwindcss-animate",
+      "npm-react-transition-group",
+      "npm-mini-svg-data-uri"
+    ]
+  },
+  "run": {
+    "discovered": 2239,
+    "added": 2239,
+    "kept": 0,
+    "addedInQueue": 1000,
+    "dropped": 1239,
+    "pruned": 0,
+    "bySource": {
+      "github": 1150,
+      "npm": 1039,
+      "openvsx": 50
+    },
+    "queries": {
+      "github": 30,
+      "npm": 23,
+      "openvsx": 20
+    },
+    "requests": 294,
+    "errors": []
+  }
+}

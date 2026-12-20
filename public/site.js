@@ -7,10 +7,20 @@
 
   var root = document.documentElement;
   var body = document.body;
+
+  function normalizeBase(value) {
+    var path = String(value || "/").replace(/\/+/g, "/");
+    if (path.charAt(0) !== "/") path = "/" + path;
+    if (path.charAt(path.length - 1) !== "/") path += "/";
+    return path;
+  }
+
+  var BASE = normalizeBase(body.getAttribute("data-base") || "/");
   var CONFIG = {
     repo: body.getAttribute("data-repo") || "",
     branch: body.getAttribute("data-branch") || "main",
     contact: body.getAttribute("data-contact") || "",
+    api: body.getAttribute("data-api") || "",
     uploads: body.getAttribute("data-uploads") !== "false",
     licenses: body.getAttribute("data-licenses") !== "false",
   };
@@ -19,11 +29,15 @@
   var KIT_KEY = "flmx-kit-v1";
   var THEME_ORDER = ["auto", "day", "night"];
   var THEME_LABELS = { auto: "Auto", day: "Día", night: "Noche" };
-  var THEME_ICONS = { auto: "[◐]", day: "[☀]", night: "[☾]" };
+  var THEME_ICONS = { auto: "◐", day: "○", night: "●" };
   var KIT_DATA = null;
   var kit = readKit();
 
   /* — Utilidades — */
+
+  function route(path) {
+    return BASE + String(path || "").replace(/^\/+/, "");
+  }
 
   function $(selector, scope) {
     return (scope || document).querySelector(selector);
@@ -140,7 +154,7 @@
     root.setAttribute("data-theme-mode", mode);
     root.style.colorScheme = theme;
     var meta = $('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", theme === "dark" ? "#0b0b0a" : "#f4f1e9");
+    if (meta) meta.setAttribute("content", theme === "dark" ? "#111110" : "#f5f2ea");
     var icon = $("#theme-icon");
     var label = $("#theme-label");
     var button = $("#theme-toggle");
@@ -232,8 +246,12 @@
     $$("[data-kit]").forEach(function (button) {
       var active = kitHas(button.getAttribute("data-kit"));
       button.setAttribute("aria-pressed", String(active));
-      button.textContent = active ? "✓" : "+";
       button.classList.toggle("is-active", active);
+      var icon = button.querySelector("[data-kit-icon]");
+      var label = button.querySelector("[data-kit-label]");
+      if (icon) icon.textContent = active ? "✓" : "+";
+      else button.textContent = active ? "✓" : "+";
+      if (label) label.textContent = active ? "En tu kit" : "Añadir a mi kit";
       var title = button.getAttribute("data-title") || "este recurso";
       button.setAttribute("aria-label", (active ? "Quitar " : "Añadir ") + title + (active ? " de tu kit" : " a tu kit"));
     });
@@ -244,7 +262,7 @@
 
   function loadKitData() {
     if (KIT_DATA) return Promise.resolve(KIT_DATA);
-    return fetch("/catalogo.json")
+    return fetch(route("catalogo.json"))
       .then(function (response) {
         if (!response.ok) throw new Error("catalog");
         return response.json();
@@ -266,7 +284,7 @@
     if (asset.origin === "external" && asset.source && asset.source.url) {
       url = asset.source.url;
     } else if (asset.files && asset.files.length) {
-      url = window.location.origin + "/" + String(asset.files[0].path).replace(/^\//, "");
+      url = window.location.origin + route(String(asset.files[0].path).replace(/^\/+/, ""));
     }
     return (
       "«" + asset.title + "» — " + author + ". " + site + ". Licencia: " + license + "." + (url ? " " + url : "")
@@ -316,7 +334,7 @@
 
       var link = document.createElement("a");
       link.className = "btn btn-small";
-      link.href = "/recurso/" + asset.id;
+      link.href = route("recurso/" + asset.id + "/");
       link.textContent = "Abrir";
 
       var remove = document.createElement("button");
@@ -674,7 +692,8 @@
     };
 
     setStatus(options.status, "Enviando solicitud…");
-    return fetch("/api/request", {
+    if (!CONFIG.api) return Promise.resolve(dispatchRequest(options));
+    return fetch(CONFIG.api, {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify(payload),

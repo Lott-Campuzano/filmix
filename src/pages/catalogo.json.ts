@@ -1,9 +1,12 @@
 import type { APIRoute } from "astro";
-import { assets, categoryFor, authorName, licenseOf, sourceName } from "../lib/catalog";
+import { assets, catalog, categoryFor, authorName, licenseOf, sourceName } from "../lib/catalog";
 
 export const GET: APIRoute = () => {
+  // El catálogo se actualiza a mano; la fecha refleja la última edición real.
+  const updated = catalog.updated || catalog.version || new Date().toISOString().slice(0, 10);
+
   const payload = {
-    updated: new Date().toISOString().slice(0, 10),
+    updated,
     assets: assets.map((asset) => {
       const license = licenseOf(asset);
       return {

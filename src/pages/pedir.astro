@@ -3,9 +3,10 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import { categories } from "../lib/catalog";
 import { licenses } from "../lib/licenses";
 import { site } from "../lib/site";
+import { href } from "../lib/paths";
 
 const proposalLicenses = Object.values(licenses)
-  .filter((license) => license.kind !== "platform" && license.id !== "CUSTOM")
+  .filter((license) => license.kind === "public" || license.kind === "permissive" || license.kind === "copyleft")
   .sort((a, b) => a.name.localeCompare(b.name, "es"));
 ---
 
@@ -13,38 +14,40 @@ const proposalLicenses = Object.values(licenses)
   title="Pedir un recurso o una licencia"
   description="Propón un recurso abierto para el catálogo de FLMX o solicita un permiso especial. Requisitos, licencias aceptadas y cómo se revisa."
 >
-  <header class="border-b border-line">
-    <div class="shell py-12 sm:py-16">
-      <p class="kicker">Solicitudes · abiertas a cualquiera</p>
-      <h1 class="display mt-4 max-w-5xl text-[clamp(3rem,9vw,6.6rem)]">
-        Trae algo<br />bueno<span class="text-accent">.</span>
-      </h1>
-      <p class="lede mt-6 max-w-2xl">
-        Si usas un recurso abierto que debería estar aquí, propónlo. Si necesitas un permiso que va
-        más allá de su licencia, pídelo desde la ficha del recurso. El owner revisa y responde en
-        público.
-      </p>
-      <div class="mt-6 flex flex-wrap gap-2">
-        <a class="chip" href="#carga">Proponer un recurso</a>
-        <a class="chip" href="#licencia">Solicitar una licencia</a>
-        <a class="chip" href="#requisitos">Requisitos</a>
+  <header class="page-head">
+    <div class="shell page-head-inner">
+      <div>
+        <p class="kicker">Solicitudes · abiertas a cualquiera</p>
+        <h1 class="title-xl mt-4">Trae algo bueno.</h1>
+      </div>
+      <div>
+        <p class="lede">
+          Si usas un recurso abierto que debería estar aquí, propónlo. Si necesitas un permiso que va
+          más allá de su licencia, pídelo desde la ficha del recurso. El owner revisa y responde en
+          público.
+        </p>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <a class="chip" href="#carga">Proponer un recurso</a>
+          <a class="chip" href="#licencia">Solicitar una licencia</a>
+          <a class="chip" href="#requisitos">Requisitos</a>
+        </div>
       </div>
     </div>
   </header>
 
-  <section class="shell py-12" id="carga">
+  <section class="shell section-tight" id="carga">
     <div class="grid gap-10 lg:grid-cols-[1.15fr_0.85fr]">
       <div>
         <p class="kicker">Solicitud de carga</p>
-        <h2 class="display mt-3 text-4xl">Propón un recurso.</h2>
+        <h2 class="title-lg mt-3">Propón un recurso.</h2>
         <p class="mt-4 max-w-xl text-sm leading-relaxed text-muted">
           Rellena lo que sepas. Cuanta más información haya sobre la licencia y el autor, más rápido
-          se puede revisar. La solicitud se envía al owner; si el envío directo no está disponible,
-          se abre como issue público en GitHub y, si el navegador lo bloquea, el sitio te dará el
-          texto para copiar.
+          se puede revisar. El sitio es estático: la solicitud se abre como issue público en GitHub
+          con todos los datos ya redactados. Si el navegador bloquea la pestaña, el sitio te da el
+          texto para copiarlo y enviarlo al owner.
         </p>
 
-        <form id="upload-form" class="mt-6 border border-line bg-panel p-5">
+        <form id="upload-form" class="form-panel mt-6">
           <input type="text" name="website" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <div class="grid gap-4 sm:grid-cols-2">
             <label class="field sm:col-span-2">
@@ -105,11 +108,11 @@ const proposalLicenses = Object.values(licenses)
 
           <label class="mt-4 flex items-start gap-2 text-xs leading-relaxed text-muted">
             <input class="mt-0.5 accent-accent" type="checkbox" required />
-            <span>Confirmo que el recurso es mío o tengo permiso para proponerlo. Entiendo que el owner puede guardar mi contacto para responder y que, si se usa GitHub, la solicitud será pública.</span>
+            <span>Confirmo que el recurso es mío o tengo permiso para proponerlo. Entiendo que la solicitud será pública en GitHub y que el owner puede guardar mi contacto para responder.</span>
           </label>
 
           <div class="mt-4 flex flex-wrap items-center gap-2">
-            <button type="submit" class="btn btn-primary btn-small">Enviar solicitud →</button>
+            <button type="submit" class="btn btn-primary btn-small">Abrir solicitud en GitHub →</button>
             <a class="btn btn-small" href="#requisitos">Leer requisitos</a>
           </div>
           <div id="upload-status" class="status" role="status"></div>
@@ -120,7 +123,7 @@ const proposalLicenses = Object.values(licenses)
         <div class="card p-5">
           <p class="kicker">Qué pasa después</p>
           <ol class="mt-3 space-y-3 text-sm leading-relaxed text-muted">
-            <li><strong class="text-fg">1.</strong> La solicitud llega al owner o se abre como issue público si el envío directo no está disponible.</li>
+            <li><strong class="text-fg">1.</strong> La solicitud se abre como issue público en el repositorio.</li>
             <li><strong class="text-fg">2.</strong> El owner revisa la licencia y el autor en la fuente original.</li>
             <li><strong class="text-fg">3.</strong> Si encaja, se escribe la ficha y se publica con crédito.</li>
             <li><strong class="text-fg">4.</strong> Si no encaja, se explica el motivo en el mismo hilo.</li>
@@ -130,14 +133,14 @@ const proposalLicenses = Object.values(licenses)
         <div class="card p-5">
           <p class="kicker">No hace falta</p>
           <ul class="mt-3 space-y-2 text-sm leading-relaxed text-muted">
-            <li>Subir archivos ni crear una cuenta aquí.</li>
+            <li>Subir archivos ni crear una cuenta en FLMX.</li>
             <li>Tener el recurso alojado en FLMX.</li>
             <li>Que sea tuyo: también puedes proponer recursos de otros, siempre que la licencia lo permita.</li>
           </ul>
         </div>
 
         <div class="callout">
-          <p class="font-pixel text-[10px] uppercase tracking-[0.16em] text-accent">Contacto directo</p>
+          <p class="panel-title accent">Contacto directo</p>
           <p class="mt-2 text-sm leading-relaxed text-muted">
             {site.contactEmail
               ? `También puedes escribir a ${site.contactEmail}.`
@@ -149,11 +152,11 @@ const proposalLicenses = Object.values(licenses)
   </section>
 
   <section class="border-y border-line bg-panel" id="licencia">
-    <div class="shell py-12">
-      <div class="grid gap-8 lg:grid-cols-[1fr_1fr] lg:items-center">
+    <div class="shell section-tight">
+      <div class="grid gap-8 lg:grid-cols-2 lg:items-center">
         <div>
           <p class="kicker">Solicitud de licencia</p>
-          <h2 class="display mt-3 text-4xl">Un permiso, por escrito.</h2>
+          <h2 class="title-lg mt-3">Un permiso, por escrito.</h2>
           <p class="mt-4 max-w-xl text-sm leading-relaxed text-muted">
             Las licencias abiertas ya permiten muchos usos. Si el tuyo queda fuera —redistribuir un
             recurso dentro de un producto, usarlo en un encargo de cliente, adaptarlo y venderlo— abre
@@ -166,28 +169,28 @@ const proposalLicenses = Object.values(licenses)
           </p>
         </div>
         <div class="card p-5">
-          <p class="font-pixel text-[10px] uppercase tracking-[0.16em] text-accent">Cómo hacerlo</p>
+          <p class="panel-title accent">Cómo hacerlo</p>
           <ol class="mt-3 space-y-3 text-sm leading-relaxed text-muted">
             <li><strong class="text-fg">1.</strong> Abre el catálogo y entra en la ficha del recurso.</li>
             <li><strong class="text-fg">2.</strong> Baja hasta «¿Necesitas un permiso concreto?».</li>
             <li><strong class="text-fg">3.</strong> Describe el proyecto y el tipo de uso.</li>
             <li><strong class="text-fg">4.</strong> Envía la solicitud y espera la respuesta del owner.</li>
           </ol>
-          <a class="btn btn-primary btn-small mt-4" href="/catalogo">Buscar el recurso →</a>
+          <a class="btn btn-primary btn-small mt-4" href={href("/catalogo")}>Buscar el recurso →</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="shell py-12" id="requisitos">
+  <section class="shell section-tight" id="requisitos">
     <p class="kicker">Requisitos</p>
-    <h2 class="display mt-3 text-4xl">Lo que se revisa.</h2>
+    <h2 class="title-lg mt-3">Lo que se revisa.</h2>
 
     <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {[
         {
           title: "Licencia verificable",
-          body: "CC0, CC BY, CC BY-SA, MIT, Apache, GPL, OFL, BSD, dominio público o licencia de plataforma con términos claros. Nada de «free» sin texto legal.",
+          body: "CC0, dominio público, CC BY, CC BY-SA, MIT, Apache, GPL, LGPL, MPL, OFL, BSD, ISC o Zlib. Nada de «free» sin texto legal ni licencias solo para uso personal.",
         },
         {
           title: "Autor identificable",
@@ -211,18 +214,18 @@ const proposalLicenses = Object.values(licenses)
         },
       ].map((item) => (
         <article class="card p-5">
-          <h3 class="font-display text-xl font-black">{item.title}</h3>
+          <h3 class="font-display text-xl font-bold tracking-tight">{item.title}</h3>
           <p class="mt-2 text-sm leading-relaxed text-muted">{item.body}</p>
         </article>
       ))}
     </div>
 
     <div class="callout mt-6">
-      <p class="font-pixel text-[10px] uppercase tracking-[0.16em] text-accent">Sobre los recursos de Procreate, VS Code y JetBrains</p>
-      <p class="mt-2 text-sm leading-relaxed text-muted">
-        Solo se publican extensiones, pinceles o plugins con licencia abierta o términos que permitan
-        el uso y la cita. Las herramientas propietarias pueden aparecer como enlace a su
-        documentación oficial, pero no se redistribuyen ni se presentan como recursos libres.
+      <p class="panel-title accent">Solo licencias abiertas</p>
+      <p class="mt-2 max-w-3xl text-sm leading-relaxed text-muted">
+        Quedan fuera las licencias cerradas, las ediciones gratuitas con cuenta obligatoria o uso
+        no comercial y cualquier término que no permita reutilizar el recurso. Tampoco se aceptan
+        recursos que solo se pueden usar en el ecosistema cerrado de una aplicación.
       </p>
     </div>
   </section>

@@ -1,13 +1,14 @@
 import type { APIRoute } from "astro";
 import { assets, catalog } from "../lib/catalog";
+import { SITE_ORIGIN, href } from "../lib/paths";
 
-const base = "https://flmx.vercel.app";
-const pages = ["/", "/catalogo", "/fuentes", "/gracias", "/como-funciona", "/legal", "/pedir"];
+const pages = ["/", "/catalogo", "/fuentes", "/novedades", "/gracias", "/como-funciona", "/legal", "/pedir"];
 const updated = catalog.updated || new Date().toISOString().slice(0, 10);
+const absolute = (path: string) => SITE_ORIGIN + href(path);
 
 const urls = [
-  ...pages.map((path) => ({ loc: base + path, priority: path === "/" ? "1.0" : "0.8" })),
-  ...assets.map((asset) => ({ loc: `${base}/recurso/${asset.id}`, priority: "0.6" })),
+  ...pages.map((path) => ({ loc: absolute(path), priority: path === "/" ? "1.0" : "0.8" })),
+  ...assets.map((asset) => ({ loc: absolute(`/recurso/${asset.id}`), priority: "0.6" })),
 ];
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>

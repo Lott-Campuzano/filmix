@@ -8,6 +8,7 @@
     "dev": "astro dev",
     "start": "astro dev",
     "validate": "node tools/validate.mjs",
+    "discover": "node tools/discover-daily.mjs",
     "check:links": "node tools/check-links.mjs",
     "build": "node tools/validate.mjs --quiet && astro build",
     "build:astro": "astro build",

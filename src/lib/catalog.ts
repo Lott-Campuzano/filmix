@@ -1,5 +1,6 @@
 import raw from "../data/catalog.json";
 import { licenseMeta, licenses, type LicenseMeta } from "./licenses";
+import { SITE_URL } from "./paths";
 
 export type MediaSample = {
   type: "video" | "audio";
@@ -161,7 +162,7 @@ export function creditText(asset: Asset, absolute = false): string {
   const license = licenseOf(asset);
   const url = isLocal(asset)
     ? absolute
-      ? `${"https://flmx.vercel.app"}/${(asset.files?.[0]?.path || "").replace(/^\//, "")}`
+      ? `${SITE_URL}/${(asset.files?.[0]?.path || "").replace(/^\//, "")}`
       : asset.files?.[0]?.path || ""
     : asset.source?.url || "";
   const parts = [`«${asset.title}»`, `— ${authorName(asset)}.`];
@@ -173,13 +174,13 @@ export function creditText(asset: Asset, absolute = false): string {
 
 export function paletteOf(asset: Asset): [string, string, string] {
   const palette = asset.preview?.palette ?? [];
-  return [palette[0] || "#0b0b0a", palette[1] || "#f4f1e9", palette[2] || "#c8ff3d"];
+  return [palette[0] || "#181715", palette[1] || "#ece8dd", palette[2] || "#e06a4b"];
 }
 
 export function previewLabel(asset: Asset): string {
   if (asset.preview?.label) return asset.preview.label;
   const parts = asset.title.trim().split(/\s+/).slice(0, 2);
-  return parts.map((part) => part.charAt(0).toUpperCase()).join("") || "FX";
+  return parts.map((part) => part.charAt(0).toUpperCase()).join("") || "FL";
 }
 
 export function hashFor(value: string): number {
@@ -234,9 +235,9 @@ export function sourceList(): string[] {
 }
 
 const SPOTLIGHT_IDS = [
-  "openmax-opengrain",
+  "design-threejs",
   "font-fraunces",
-  "video-mixkit-transitions",
+  "video-blender-open-movies",
   "tex-polyhaven-hdris",
 ];
 

@@ -1,38 +1,51 @@
 # Solicitudes
 
 Cualquiera puede proponer un recurso o pedir un permiso. Solo el owner publica.
+El sitio es estático en GitHub Pages, así que no hay backend propio obligatorio.
 
-## Dos canales
+## Canales
 
 | Canal | Cuándo | Visibilidad |
 | --- | --- | --- |
-| `/api/request` + Supabase | Configuración completa | Privada para el owner. |
-| Issue de GitHub | Sin Supabase, error 502/503 o fallo de red | Pública. |
-| Texto para copiar | Navegador bloquea la pestaña o no hay repo configurado | La persona decide cómo enviarlo. |
+| Issue de GitHub | Por defecto (`data-api` vacío) | Pública, redactada por quien la envía. |
+| `POST` a `PUBLIC_FLMX_API` | Si se define esa variable y el endpoint responde `{ "ok": true }` | Según el endpoint propio. |
+| Texto para copiar | El navegador bloquea la pestaña, no hay repo configurado o la API falla | La persona decide cómo enviarlo. |
 
-El cliente intenta primero la API. Si responde `503 not_configured`, `502
-storage_failed` o hay un fallo de red, cae al flujo de GitHub sin perder el
-texto.
+Sin `PUBLIC_FLMX_API`, el cliente abre directamente un issue nuevo en
+`https://github.com/Lott-Campuzano/filmix/issues/new` con título, cuerpo y
+etiqueta. Si `window.open` se bloquea, `FallbackDialog` muestra el texto
+completo para copiarlo.
 
-## Solicitud de carga
+Si `PUBLIC_FLMX_API` está definido, el cliente hace primero `POST` con
+`{ kind, title, body, requester, contact, website, page, fields }`. Si la API
+responde `503`, `404`, `5xx` o hay fallo de red, cae al issue de GitHub sin
+perder el texto. La CSP solo permite conexiones al propio origen (`connect-src
+'self'`), así que para usar una API externa habría que ampliarla en
+`src/layouts/BaseLayout.astro`.
+
+## Solicitud de carga (`/pedir`)
+
+Etiqueta de GitHub: `asset-request`.
 
 Campos:
 
 - nombre del recurso;
 - categoría;
 - formato principal;
-- licencia propuesta;
+- licencia propuesta (solo abiertas);
 - enlace de referencia;
 - nombre y contacto, opcionales;
 - descripción y utilidad;
 - consentimiento.
 
-El cuerpo se guarda tal cual en `payload.body` y los campos del formulario en
-`payload.fields`. El asunto es `[Carga] {título} — {categoría}`.
+El cuerpo del issue empieza por `<!-- flmx:upload-request -->` y el asunto es
+`[Carga] {título} - {categoría}`.
 
-## Solicitud de licencia
+## Solicitud de licencia (ficha de recurso)
 
-Se envía desde la ficha de un recurso. Campos:
+Etiqueta de GitHub: `license-request`.
+
+Campos:
 
 - `assetId` y `assetName`;
 - tipo de uso (`personal`, `commercial`, `client`, `education`,
@@ -48,7 +61,8 @@ derechos** hasta que el owner responda.
 ## Qué revisa el owner
 
 1. Que el recurso exista y el enlace sea oficial.
-2. Que la licencia permita el uso propuesto o que el autor pueda concederlo.
+2. Que la licencia sea abierta y permita el uso propuesto, o que el autor pueda
+   concederlo.
 3. Que el crédito sea suficiente.
 4. Que no haya binarios de terceros ni contenido dudoso.
 5. Que el uso solicitado no contradiga la licencia original.
@@ -56,23 +70,25 @@ derechos** hasta que el owner responda.
 ## Respuesta y registro
 
 - Si se acepta una carga, se publica una ficha con `source`, `license`,
-  `updated` y `verified`.
+  `updated` y `verified`, manteniendo 1000 recursos exactos.
 - Si se concede un permiso especial, se añade a `data/license-grants.json`.
-- Si se rechaza, se explica el motivo.
-- Las solicitudes con datos personales se revisan y se limpian cuando ya no
-  son necesarias.
+- Si se rechaza, se explica el motivo en el mismo issue.
+- Los issues con datos personales se cierran cuando la solicitud deja de ser
+  necesaria; no se copian a otros sitios.
 
 ## Privacidad
 
-- Con Supabase, la solicitud no es pública; solo la lee el owner.
+- Un issue de GitHub es público: quien lo envía decide qué datos pone.
 - El correo de contacto es opcional en las cargas y obligatorio en las
   licencias para poder responder.
-- No se usa cookies ni analítica.
+- No se usan cookies ni analítica.
 - El formulario incluye un honeypot (`website`) que los bots suelen rellenar.
+- Los límites de longitud los comprueba el formulario; GitHub limita el tamaño
+  del issue.
 
-## Rate limiting
+## Si algún día hay backend
 
-La función valida longitudes y descarta el honeypot. Para una protección más
-fuerte, añade rate limiting en Vercel Firewall o un límite por IP en Supabase.
-No se implementa un contador en memoria porque las funciones serverless no
-comparten estado de forma fiable.
+Un endpoint propio solo tiene sentido si se quiere recibir solicitudes
+privadas. Debe aceptar el JSON anterior, validar longitudes, descartar el
+honeypot, limitar la tasa por IP y responder `{ "ok": true }`. El navegador
+nunca debe hablar con una base de datos directamente.

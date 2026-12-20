@@ -5,6 +5,7 @@ import SiteFooter from "../components/SiteFooter.astro";
 import KitDialog from "../components/KitDialog.astro";
 import FallbackDialog from "../components/FallbackDialog.astro";
 import { site } from "../lib/site";
+import { asset, href, stripBase, BASE, SITE_ORIGIN } from "../lib/paths";
 
 interface Props {
   title?: string;
@@ -17,25 +18,53 @@ interface Props {
 const {
   title = site.title,
   description = site.description,
-  image = "/assets/og-flmx.svg",
+  image = asset("/assets/og-flmx.svg"),
   noindex = false,
   bodyClass = "",
 } = Astro.props;
 
-const canonical = new URL(Astro.url.pathname, Astro.site ?? "https://flmx.vercel.app");
+const origin = (Astro.site?.origin || SITE_ORIGIN).replace(/\/+$/, "");
+const canonical = origin + href(stripBase(Astro.url.pathname));
 const fullTitle = title.includes("FLMX") ? title : `${title} — FLMX`;
+const apiEndpoint = import.meta.env.PUBLIC_FLMX_API ?? "";
+
+const csp = import.meta.env.PROD
+  ? [
+      "default-src 'self'",
+      "img-src 'self' data: https:",
+      "media-src 'self' https:",
+      "font-src 'self'",
+      "style-src 'self' 'unsafe-inline'",
+      "script-src 'self'",
+      "connect-src 'self'",
+      "frame-src 'none'",
+      "object-src 'none'",
+      "base-uri 'self'",
+      "form-action 'self'",
+      "manifest-src 'self'",
+    ].join("; ")
+  : "";
+
+const fontCss = `
+@font-face{font-family:"Inter";src:url("${asset("/assets/fonts/inter-latin.woff2")}") format("woff2");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";src:url("${asset("/assets/fonts/inter-latin-ext.woff2")}") format("woff2");font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"JetBrains Mono";src:url("${asset("/assets/fonts/jetbrains-mono-latin.woff2")}") format("woff2");font-weight:100 800;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"JetBrains Mono";src:url("${asset("/assets/fonts/jetbrains-mono-latin-ext.woff2")}") format("woff2");font-weight:100 800;font-style:normal;font-display:swap;unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+`;
 ---
 
 <!doctype html>
-<html lang="es" data-theme="dark">
+<html lang="es" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {csp && <meta http-equiv="Content-Security-Policy" content={csp} />}
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <meta name="theme-color" content="#0b0b0a" />
-    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#f5f2ea" />
+    <meta name="color-scheme" content="light dark" />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
 
     <meta property="og:type" content="website" />
@@ -44,33 +73,35 @@ const fullTitle = title.includes("FLMX") ? title : `${title} — FLMX`;
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={new URL(image, canonical)} />
+    <meta property="og:image" content={new URL(image, `${origin}/`)} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={new URL(image, canonical)} />
+    <meta name="twitter:image" content={new URL(image, `${origin}/`)} />
 
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/favicon.svg" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href={asset("/favicon.svg")} />
+    <link rel="apple-touch-icon" href={asset("/favicon.svg")} />
+    <link rel="manifest" href={asset("/site.webmanifest")} />
+    <link rel="alternate" type="application/json" href={href("/catalogo.json")} title="Catálogo FLMX en JSON" />
 
+    <style is:inline set:html={fontCss}></style>
     <link
       rel="preload"
-      href="/assets/fonts/inter-latin.woff2"
+      href={asset("/assets/fonts/inter-latin.woff2")}
       as="font"
       type="font/woff2"
       crossorigin
     />
     <link
       rel="preload"
-      href="/assets/fonts/jetbrains-mono-latin.woff2"
+      href={asset("/assets/fonts/jetbrains-mono-latin.woff2")}
       as="font"
       type="font/woff2"
       crossorigin
     />
 
-    <script is:inline src="/theme-boot.js"></script>
-    <script is:inline src="/site.js" defer></script>
+    <script is:inline src={asset("/theme-boot.js")}></script>
+    <script is:inline src={asset("/site.js")} defer></script>
   </head>
 
   <body
@@ -78,6 +109,8 @@ const fullTitle = title.includes("FLMX") ? title : `${title} — FLMX`;
     data-repo={site.repo}
     data-branch={site.branch}
     data-contact={site.contactEmail}
+    data-base={`${BASE}/`}
+    data-api={apiEndpoint}
     data-uploads={String(site.requests.uploads)}
     data-licenses={String(site.requests.licenses)}
   >

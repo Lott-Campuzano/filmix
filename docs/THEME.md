@@ -1,6 +1,8 @@
 # Tema y tipografía
 
-FLMX cambia de tema según la hora local y permite forzarlo manualmente.
+FLMX cambia de tema según la hora local y permite forzarlo manualmente. La
+dirección visual es de archivo editorial: papel y tinta, una sola tinta de
+acento (terracota), sin degradados decorativos ni mosaicos.
 
 ## Modos
 
@@ -8,9 +10,11 @@ FLMX cambia de tema según la hora local y permite forzarlo manualmente.
 - `day`: claro.
 - `night`: oscuro.
 
-La preferencia se guarda en `localStorage` con la clave `flmx-theme`.
+La preferencia se guarda en `localStorage` con la clave `flmx-theme`. El valor
+almacenado es `auto`, `day` o `night`; el DOM recibe `data-theme="light"` o
+`data-theme="dark"` y `data-theme-mode` con el modo elegido.
 `public/theme-boot.js` se ejecuta antes del primer pintado para evitar el
-parpadeo y aplica `data-theme` al elemento `<html>`.
+parpadeo y también actualiza `meta[name="theme-color"]`.
 
 ## Orden del botón
 
@@ -18,8 +22,8 @@ parpadeo y aplica `data-theme` al elemento `<html>`.
 Auto → Día → Noche → Auto
 ```
 
-El botón está en el encabezado y usa `aria-pressed` y texto visible. El cambio
-se anuncia en la región de estado.
+El botón está en el encabezado, usa `aria-pressed`, icono (`◐`, `○`, `●`) y
+texto visible. El cambio se anuncia en la región de estado.
 
 ## Tipografías
 
@@ -27,45 +31,59 @@ Solo hay dos familias, autoalojadas en `public/assets/fonts/`:
 
 | Familia | Uso | Licencia |
 | --- | --- | --- |
-| **Inter** | Texto, párrafos, interfaz | SIL OFL 1.1 |
-| **JetBrains Mono** | Titulares, etiquetas, metadatos y código | SIL OFL 1.1 |
+| **Inter** | Texto, títulos, interfaz | SIL OFL 1.1 |
+| **JetBrains Mono** | Etiquetas, metadatos, cifras y código | SIL OFL 1.1 |
 
-Se cargan con `@font-face`, `font-display: swap` y `unicode-range` para latín y
-latín extendido. No hay peticiones a Google Fonts ni a CDN de fuentes.
+Se declaran con `@font-face` en `BaseLayout.astro` (en producción se inyectan
+en línea, sin archivos CSS externos de fuentes), con `font-display: swap` y
+preload de los pesos principales. No hay peticiones a Google Fonts ni a CDN de
+fuentes.
 
 Variables en `src/styles/global.css`:
 
 ```css
 --font-sans: "Inter", system-ui, sans-serif;
---font-display: "JetBrains Mono", ui-monospace, monospace;
---font-pixel: "JetBrains Mono", ui-monospace, monospace;
+--font-display: "Inter", system-ui, sans-serif;
+--font-mono: "JetBrains Mono", ui-monospace, monospace;
+--font-pixel: "JetBrains Mono", ui-monospace, monospace; /* alias heredado */
 ```
 
-`--font-pixel` se conserva como alias para las etiquetas pequeñas; no implica
-una tercera tipografía.
+`--font-pixel` solo se conserva como alias de `--font-mono` para utilidades
+antiguas; no es una tercera tipografía.
 
 ## Tokens de color
 
-Los tokens viven en `src/styles/global.css` y cambian con `[data-theme="day"]`
-y `[data-theme="night"]`:
+Los tokens viven en `src/styles/global.css`. El tema oscuro es el valor por
+defecto en `:root`/`[data-theme="dark"]` y el claro en
+`[data-theme="light"]`:
 
-- `--c-bg`, `--c-panel`, `--c-line`, `--c-fg`, `--c-muted`;
-- `--c-accent` (lima), `--c-hot` (magenta), `--c-cool` (cian).
+| Token | Noche | Día |
+| --- | --- | --- |
+| `--c-bg` | `#111110` | `#f5f2ea` |
+| `--c-fg` | `#ece8dd` | `#17150f` |
+| `--c-panel` | `#181715` | `#fbf9f3` |
+| `--c-panel2` | `#211f1c` | `#ebe6da` |
+| `--c-line` | `#2f2d28` | `#d8d2c3` |
+| `--c-muted` | `#a39d8f` | `#686254` |
+| `--c-accent` | `#e06a4b` | `#b23a22` |
+| `--c-cool` | `#7fb2bd` | `#2e5c68` |
 
-Las tarjetas, insignias y previews usan `color-mix()` para adaptarse al tema
-sin duplicar reglas.
+Tailwind v4 los expone con `@theme` como `--color-bg`, `--color-fg`,
+`--color-panel`, `--color-line`, `--color-muted`, `--color-accent`, etc. Las
+tarjetas, insignias y previews usan `color-mix()` para adaptarse al tema sin
+duplicar reglas.
 
 ## Tipos de licencia
 
-La insignia de cada tarjeta y ficha usa:
+La insignia de cada tarjeta y ficha usa solo tres clases de licencia abierta:
 
-- `badge-kind-public`: dominio público;
-- `badge-kind-permissive`: MIT, Apache, BSD, ISC, OFL;
-- `badge-kind-copyleft`: GPL, LGPL, MPL, AGPL, CC BY-SA;
-- `badge-kind-platform`: licencias de plataforma;
-- `badge-kind-freeware` / `badge-kind-personal`: uso personal;
-- `badge-kind-proprietary` / `badge-kind-custom`: cerradas o a medida;
-- `badge-legacy`: recursos antiguos.
+- `badge-kind-public`: dominio público / CC0;
+- `badge-kind-permissive`: MIT, Apache, BSD, ISC, OFL, Zlib, BSL, Unlicense;
+- `badge-kind-copyleft`: GPL, LGPL, MPL, AGPL, EPL, EUPL, CC BY-SA;
+- `badge-legacy`: recursos antiguos o sin mantenimiento.
+
+No existen insignias de licencias propietarias, de plataforma ni de freeware
+porque esos recursos no entran al catálogo.
 
 ## Probar
 

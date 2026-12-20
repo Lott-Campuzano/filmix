@@ -1,33 +1,35 @@
 ---
 import { footerNav, site } from "../lib/site";
+import { href } from "../lib/paths";
 
 const year = new Date().getFullYear();
+const isExternal = (target: string) => /^https?:\/\//i.test(target);
 ---
 
-<footer class="mt-24 border-t border-line bg-panel">
-  <div class="shell grid gap-10 py-12 md:grid-cols-[1.4fr_repeat(3,1fr)]">
+<footer class="site-footer">
+  <div class="shell footer-grid">
     <div>
-      <a href="/" class="font-display text-3xl font-black leading-none tracking-[-0.06em]">FLMX</a>
-      <p class="mt-3 max-w-xs text-sm leading-relaxed text-muted">
-        Un repositorio comunitario para creativos e ingenieros. Recursos abiertos, enlazados a su
-        fuente original y con la licencia a la vista.
+      <a href={href("/")} class="brand" aria-label={`${site.name}, inicio`}>
+        FLMX<span class="brand-dot" aria-hidden="true"></span>
+      </a>
+      <p class="mt-4 max-w-xs text-sm leading-relaxed text-muted">
+        Un archivo abierto de recursos para quien diseña, programa, graba y edita. Todo se enlaza a
+        su fuente original y cada ficha muestra la licencia.
       </p>
-      <p class="mt-4 font-pixel text-[10px] uppercase tracking-[0.16em] text-muted">
-        Curado por {site.author}
-      </p>
+      <p class="mono-label mt-5">Curado por {site.author}</p>
     </div>
 
     {footerNav.map((column) => (
       <div>
-        <h2 class="font-pixel text-[10px] uppercase tracking-[0.18em] text-accent">{column.title}</h2>
-        <ul class="mt-3 space-y-2">
+        <h2 class="footer-title">{column.title}</h2>
+        <ul class="mt-4 space-y-2.5">
           {column.links.map((link) => (
             <li>
               <a
-                href={link.href}
-                class="text-sm text-muted transition hover:text-fg"
-                rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                target={link.href.startsWith("http") ? "_blank" : undefined}
+                href={isExternal(link.href) ? link.href : href(link.href)}
+                class="footer-link"
+                rel={isExternal(link.href) ? "noopener noreferrer" : undefined}
+                target={isExternal(link.href) ? "_blank" : undefined}
               >{link.label}</a>
             </li>
           ))}
@@ -37,9 +39,9 @@ const year = new Date().getFullYear();
   </div>
 
   <div class="border-t border-line">
-    <div class="shell flex flex-col gap-2 py-5 text-[11px] text-muted sm:flex-row sm:items-center sm:justify-between">
+    <div class="shell footer-bottom">
       <span>© {year} {site.name}. Código del sitio bajo MIT; cada recurso conserva su licencia.</span>
-      <span class="font-pixel uppercase tracking-[0.12em]">Sin tracking · Sin cookies · Sin reuploads</span>
+      <span class="mono-label">Sin cookies · Sin analítica · Sin reuploads</span>
     </div>
   </div>
 </footer>

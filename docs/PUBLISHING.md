@@ -5,27 +5,29 @@ el sitio. La frontera de escritura es el permiso de escritura del repositorio.
 
 ## Flujo semanal
 
-1. **Descubrir.** Buscar recursos nuevos, repositorios de GitHub/GitLab,
-   proyectos legacy, VST, sistemas operativos creativos y herramientas de
-   estudio.
+1. **Revisar la cola.** Abrir `tools/inbox/queue.json` (o `/novedades/`) y las
+   solicitudes abiertas en GitHub (`label:asset-request`, `label:license-request`).
 2. **Verificar.** Abrir la fuente oficial y comprobar:
    - autor o comunidad;
-   - licencia exacta y enlace a su texto;
+   - licencia exacta y enlace a su texto (solo abiertas: públicas, permisivas o
+     copyleft);
    - si hay coste adicional o funciones de pago;
    - si requiere cuenta en la web del autor;
    - sistemas y hosts compatibles;
    - que el enlace no sea un reupload, acortador o archivo ejecutable directo.
-3. **Catalogar.** Añadir el objeto a `src/data/catalog.json` con `updated` y
-   `verified` en la fecha del cambio.
+3. **Catalogar.** Añadir o sustituir el objeto en `src/data/catalog.json` con
+   `updated` y `verified` en la fecha del cambio. El catálogo debe mantener
+   exactamente 1000 recursos: si entra uno, sale otro de menor valor.
 4. **Validar.**
    ```bash
    npm run validate
    npm run check:links
    npm run build
    ```
-5. **Revisar.** Leer el diff, comprobar que no haya precios ni lenguaje de
-   tienda, y que el crédito y el agradecimiento estén completos.
-6. **Publicar.** Commit y push a `main`. Vercel construye y despliega.
+5. **Revisar.** Leer el diff, comprobar que no haya lenguaje de tienda ni
+   precios, y que el crédito y el agradecimiento estén completos.
+6. **Publicar.** Commit y push a `main`. GitHub Actions valida y despliega en
+   GitHub Pages (`https://lott-campuzano.github.io/filmix/`).
 7. **Anotar.** Dejar en el mensaje de commit qué se añadió, qué se verificó y
    qué enlaces fallaron.
 
@@ -56,16 +58,16 @@ Copia una ficha existente de la misma categoría y cambia los campos. Mínimo:
     "editor": "Comunidad Ejemplo",
     "thanks": "Gracias a Comunidad Ejemplo por publicar Ejemplo con una licencia clara."
   },
-  "preview": { "kind": "code", "label": "EJ", "palette": ["#0b0b0a", "#f4f1e9", "#c8ff3d"] },
-  "updated": "2026-12-09",
-  "verified": "2026-12-09"
+  "preview": { "kind": "code", "label": "EJ", "palette": ["#181715", "#ece8dd", "#e06a4b"] },
+  "updated": "2026-12-19",
+  "verified": "2026-12-19"
 }
 ```
 
 Reglas de estilo:
 
 - Español claro, sin superlativos de venta.
-- Nada de “gratis”, “0 €”, “precio” ni “tienda”.
+- Nada de «gratis», «precio» ni lenguaje de tienda.
 - Si algo tiene coste, usar `cost` y `costNote`.
 - Si requiere cuenta, usar `account` y `accountNote`.
 - `legacy: true` para proyectos antiguos, archivados o sin mantenimiento.
@@ -79,8 +81,21 @@ Reglas de estilo:
 4. Declarar cada archivo en `files` con una ruta relativa a `public/`.
 5. Ejecutar el validador: comprobará existencia, ruta y tamaño máximo (20 MB).
 
-No se redistribuyen binarios de terceros. Para esos casos se usa `origin:
-"external"` y se enlaza a la fuente oficial.
+No se redistribuyen binarios de terceros. Para esos casos se usa
+`origin: "external"` y se enlaza a la fuente oficial.
+
+## Promover un candidato del inbox
+
+1. Abrir el enlace del candidato en GitHub, npm u Open VSX y localizar el
+   archivo `LICENSE` o la licencia declarada en la fuente.
+2. Comprobar que la licencia normalizada coincide con la del catálogo. Si hay
+   duda o es compuesta/ambigua, se descarta.
+3. Verificar autor, cuenta requerida, coste y plataformas.
+4. Escribir la ficha en español (el resumen del inbox es solo la descripción
+   original de la fuente, sin traducir).
+5. Elegir qué ficha de menor valor sale para mantener los 1000 recursos.
+6. Quitar el candidato de `tools/inbox/queue.json` en el mismo commit (opcional
+   pero recomendable, para que la cola refleje lo pendiente).
 
 ## Verificar enlaces
 
@@ -101,8 +116,9 @@ Un 403 o 429 puede ser bloqueo a bots; ábrelo a mano antes de descartarlo.
 
 ## Revisar una solicitud
 
-Las solicitudes llegan a `flmx_requests` (Supabase) y, si hay Resend, al correo
-del owner. Sin configuración llegan como issue de GitHub.
+Las solicitudes llegan como issues públicos de GitHub (etiquetas
+`asset-request`, `upload-request` o `license-request`). Si alguien envía el
+texto por otro canal, se atiende igual.
 
 1. Leer el recurso y el enlace.
 2. Verificar la licencia en la fuente original.
@@ -112,14 +128,15 @@ del owner. Sin configuración llegan como issue de GitHub.
 6. Si se concede un permiso especial, añadirlo a `data/license-grants.json`.
 7. Si se rechaza, explicar el motivo sin juicios sobre la persona.
 
-## Despliegue en Vercel
+## Despliegue en GitHub Pages
 
-- Framework: Astro.
-- Build: `npm run build`.
-- Output: `dist`.
-- Variables: ver `.env.example`.
-- `vercel.json` aplica CSP, seguridad y caché.
-- No se usa GitHub Pages.
+- Fuente de Pages: **GitHub Actions** (`build_type: workflow`).
+- Workflow: `.github/workflows/deploy-pages.yml` (push a `main`, diario a las
+  05:41 UTC y manual).
+- `SITE_URL=https://lott-campuzano.github.io`, `BASE_PATH=/filmix`.
+- Salida: `dist/`, subida con `actions/upload-pages-artifact` y publicada con
+  `actions/deploy-pages`.
+- `public/.nojekyll` evita el procesado Jekyll.
 
 Antes de dar por buena una semana:
 
@@ -129,5 +146,7 @@ npm run check:links
 npm run build
 ```
 
-Y comprobar en producción `/`, `/catalogo`, una ficha, `/legal`, `/pedir`,
-`/sitemap.xml` y que el formulario responde (API o fallback).
+Y comprobar en producción `https://lott-campuzano.github.io/filmix/`, el
+catálogo, una ficha, `/fuentes/`, `/novedades/`, `/gracias/`, `/legal/`,
+`/pedir/`, `/sitemap.xml` y que el formulario abre el issue o muestra el texto
+copiable.

@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /owner
+Disallow: /filmix/owner/
 
-Sitemap: https://flmx.vercel.app/sitemap.xml
+Sitemap: https://lott-campuzano.github.io/filmix/sitemap.xml

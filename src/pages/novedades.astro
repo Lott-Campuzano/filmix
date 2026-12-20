@@ -1,0 +1,383 @@
+---
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { assets, categories, catalog } from "../lib/catalog";
+import { site } from "../lib/site";
+import { href } from "../lib/paths";
+
+type Candidate = {
+  id: string;
+  source: "github" | "npm" | "openvsx" | string;
+  title: string;
+  url: string;
+  repo?: string;
+  homepage?: string;
+  author?: string;
+  license: string;
+  category?: string;
+  summary?: string;
+  topics?: string[];
+  metrics?: { stars?: number; weekly?: number; downloads?: number; version?: string };
+  pushedAt?: string;
+  score?: number;
+  firstSeen?: string;
+};
+
+type Latest = {
+  generatedAt?: string;
+  runId?: string;
+  target?: number;
+  durationMs?: number;
+  catalog?: { assets?: number; version?: string };
+  queue?: {
+    total?: number;
+    bySource?: Record<string, number>;
+    byCategory?: Record<string, number>;
+    byLicense?: Record<string, number>;
+  };
+  run?: {
+    discovered?: number;
+    added?: number;
+    kept?: number;
+    addedInQueue?: number;
+    dropped?: number;
+    pruned?: number;
+    bySource?: Record<string, number>;
+    queries?: Record<string, number>;
+    errors?: string[];
+  };
+};
+
+type Queue = { updated?: string; target?: number; pending?: Candidate[] };
+
+function readInbox<T>(name: string): T | null {
+  try {
+    // En el build de Astro, process.cwd() es la raíz del proyecto.
+    return JSON.parse(readFileSync(resolve(process.cwd(), "tools", "inbox", name), "utf8")) as T;
+  } catch {
+    return null;
+  }
+}
+
+const latest = readInbox<Latest>("latest.json");
+const queue = readInbox<Queue>("queue.json");
+const pending = Array.isArray(queue?.pending) ? queue!.pending : [];
+const preview = pending.slice(0, 24);
+
+const categoryName = new Map(categories.map((category) => [category.id, category.name]));
+const sourceName: Record<string, string> = { github: "GitHub", npm: "npm", openvsx: "Open VSX" };
+const formatNumber = (value: number | undefined) =>
+  typeof value === "number" ? value.toLocaleString("es-ES") : "—";
+
+function signalFor(candidate: Candidate) {
+  if (candidate.source === "github") return `${formatNumber(candidate.metrics?.stars)} estrellas`;
+  if (candidate.source === "npm") return `${formatNumber(candidate.metrics?.weekly)}/semana`;
+  if (candidate.source === "openvsx") return `${formatNumber(candidate.metrics?.downloads)} descargas`;
+  return "—";
+}
+
+const total = pending.length;
+const target = latest?.target || queue?.target || 1000;
+const runId = latest?.runId || queue?.updated || "";
+const generated = latest?.generatedAt ? latest.generatedAt.slice(0, 10) : runId;
+const discovered = latest?.run?.discovered ?? 0;
+const repo = site.repo;
+const inboxUrl = `https://github.com/${repo}/blob/${site.branch}/tools/inbox/queue.json`;
+const workflowUrl = `https://github.com/${repo}/blob/${site.branch}/.github/workflows/discover-daily.yml`;
+const actionsUrl = `https://github.com/${repo}/actions/workflows/discover-daily.yml`;
+const catalogUrl = `https://github.com/${repo}/blob/${site.branch}/src/data/catalog.json`;
+
+const bySource = Object.entries(latest?.queue?.bySource || {});
+const byCategory = Object.entries(latest?.queue?.byCategory || {});
+const byLicense = Object.entries(latest?.queue?.byLicense || {}).slice(0, 10);
+
+const steps = [
+  {
+    n: "01",
+    title: "Buscar",
+    body: "Cada día, a las 04:23 UTC, la función recorre temas y palabras clave de GitHub, npm y Open VSX. No usa cuentas ni servicios de pago: solo APIs públicas.",
+  },
+  {
+    n: "02",
+    title: "Filtrar",
+    body: "Descarta lo que ya está en el catálogo o en la propia cola, exige una licencia abierta reconocible, descarta repositorios archivados, forks, paquetes genéricos sin relación creativa y proyectos de agentes o infraestructura.",
+  },
+  {
+    n: "03",
+    title: "Proponer",
+    body: "Ordena por señales públicas (estrellas, descargas, actividad), reparte la cola entre fuentes y guarda como máximo 1000 candidatos pendientes en tools/inbox. La búsqueda nunca toca el catálogo.",
+  },
+  {
+    n: "04",
+    title: "Revisar y publicar",
+    body: "Solo el owner promueve candidatos. Abre la licencia original, comprueba el autor, traduce y escribe la ficha en español, ejecuta la validación y hace commit. Nada entra sin revisión humana.",
+  },
+];
+
+const checks = [
+  "Licencia abierta real: CC0, dominio público, permisiva o copyleft. Las expresiones ambiguas quedan fuera.",
+  "Autor identificable y fuente oficial enlazable. Sin reuploads ni acortadores.",
+  "Coste y cuenta: si la herramienta exige pago o registro para funcionar, no entra.",
+  "Ficha en español, con muestra visual o sonora cuando exista y agradecimiento explícito.",
+  "Validación completa (npm run validate) y build antes de publicar en GitHub Pages.",
+];
+---
+
+<BaseLayout
+  title="Descubrimiento diario"
+  description="Cómo funciona la búsqueda diaria de recursos abiertos de FLMX: hasta 1000 candidatos nuevos al día en una cola de revisión que solo el owner puede promover al catálogo."
+>
+  <header class="page-head">
+    <div class="shell page-head-inner">
+      <div>
+        <p class="kicker">Descubrimiento diario</p>
+        <h1 class="title-xl mt-4">Lo que entra mañana se busca hoy.</h1>
+      </div>
+      <div>
+        <p class="lede">
+          Una función programada rastrea fuentes abiertas y deja hasta {target.toLocaleString("es-ES")}
+          candidatos nuevos al día en una cola de revisión. La cola propone; el owner comprueba y publica.
+          Nada entra en el catálogo de forma automática.
+        </p>
+        <div class="mt-5 flex flex-wrap gap-2">
+          <a class="chip" href="#cola">Ver la cola</a>
+          <a class="chip" href="#proceso">Cómo funciona</a>
+          <a class="chip" href="#reglas">Qué se revisa</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="shell section-tight">
+    <dl class="stats-strip">
+      <div class="stat">
+        <dt>Pendientes en la cola</dt>
+        <dd>{total}</dd>
+      </div>
+      <div class="stat">
+        <dt>Encontrados en la última pasada</dt>
+        <dd>{discovered}</dd>
+      </div>
+      <div class="stat">
+        <dt>Recursos publicados</dt>
+        <dd>{assets.length}</dd>
+      </div>
+      <div class="stat">
+        <dt>Última búsqueda</dt>
+        <dd class="text-lg">{generated || "—"}</dd>
+      </div>
+    </dl>
+    <p class="mono-label mt-4">
+      Catálogo {catalog.version} · cola actualizada {queue?.updated || runId || "sin ejecuciones"} · objetivo {target}
+    </p>
+  </section>
+
+  <section class="shell section-tight" id="proceso">
+    <div class="section-head">
+      <div>
+        <p class="kicker">El proceso</p>
+        <h2 class="title-lg mt-3">Buscar no es publicar.</h2>
+      </div>
+      <p class="max-w-md text-sm leading-relaxed text-muted">
+        El flujo vive en <code class="font-mono text-xs">.github/workflows/discover-daily.yml</code> y en
+        <code class="font-mono text-xs">tools/discover-daily.mjs</code>. Se ejecuta cada día y también a mano
+        desde Actions.
+      </p>
+    </div>
+
+    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      {steps.map((step) => (
+        <div class="step">
+          <p class="step-num">{step.n}</p>
+          <h3>{step.title}</h3>
+          <p>{step.body}</p>
+        </div>
+      ))}
+    </div>
+
+    <div class="callout mt-8">
+      <p class="panel-title accent">Solo el owner publica</p>
+      <p class="mt-2 max-w-3xl text-sm leading-relaxed text-muted">
+        El robot de descubrimiento solo escribe en <code class="font-mono text-xs">tools/inbox/</code>. No
+        modifica <code class="font-mono text-xs">src/data/catalog.json</code> ni se autodespliega. Cuando el owner
+        promueve un candidato, el cambio pasa por validación y build antes de llegar a GitHub Pages.
+      </p>
+      <div class="mt-4 flex flex-wrap gap-2">
+        <a class="btn btn-small" href={inboxUrl} target="_blank" rel="noopener noreferrer">
+          Ver la cola en GitHub <span aria-hidden="true">↗</span>
+        </a>
+        <a class="btn btn-small btn-ghost" href={workflowUrl} target="_blank" rel="noopener noreferrer">
+          Leer el workflow <span aria-hidden="true">↗</span>
+        </a>
+        <a class="btn btn-small btn-ghost" href={actionsUrl} target="_blank" rel="noopener noreferrer">
+          Historial de ejecuciones <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-y border-line bg-panel" id="cola">
+    <div class="shell section-tight">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Cola de revisión</p>
+          <h2 class="title-lg mt-3">Candidatos pendientes.</h2>
+        </div>
+        <p class="max-w-md text-sm leading-relaxed text-muted">
+          {total > 0
+            ? `Se muestran los ${preview.length} candidatos con mayor puntuación automática de ${total}. La puntuación solo ordena la revisión: no es una valoración ni una garantía de licencia.`
+            : "La cola está vacía ahora mismo. La próxima ejecución diaria la volverá a llenar con candidatos nuevos."}
+        </p>
+      </div>
+
+      {preview.length > 0 ? (
+        <>
+          <div class="table-wrap mt-6">
+            <table class="table-flmx">
+              <thead>
+                <tr>
+                  <th>Recurso</th>
+                  <th>Categoría sugerida</th>
+                  <th>Licencia</th>
+                  <th>Fuente</th>
+                  <th>Señal</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody>
+                {preview.map((candidate) => (
+                  <tr>
+                    <td>
+                      <a
+                        class="link font-medium"
+                        href={candidate.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {candidate.title}
+                      </a>
+                      {candidate.author && (
+                        <div class="mono-label mt-1">{candidate.author}</div>
+                      )}
+                      {candidate.summary && (
+                        <p class="mt-1 max-w-md text-xs leading-relaxed text-muted">
+                          {candidate.summary.length > 130 ? `${candidate.summary.slice(0, 130).trim()}…` : candidate.summary}
+                        </p>
+                      )}
+                    </td>
+                    <td>{categoryName.get(candidate.category || "") || candidate.category || "—"}</td>
+                    <td class="whitespace-nowrap font-mono text-xs">{candidate.license}</td>
+                    <td class="whitespace-nowrap">{sourceName[candidate.source] || candidate.source}</td>
+                    <td class="whitespace-nowrap font-mono text-xs">{signalFor(candidate)}</td>
+                    <td><span class="tag">Pendiente</span></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="mt-4 text-xs leading-relaxed text-muted">
+            Las descripciones son las originales de la fuente, sin traducir ni editar, para que la revisión
+            parta del texto real. La categoría es una sugerencia automática por palabras clave.
+            {total > preview.length && (
+              <>
+                {" "}Los {total - preview.length} candidatos restantes están en{" "}
+                <a class="link" href={inboxUrl} target="_blank" rel="noopener noreferrer">tools/inbox/queue.json</a>.
+              </>
+            )}
+          </p>
+        </>
+      ) : (
+        <div class="empty-state mt-6">
+          <p class="title-md">Sin candidatos pendientes.</p>
+          <p class="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-muted">
+            La función diaria se ejecuta en GitHub Actions y rellena la cola automáticamente. También puedes
+            proponer un recurso directamente.
+          </p>
+          <div class="mt-5 flex flex-wrap justify-center gap-2">
+            <a class="btn btn-primary btn-small" href={href("/pedir")}>Proponer un recurso →</a>
+            <a class="btn btn-small" href={actionsUrl} target="_blank" rel="noopener noreferrer">Ver Actions ↗</a>
+          </div>
+        </div>
+      )}
+    </div>
+  </section>
+
+  {total > 0 && (
+    <section class="shell section-tight">
+      <p class="kicker">Reparto de la cola</p>
+      <h2 class="title-lg mt-3">De dónde salen y cómo se reparten.</h2>
+      <div class="mt-8 grid gap-8 lg:grid-cols-3">
+        <div>
+          <h3 class="panel-title">Por fuente</h3>
+          <dl class="meta-list mt-4">
+            {bySource.map(([key, value]) => (
+              <div>
+                <dt>{sourceName[key] || key}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        <div>
+          <h3 class="panel-title">Por categoría sugerida</h3>
+          <dl class="meta-list mt-4">
+            {byCategory.map(([key, value]) => (
+              <div>
+                <dt>{categoryName.get(key) || key}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        <div>
+          <h3 class="panel-title">Por licencia</h3>
+          <dl class="meta-list mt-4">
+            {byLicense.map(([key, value]) => (
+              <div>
+                <dt class="font-mono text-xs">{key}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="border-t border-line bg-panel" id="reglas">
+    <div class="shell section-tight">
+      <div class="grid gap-10 lg:grid-cols-[0.85fr_1.15fr]">
+        <div>
+          <p class="kicker">Revisión del owner</p>
+          <h2 class="title-lg mt-3">Qué se comprueba antes de publicar.</h2>
+          <p class="mt-4 text-sm leading-relaxed text-muted">
+            La cola automática prioriza y ahorra tiempo, pero la decisión final siempre es humana. Un
+            candidato con muchos puntos puede quedarse fuera; uno con pocos puede entrar si la ficha y la
+            licencia son impecables.
+          </p>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <a class="btn btn-primary btn-small" href={catalogUrl} target="_blank" rel="noopener noreferrer">
+              Ver catalog.json <span aria-hidden="true">↗</span>
+            </a>
+            <a class="btn btn-small btn-ghost" href={href("/owner")}>Consola del owner</a>
+          </div>
+        </div>
+        <ul class="grid content-start gap-3">
+          {checks.map((item) => (
+            <li class="flex gap-3 border border-line bg-bg p-4 text-sm leading-relaxed text-muted">
+              <span class="font-mono text-accent" aria-hidden="true">—</span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="mt-8 flex flex-wrap gap-2.5">
+        <a class="btn btn-primary" href={href("/pedir")}>Proponer un recurso →</a>
+        <a class="btn" href={href("/como-funciona")}>Cómo funciona FLMX</a>
+        <a class="btn btn-ghost" href={href("/catalogo")}>Explorar el catálogo</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
