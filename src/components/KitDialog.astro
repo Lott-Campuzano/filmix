@@ -1,0 +1,30 @@
+<dialog id="kit-dialog" aria-labelledby="kit-title">
+  <div class="dialog-inner">
+    <div class="dialog-head">
+      <div>
+        <p class="kicker">Tu selección</p>
+        <h2 id="kit-title" class="text-3xl">Mi kit</h2>
+      </div>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Cerrar">×</button>
+    </div>
+
+    <p class="mt-3 text-sm leading-relaxed text-muted">
+      El kit vive solo en este navegador. Sirve para reunir recursos y copiar los créditos
+      completos cuando vayas a publicar.
+    </p>
+
+    <div id="kit-list" class="mt-4"></div>
+    <p id="kit-empty" class="mt-6 border border-dashed border-line p-6 text-center text-sm text-muted">
+      Tu kit está vacío. Añade recursos con el botón <span class="font-pixel text-[10px] text-accent">+</span>.
+    </p>
+
+    <div id="kit-status" class="status" role="status"></div>
+
+    <div class="modal-actions">
+      <button type="button" class="btn btn-primary btn-small" id="kit-copy">Copiar créditos</button>
+      <button type="button" class="btn btn-small" id="kit-clear">Vaciar kit</button>
+      <a class="btn btn-small" href="/legal#creditos">Cómo acreditar</a>
+      <button type="button" class="btn btn-small" data-close-dialog>Cerrar</button>
+    </div>
+  </div>
+</dialog>

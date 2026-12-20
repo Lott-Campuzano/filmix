@@ -1,0 +1,44 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "astro",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self' https://github.com; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; img-src 'self' data: https://acescentral.com https://alpinejs.dev https://ambientcg.com https://api.fontsource.org https://assets-eu-01.kc-usercontent.com https://assets.mixkit.co https://astro.build https://bradlc.gallerycdn.vsassets.io https://bulma.io https://cdn.coverr.co https://cdn.freesound.org https://cdn.polyhaven.com https://cdn.prod.website-files.com https://cdn.shopify.com https://cdn.undraw.co https://chakra-ui.com https://charliermarsh.gallerycdn.vsassets.io https://cline.bot https://d1tq2834awssza.cloudfront.net https://d2hn7jzlo6ol55.cloudfront.net https://dbaeumer.gallerycdn.vsassets.io https://devicescss.xyz https://esbenp.gallerycdn.vsassets.io https://eslint.org https://excalidraw.com https://feathericons.com https://getbootstrap.com https://heroicons.com https://iconoir.com https://icons.getbootstrap.com https://images.pexels.com https://images.unsplash.com https://img.daisyui.com https://img.fortawesome.com https://kenney.nl https://lucide.dev https://luts.iwltbap.com https://mermaid.js.org https://mui.com https://neovim.io https://opengraph.githubassets.com https://phosphoricons.com https://picocss.com https://pixelarticons.com https://pkief.gallerycdn.vsassets.io https://raw.githubusercontent.com https://ritwickdey.gallerycdn.vsassets.io https://simpleicons.org https://site-assets.plasmic.app https://storage.googleapis.com https://storybook.js.org https://studio.blender.org https://swiperjs.com https://tabler.io https://tailwindcss.com https://threejs.org https://ui.shadcn.com https://usernamehw.gallerycdn.vsassets.io https://velvetyne.fr https://videojs.org https://videos.pexels.com https://vite.dev https://www.audacityteam.org https://www.dicebear.com https://www.fontshare.com https://www.gimp.org https://www.nordtheme.com https://www.theleagueofmoveabletype.com https://yeun.github.io https://yt3.googleusercontent.com https://yt3.ggpht.com https://bedroomproducersblog.com https://www.pianobook.co.uk https://www.gstatic.com; media-src 'self' https://assets.mixkit.co https://cdn.coverr.co https://cdn.freesound.org https://videos.pexels.com https://storage.googleapis.com https://cdn.polyhaven.com; upgrade-insecure-requests"
+        },
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+        },
+        { "key": "Cross-Origin-Opener-Policy", "value": "same-origin" }
+      ]
+    },
+    {
+      "source": "/assets/fonts/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/_astro/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/site.js",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    }
+  ],
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/owner.html", "destination": "/owner", "permanent": true },
+    { "source": "/404.html", "destination": "/404", "permanent": false }
+  ]
+}

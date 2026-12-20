@@ -1,215 +1,133 @@
-# Publicar en Filmix
+# Publicar y mantener FLMX
 
-Solo el owner publica. No hay una contraseña de administrador en el sitio: la
-autorización real es el **permiso de escritura del repositorio de GitHub**. Este
-documento explica cómo crear el token, usar el panel, usar el CLI y desplegar sin
-romper el catálogo.
+Solo el owner publica. Cualquiera puede pedir una carga o una licencia desde
+el sitio. La frontera de escritura es el permiso de escritura del repositorio.
 
-## 1. Requisitos
+## Flujo semanal
 
-- Una cuenta de GitHub con permiso de escritura sobre el repositorio.
-- Un token **fine-grained** limitado a ese repositorio.
-- Node.js 20 o superior para el CLI y la validación.
-- Python 3 solo si quieres regenerar las LUTs o servir el sitio en local.
+1. **Descubrir.** Buscar recursos nuevos, repositorios de GitHub/GitLab,
+   proyectos legacy, VST, sistemas operativos creativos y herramientas de
+   estudio.
+2. **Verificar.** Abrir la fuente oficial y comprobar:
+   - autor o comunidad;
+   - licencia exacta y enlace a su texto;
+   - si hay coste adicional o funciones de pago;
+   - si requiere cuenta en la web del autor;
+   - sistemas y hosts compatibles;
+   - que el enlace no sea un reupload, acortador o archivo ejecutable directo.
+3. **Catalogar.** Añadir el objeto a `src/data/catalog.json` con `updated` y
+   `verified` en la fecha del cambio.
+4. **Validar.**
+   ```bash
+   npm run validate
+   npm run check:links
+   npm run build
+   ```
+5. **Revisar.** Leer el diff, comprobar que no haya precios ni lenguaje de
+   tienda, y que el crédito y el agradecimiento estén completos.
+6. **Publicar.** Commit y push a `main`. Vercel construye y despliega.
+7. **Anotar.** Dejar en el mensaje de commit qué se añadió, qué se verificó y
+   qué enlaces fallaron.
 
-No necesitas npm, bundler ni backend.
+## Añadir un recurso externo
 
-## 2. Crear el token fine-grained
+Copia una ficha existente de la misma categoría y cambia los campos. Mínimo:
 
-1. Abre GitHub → **Settings** → **Developer settings** → **Personal access tokens** →
-   **Fine-grained tokens** → **Generate new token**.
-2. **Repository access:** *Only select repositories* → elige tu `filmix`.
-3. **Permissions:**
-   - **Contents:** Read and write.
-   - **Issues:** Read and write.
-   - **Metadata:** Read (se añade sola).
-4. Pon una caducidad corta (30–90 días). No uses un token clásico con permisos de más.
-5. Genera y copia el token (`github_pat_…`). No lo pegues en el repositorio, en un issue
-   ni en un chat.
-
-El panel y el CLI solo necesitan `Contents` para publicar. `Issues` es para listar y
-cerrar solicitudes desde el panel.
-
-### Si el token se filtra
-
-1. Revócalo en GitHub inmediatamente.
-2. Revisa la actividad reciente del repositorio y los commits.
-3. Crea un token nuevo con la misma caducidad corta.
-4. Si hubo commits no autorizados, usa `git revert` o restaura la rama desde un commit
-   conocido y revisa la protección de rama.
-
-## 3. Publicar con el panel web
-
-1. Abre `owner.html` en el sitio desplegado (o en local).
-2. Rellena:
-   - **Repositorio:** `usuario/filmix`.
-   - **Rama:** normalmente `main`.
-   - **Token:** el token fine-grained.
-3. Pulsa **Conectar**. El panel comprueba el repo, la rama y los permisos.
-4. En la pestaña **Publicar**, completa el formulario:
-   - categoría y título;
-   - resumen y descripción;
-   - etiquetas y versión;
-   - licencia base y nota;
-   - archivos (máximo 20 MB cada uno);
-   - README propio o uno generado.
-5. Marca la confirmación de derechos y pulsa **Publicar asset**.
-
-El panel crea los blobs, un árbol y **un solo commit** con:
-
-```text
-assets/<categoria>/<slug>/…
-assets/catalog.json
-assets/catalog.js
+```json
+{
+  "id": "tools-ejemplo",
+  "title": "Ejemplo",
+  "category": "tools",
+  "origin": "external",
+  "summary": "Una frase clara.",
+  "description": "Qué es, para quién y qué permite.",
+  "tags": ["etiqueta"],
+  "formats": ["Standalone"],
+  "license": "GPL-3.0",
+  "author": "Comunidad Ejemplo",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "compatibility": ["Standalone"],
+  "cost": "none",
+  "account": "none",
+  "repo": "https://github.com/ejemplo/proyecto",
+  "source": {
+    "site": "Ejemplo",
+    "url": "https://ejemplo.org/",
+    "editor": "Comunidad Ejemplo",
+    "thanks": "Gracias a Comunidad Ejemplo por publicar Ejemplo con una licencia clara."
+  },
+  "preview": { "kind": "code", "label": "EJ", "palette": ["#0b0b0a", "#f4f1e9", "#c8ff3d"] },
+  "updated": "2026-12-09",
+  "verified": "2026-12-09"
+}
 ```
 
-Si algo falla antes de actualizar la rama, no se publica nada. Si el commit se crea
-pero el despliegue falla, el código sigue en `main` y puedes revertirlo.
+Reglas de estilo:
 
-### Recordar el token
+- Español claro, sin superlativos de venta.
+- Nada de “gratis”, “0 €”, “precio” ni “tienda”.
+- Si algo tiene coste, usar `cost` y `costNote`.
+- Si requiere cuenta, usar `account` y `accountNote`.
+- `legacy: true` para proyectos antiguos, archivados o sin mantenimiento.
+- `repo` solo si existe un repositorio real.
 
-La casilla **Recordar en esta pestaña** guarda el token en `sessionStorage`. Se borra al
-cerrar la pestaña y nunca se escribe en el repositorio. Si no la marcas, el token vive
-solo en memoria. No uses el panel en un equipo compartido.
+## Añadir un recurso local
 
-### Protección de rama
+1. Crear la carpeta dentro de `public/assets/{categoria}/`.
+2. Copiar solo archivos propios o con permiso explícito.
+3. Añadir un `README.md` con autoría, licencia y fecha.
+4. Declarar cada archivo en `files` con una ruta relativa a `public/`.
+5. Ejecutar el validador: comprobará existencia, ruta y tamaño máximo (20 MB).
 
-Si `main` exige pull request o prohíbe pushes directos, el panel fallará al actualizar la
-referencia. En ese caso:
+No se redistribuyen binarios de terceros. Para esos casos se usa `origin:
+"external"` y se enlaza a la fuente oficial.
 
-1. Publica en una rama con el CLI (`--commit`, sin `--push` o con push a tu rama).
-2. Abre un pull request.
-3. Deja que CI valide y fusiona.
-
-## 4. Publicar con el CLI
-
-El CLI copia archivos al árbol, actualiza el catálogo, valida y restaura el catálogo si
-la validación falla.
-
-### Añadir un asset
+## Verificar enlaces
 
 ```bash
-node tools/publish.mjs \
-  --category davinci-resolve \
-  --title "Mi LUT" \
-  --summary "LUT cálida para exteriores" \
-  --description "LUT de 17 puntos pensada para footage log." \
-  --files ./mi-lut/README.md,./mi-lut/mi-lut.cube \
-  --license CC0-1.0 \
-  --license-note "LUT original dedicada al dominio público." \
-  --tags lut,exterior,log \
-  --version 1.0.0 \
-  --commit
+node tools/check-links.mjs
+node tools/check-links.mjs --all       # incluye pósters y muestras
+node tools/check-links.mjs --timeout=20000 --concurrency=4
 ```
 
-- `--files` acepta rutas relativas separadas por comas.
-- Si no pasas `--readme`, el CLI genera un `README.md` a partir de los metadatos.
-- `--dry-run` muestra el plan sin escribir.
-- `--force` permite usar una carpeta existente.
-- `--commit` hace `git add -A` y `git commit`; `--push` hace además `git push`.
-- Los nombres se normalizan: espacios a guiones y caracteres no seguros fuera.
+Genera `tools/link-report.json`. Marca:
 
-### Emitir una licencia
+- HTTP sin cifrar;
+- acortadores;
+- descargas binarias directas;
+- enlaces 4xx/5xx o inaccesibles.
+
+Un 403 o 429 puede ser bloqueo a bots; ábrelo a mano antes de descartarlo.
+
+## Revisar una solicitud
+
+Las solicitudes llegan a `flmx_requests` (Supabase) y, si hay Resend, al correo
+del owner. Sin configuración llegan como issue de GitHub.
+
+1. Leer el recurso y el enlace.
+2. Verificar la licencia en la fuente original.
+3. Comprobar que el autor permite el uso propuesto.
+4. Responder en el mismo canal.
+5. Si se acepta, publicar la ficha o el permiso.
+6. Si se concede un permiso especial, añadirlo a `data/license-grants.json`.
+7. Si se rechaza, explicar el motivo sin juicios sobre la persona.
+
+## Despliegue en Vercel
+
+- Framework: Astro.
+- Build: `npm run build`.
+- Output: `dist`.
+- Variables: ver `.env.example`.
+- `vercel.json` aplica CSP, seguridad y caché.
+- No se usa GitHub Pages.
+
+Antes de dar por buena una semana:
 
 ```bash
-node tools/publish.mjs license \
-  --asset resolve-teal-orange \
-  --holder "Estudio Demo" \
-  --scope commercial \
-  --project "Cortometraje" \
-  --notes "Uso en campaña durante 12 meses." \
-  --commit
+npm run validate
+npm run check:links
+npm run build
 ```
 
-- El ID se genera como `LIC-AAAA-0000`.
-- `--scope`: `personal`, `commercial`, `client`, `education`, `redistribution` u `other`.
-- `--private` guarda el titular como `Titular privado`. El JSON del repositorio es
-  público; no escribas nombres reales si no están autorizados.
-
-### Validar sin publicar
-
-```bash
-node tools/validate.mjs
-```
-
-Comprueba campos, rutas, archivos existentes, README por carpeta, tamaño, IDs de
-licencia y sincronía entre `catalog.json` y `catalog.js`.
-
-### Regenerar el catálogo
-
-```bash
-node tools/build-catalog.mjs
-```
-
-Después de editar `assets/catalog.json` a mano, ejecuta esto. No edites `catalog.js`.
-
-## 5. Estructura que se publica
-
-```text
-assets/
-├─ catalog.json                  Fuente de verdad
-├─ catalog.js                    Generado
-└─ <categoria>/<slug>/
-   ├─ README.md                  Obligatorio
-   └─ …                          Archivos del asset
-data/
-└─ license-grants.json           Registro público
-```
-
-Reglas rápidas:
-
-- Un asset por carpeta.
-- Slug en minúsculas con guiones.
-- Nada de rutas absolutas, `..` ni enlaces simbólicos.
-- Máximo 20 MB por archivo.
-- Licencia compatible con el modelo de Filmix.
-
-La especificación completa está en [`ASSET-SPEC.md`](ASSET-SPEC.md).
-
-## 6. Despliegue en Vercel
-
-El sitio no necesita build: Vercel sirve los archivos tal cual desde la raíz.
-
-1. Sube el proyecto a `main`.
-2. En Vercel, **Add New → Project** e importa `Lott-Campuzano/filmix`.
-3. Configuración: framework **Other**, *Build Command* vacío y *Output Directory*
-   la raíz (`.`).
-4. Deploy. Cada push a `main` publica automáticamente.
-5. Copia la URL de producción en `siteUrl` de `assets/site.config.js` para que el
-   panel del owner enlace al sitio correcto.
-
-El workflow `.github/workflows/validate.yml` valida el catálogo en pushes y pull
-requests. Si el despliegue falla, revisa primero la validación y luego los logs de
-Vercel.
-
-### Probar en local
-
-```bash
-python -m http.server 8080
-```
-
-Abre `http://localhost:8080`. El catálogo también funciona abriendo `index.html`
-directamente, pero las solicitudes y el registro de licencias necesitan HTTP.
-
-## 7. Revertir una publicación
-
-Si publicaste un asset equivocado:
-
-```bash
-git log --oneline -5
-git revert <commit>
-git push
-```
-
-O desde el panel, corrige el catálogo y elimina los archivos en un commit nuevo. No
-reescribas el historial de `main` si hay colaboradores: un `revert` es más seguro.
-
-## 8. Checklist antes de publicar
-
-- [ ] Tengo derechos sobre los archivos.
-- [ ] La licencia declarada es correcta.
-- [ ] El README explica qué es y cómo se usa.
-- [ ] El asset no incluye material de terceros sin permiso.
-- [ ] Los archivos pesan menos de 20 MB cada uno.
-- [ ] `node tools/validate.mjs` pasa en local.
-- [ ] El token caduca pronto y tiene permisos mínimos.
+Y comprobar en producción `/`, `/catalogo`, una ficha, `/legal`, `/pedir`,
+`/sitemap.xml` y que el formulario responde (API o fallback).

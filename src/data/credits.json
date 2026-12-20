@@ -1,0 +1,65 @@
+{
+  "updated": "2026-12-19",
+  "note": "Perfiles de autores y curadores con recursos presentes en el catálogo. Las fotos son avatares o logotipos oficiales enlazados desde sus propios perfiles. FLMX no reclama su propiedad ni sugiere afiliación: solo agradece su trabajo y enlaza a la fuente original.",
+  "profiles": [
+    {
+      "id": "poly-haven",
+      "name": "Poly Haven",
+      "mark": "PH",
+      "kind": "Comunidad",
+      "role": "HDRI, texturas y modelos 3D",
+      "bio": "Biblioteca comunitaria de HDRIs, texturas y modelos 3D bajo CC0, pensada para render, animación y game art.",
+      "photo": "https://yt3.googleusercontent.com/ytc/AIdro_kcx-QtSMyLLmfbildq8ieBaBTwyOlg2fIFjkiAdb9NSqw=s900-c-k-c0x00ffffff-no-rj",
+      "photoAlt": "Avatar oficial de Poly Haven en YouTube",
+      "photoKind": "Avatar oficial",
+      "photoSource": "https://www.youtube.com/@PolyHaven",
+      "links": [
+        { "label": "Sitio", "url": "https://polyhaven.com/" },
+        { "label": "YouTube", "url": "https://www.youtube.com/@PolyHaven" },
+        { "label": "GitHub", "url": "https://github.com/Poly-Haven" }
+      ],
+      "resources": ["Texturas"],
+      "how": "Assets enlazados desde polyhaven.com. FLMX muestra la licencia CC0 y el crédito del equipo en cada ficha.",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "kenney",
+      "name": "Kenney",
+      "mark": "KN",
+      "kind": "Estudio",
+      "role": "Assets 2D y 3D para juegos",
+      "bio": "Estudio de assets 2D y 3D para prototipos y juegos. Publica sprites, modelos, fuentes e interfaces bajo CC0.",
+      "photo": "https://yt3.googleusercontent.com/TA0Vvk0bYlIuxVzeU6OxznGQ84u-qyrvSbZ-QJgHJXnrrTbPyV-_ZblRU7IaFrTeDFA65dXWMQ=s900-c-k-c0x00ffffff-no-rj",
+      "photoAlt": "Avatar oficial de Kenney en YouTube",
+      "photoKind": "Avatar oficial",
+      "photoSource": "https://www.youtube.com/@KenneyNL",
+      "links": [
+        { "label": "Sitio", "url": "https://kenney.nl/" },
+        { "label": "YouTube", "url": "https://www.youtube.com/@KenneyNL" },
+        { "label": "GitHub", "url": "https://github.com/KenneyNL" }
+      ],
+      "resources": ["Diseño"],
+      "how": "Assets enlazados desde kenney.nl. FLMX no aloja los paquetes; cada descarga se hace en la web oficial.",
+      "verified": "2026-12-19"
+    },
+    {
+      "id": "google-fonts",
+      "name": "Google Fonts",
+      "mark": "GF",
+      "kind": "Biblioteca",
+      "role": "Fuentes de código abierto",
+      "bio": "Catálogo de fuentes de código abierto de Google. Distribuye familias bajo SIL OFL y Apache, con especímenes y descargas oficiales.",
+      "photo": "https://www.gstatic.com/images/icons/material/apps/fonts/1x/catalog/v5/opengraph_color.png",
+      "photoAlt": "Imagen oficial de Google Fonts",
+      "photoKind": "Imagen oficial",
+      "photoSource": "https://fonts.google.com/",
+      "links": [
+        { "label": "Sitio", "url": "https://fonts.google.com/" },
+        { "label": "GitHub", "url": "https://github.com/google/fonts" }
+      ],
+      "resources": ["Tipografía"],
+      "how": "Las familias se enlazan desde fonts.google.com. La ficha de FLMX muestra la licencia concreta y el crédito a sus diseñadores.",
+      "verified": "2026-12-19"
+    }
+  ]
+}

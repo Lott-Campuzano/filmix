@@ -1,170 +1,101 @@
-# Arquitectura de Filmix
+# Arquitectura
 
-Filmix es un sitio estático con un modelo de permisos delegado en GitHub. No hay
-servidor propio, base de datos ni panel con contraseña. Esa decisión es deliberada:
-menos superficie, menos secretos y una frontera de seguridad que ya existe y se audita
-en GitHub.
+FLMX es un sitio estático multipágina. No hay SPA ni base de datos en el
+camino de lectura: el catálogo se compila desde JSON y las fichas son páginas
+estáticas.
 
-## 1. Principios
-
-1. **Lectura pública, escritura restringida.** Cualquiera descarga y solicita. Solo la
-   cuenta con permiso de escritura publica.
-2. **Git es la base de datos.** El catálogo y el registro de licencias son archivos
-   versionados. Cada cambio tiene commit, autor y historial.
-3. **La seguridad no vive en el cliente.** Una contraseña en JavaScript sería teatro.
-   La autorización real es el permiso del repositorio.
-4. **Validación antes de publicar.** El panel y el CLI validan el catálogo; CI repite la
-   validación antes de desplegar.
-5. **Sin dependencias innecesarias.** HTML, CSS y JS nativos. Cero npm en producción.
-
-## 2. Diagrama
+## Flujo
 
 ```text
-                         ┌──────────────────────────────┐
-                         │      Hosting estático        │
-                         │  index.html · styles.css     │
-                         │  app.js · assets/catalog.js  │
-                         └──────────────┬───────────────┘
-                                        │ lectura
-        visitante ──────────────────────┤
-                                        │
-                    ┌───────────────────▼───────────────────┐
-                    │  Solicitud de carga / licencia        │
-                    │  issues/new?title=…&body=…&labels=…   │
-                    └───────────────────┬───────────────────┘
-                                        │
-                                  GitHub Issues
-                                        │ revisión
-                    ┌───────────────────▼───────────────────┐
-                    │              OWNER                    │
-                    │  owner.html + token fine-grained      │
-                    │  o tools/publish.mjs                  │
-                    └───────────────────┬───────────────────┘
-                                        │ commit atómico
-                    ┌───────────────────▼───────────────────┐
-                    │  main: assets + catalog.json/js       │
-                    │        data/license-grants.json       │
-                    └───────────────────┬───────────────────┘
-                                        │ Actions
-                              validar → desplegar
+src/data/catalog.json
+        │
+        ├─ src/lib/catalog.ts ──► tarjetas, fichas, filtros, JSON del kit
+        ├─ src/lib/licenses.ts ─► registro y tipo de licencia
+        └─ tools/validate.mjs ──► CI y build
+
+Astro ──► dist/ (HTML, CSS, JS, assets)
+Vercel ─► estático + api/request.js
 ```
 
-## 3. Frontera de permisos
+## Rutas
 
-| Recurso | Quién | Cómo |
-|---|---|---|
-| Sitio y assets | Todos | GET público |
-| Issues de solicitud | Cualquier cuenta de GitHub | Crear issue |
-| `main` | Solo owner / colaboradores con write | Push o API |
-| Emitir licencias | Solo owner | Panel o CLI |
-| Despliegue | Actions | Push a `main` |
+| Ruta | Contenido |
+| --- | --- |
+| `/` | Landing con categorías y destacados. |
+| `/catalogo` | Catálogo completo con filtros en cliente. |
+| `/recurso/{id}` | Ficha estática de cada recurso. |
+| `/como-funciona` | Método, autoría y criterios. |
+| `/legal` | Licencias, normas, privacidad y registro. |
+| `/pedir` | Solicitud de carga y explicación de permisos. |
+| `/owner` | Consola informativa del owner (`noindex`). |
+| `/catalogo.json` | Catálogo para el kit local. |
+| `/sitemap.xml` | Sitemap generado. |
+| `/api/request` | Recibe solicitudes y las guarda en Supabase. |
 
-No existe un formulario que escriba en el catálogo sin credenciales. El panel del owner
-pide un token; sin token, todas las llamadas de escritura fallan con 401/403.
+## Cliente
 
-### Por qué no hay contraseña de administrador en el frontend
+`public/site.js` es JS vanilla y se carga con `defer`. Gestiona:
 
-Cualquier comprobación de contraseña hecha en JavaScript puede saltarse leyendo el
-código. Si el sitio pudiera escribir con una clave embebida, esa clave sería pública.
-Por eso la escritura se hace contra la API de GitHub con el token del owner, y el
-token nunca se versiona.
+- tema automático/día/noche y `localStorage`;
+- kit local (`flmx-kit-v1`);
+- filtros por categoría, licencia, tipo, legacy, búsqueda y orden;
+- apertura de fichas y previews;
+- copia de enlaces;
+- formularios de solicitud con `fetch("/api/request")` y caída a GitHub.
 
-## 4. Datos
+No hay islas de Astro ni frameworks de cliente. La CSP permite
+`script-src 'self'`.
 
-### `assets/catalog.json`
+## Datos
 
-Fuente de verdad del catálogo. Contiene categorías y assets con metadatos, licencia y
-lista de archivos. Lo valida `tools/validate.mjs`.
+`src/data/catalog.json` contiene 193 recursos y 10 categorías. Los tipos viven
+en `src/lib/catalog.ts`. Las licencias viven en `src/lib/licenses.ts` y se
+muestran con una insignia de tipo (`pública`, `permisiva`, `copyleft`,
+`plataforma`, `freeware`, `personal`, `propietaria`, `a medida`).
 
-### `assets/catalog.js`
+`data/license-grants.json` es el registro público de permisos especiales.
+Actualmente puede estar vacío: las licencias abiertas no necesitan registro.
 
-Generado desde `catalog.json` por `tools/build-catalog.mjs`. Se sirve como script para
-que el sitio funcione incluso abriendo el HTML sin servidor. **No se edita a mano.**
-CI comprueba que ambos estén sincronizados.
+## Solicitudes
 
-### `data/license-grants.json`
+`pedir` y las fichas envían un JSON a `/api/request`. La función:
 
-Registro público de licencias aprobadas. Es un archivo del repositorio, por lo que
-**todo su contenido es público**, incluido el campo `notes`. Cuando el owner marca una
-licencia como privada, el titular se guarda como `"Titular privado"`; el nombre real no
-se escribe en el JSON público.
+1. valida tipo, longitudes, correo, honeypot y tamaño;
+2. inserta en `public.flmx_requests` con la service role key;
+3. si Resend está configurado, avisa al owner;
+4. si Supabase no está configurado o falla, responde 503/502 y el cliente cae
+   al issue público de GitHub.
 
-### `assets/site.config.js`
+La tabla tiene RLS sin políticas públicas. El navegador nunca habla con
+Supabase directamente.
 
-Configuración pública: repo, rama, URL del sitio, email de contacto y flags de
-solicitudes. Nunca contiene secretos.
+## Seguridad
 
-## 5. Flujos
+`vercel.json` aplica:
 
-### 5.1 Solicitud de carga
+- CSP con `default-src 'self'`, `script-src 'self'`, `object-src 'none'`,
+  `frame-ancestors 'none'`;
+- `X-Content-Type-Options: nosniff`;
+- `X-Frame-Options: DENY`;
+- `Referrer-Policy: strict-origin-when-cross-origin`;
+- `Permissions-Policy` restrictiva;
+- `Cross-Origin-Opener-Policy: same-origin`.
 
-1. El visitante rellena el formulario de `index.html`.
-2. `app.js` construye un issue con campos en Markdown y etiquetas.
-3. GitHub exige una cuenta para publicar el issue. Si el navegador bloquea la pestaña
-   o el repo no está configurado, se muestra el texto para copiar.
-4. El owner revisa derechos, licencia, formato y calidad.
-5. Si acepta, publica con el panel o el CLI. El issue se cierra.
+La CSP permite imágenes y medios solo de los dominios usados por el catálogo.
+Si se añade un CDN nuevo, hay que actualizar `img-src` y `media-src`.
 
-### 5.2 Publicación
+## Por qué estático
 
-1. El owner conecta el panel con un token fine-grained.
-2. Se validan campos, tamaño y slugs en el navegador.
-3. Se comprueba que la carpeta no exista.
-4. Se crean blobs para cada archivo, `catalog.json` y `catalog.js`.
-5. Se crea un árbol y **un commit atómico**; se actualiza la referencia de la rama.
-6. GitHub Actions valida y despliega.
-7. El asset aparece en el catálogo.
+- Carga rápida y bajo coste.
+- Catálogo auditable en Git.
+- Sin cookies, analítica ni tracking.
+- Fácil de desplegar en Vercel.
+- Las solicitudes privadas se resuelven con una única función serverless.
 
-El CLI hace el mismo trabajo en local y puede hacer commit/push con Git.
+## Límites conocidos
 
-### 5.3 Licencia
-
-1. El visitante abre una solicitud desde la ficha del asset.
-2. El owner revisa el uso y responde en el issue.
-3. Si aprueba, emite una licencia `LIC-AAAA-0000` desde el panel o el CLI.
-4. El registro público se actualiza y el sitio muestra el resumen.
-
-## 6. Modelo de amenazas
-
-| Amenaza | Impacto | Mitigación |
-|---|---|---|
-| Publicar sin permiso | Catálogo manipulado | Write de GitHub; token fuera del repo; revisión de commits |
-| Robo de token | Escritura no autorizada | Token fine-grained, caducidad, sessionStorage opcional, revocación |
-| Asset con copyright ajeno | Riesgo legal | Revisión del owner + declaración en el issue |
-| Licencia malinterpretada | Disputa | Ficha con licencia base + registro de concesiones |
-| Spam de issues | Ruido | Cuenta de GitHub, etiquetas, cierre/bloqueo, límites de GitHub |
-| XSS en el catálogo | Ejecución en el navegador | El catálogo lo controla el owner; se renderiza con DOM y `textContent`; CSP |
-| Defacement de la rama | Sitio alterado | Protección de rama, revisión de PR, historial git |
-| Acciones mal configuradas | Deploy no autorizado | Permisos mínimos (`contents: read`, `pages: write`, `id-token: write`) |
-| Fuga de datos en licencias | Privacidad | El JSON es público por diseño; titulares privados se redactan |
-
-### Límites conocidos
-
-- Solicitar un issue requiere cuenta de GitHub. Para quien no la tenga, el sitio ofrece
-  copiar el texto o enviar email si hay `contactEmail`.
-- Los assets no se analizan con antivirus. El owner debe revisar qué publica.
-- El registro de licencias no es un contrato legal ni asesoría jurídica.
-- Si `main` exige pull request, el panel no puede hacer push directo; usa el CLI y un PR.
-
-## 7. Alternativas y migración
-
-Si el catálogo crece o se necesita un formulario sin cuenta de GitHub, el siguiente paso
-razonable es un backend con Supabase:
-
-- Auth para el owner y roles.
-- Storage para archivos.
-- Tabla `requests` y `license_grants`.
-- Edge Function para publicar con validación.
-
-La estructura actual lo permite: `catalog.json` puede seguir siendo el snapshot público
-y los issues pueden convivir con el formulario nuevo. No se migra nada hasta que haga
-falta.
-
-## 8. Decisiones registradas
-
-- **Estático primero.** Un hosting estático es gratis, rápido y auditable.
-- **Un asset, una carpeta, un README.** Facilita revisar y descargar.
-- **Licencia base visible + solicitud.** Evita ambigüedad y deja rastro.
-- **Catálogo generado.** `catalog.js` se deriva de JSON; nunca se edita a mano.
-- **Commit atómico.** Archivos y metadatos entran juntos o no entran.
-- **Titular privado redactado.** El repositorio es público; no se finge privacidad.
+- El catálogo se edita en JSON; no hay panel de escritura.
+- Solo el owner publica, mediante commits revisados.
+- Los recursos externos pueden cambiar de licencia o desaparecer: por eso cada
+  ficha guarda `verified` y el verificador de enlaces ayuda a detectarlo.
+- Sin credenciales de Supabase, las solicitudes usan GitHub y son públicas.

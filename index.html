@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Filmix — assets libres para creativos</title>
-  <meta name="description" content="Biblioteca abierta de presets Vital, recursos Affinity, LUTs para DaVinci Resolve y componentes web. Descarga libre, publicación solo del owner y licencias a petición.">
+  <title>Filmix — recursos gratis para creadores</title>
+  <meta name="description" content="Tienda abierta de tipografía, transiciones, samples, LUTs, texturas, iconos y dispositivos. Recursos gratuitos de sus editores originales, con licencia, fuente y crédito a la vista.">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#08040f">
-  <meta property="og:title" content="Filmix — assets libres para creativos">
-  <meta property="og:description" content="Presets, paletas, LUTs y componentes web. Solicitudes abiertas, publicación solo del owner y licencias a petición.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta property="og:title" content="Filmix — recursos gratis para creadores">
+  <meta property="og:description" content="Tipografía, vídeo, audio, color, 3D, diseño y stock. Todo gratis, con origen, editor original y licencia.">
   <meta property="og:type" content="website">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -18,25 +18,29 @@
   <link rel="stylesheet" href="styles.css">
   <script src="assets/site.config.js"></script>
   <script src="assets/catalog.js"></script>
-  <script src="assets/bitcrush.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
+  <a class="skip-link" href="#tienda">Saltar a la tienda</a>
 
   <header class="site-head">
     <div class="wrap head-inner">
       <a class="brand" href="#top" aria-label="Filmix, inicio">
         <span class="brand-mark" aria-hidden="true">FX</span>
-        <span class="brand-text">FILMIX<span class="brand-sub">biblioteca abierta</span></span>
+        <span class="brand-text">FILMIX<span class="brand-sub">tienda abierta</span></span>
       </a>
+
       <nav class="site-nav" aria-label="Navegación principal">
-        <a href="#catalogo">Catálogo</a>
-        <a href="#solicitar">Pedir</a>
+        <a href="#tienda">Tienda</a>
+        <a href="#como-funciona">Cómo funciona</a>
         <a href="#licencias">Licencias</a>
+        <a href="#pedir">Pedir</a>
       </nav>
+
       <div class="head-actions">
-        <span class="clock" id="clock" aria-hidden="true">--:--</span>
+        <button type="button" class="kit-btn" id="kit-open" aria-haspopup="dialog">
+          Mi kit <span class="kit-count" id="kit-count">0</span>
+        </button>
         <button type="button" class="theme-btn" id="theme-toggle" aria-live="polite">
           <span class="theme-icon" id="theme-icon" aria-hidden="true">[◐]</span>
           <span id="theme-label">Auto</span>
@@ -49,82 +53,171 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1 class="hero-title">
-            <span class="line">ASSETS</span>
-            <span class="line">SIN</span>
-            <span class="line line-accent">CANDADO<span class="dot-end" aria-hidden="true">.</span></span>
-          </h1>
+          <p class="kicker">Tienda abierta · todo gratis</p>
+          <h1>RECURSOS<br>QUE NO<br>PIDEN PERMISO<span class="dot" aria-hidden="true">.</span></h1>
           <p class="lede">
-            Presets Vital, recursos Affinity, LUTs para DaVinci Resolve y componentes web.
-            Descarga directa, licencia clara y sin cuentas.
+            Tipografía, transiciones, samples, LUTs, texturas, iconos y dispositivos.
+            Recursos reales de sus editores originales, con licencia, fuente y crédito a la vista.
           </p>
+
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#catalogo">Explorar catálogo</a>
-            <a class="btn" href="#solicitar">Pedir un recurso</a>
+            <a class="btn btn-primary" href="#tienda">Explorar la tienda</a>
+            <a class="btn" href="#como-funciona">Cómo funciona</a>
           </div>
+
+          <dl class="hero-stats" id="hero-stats">
+            <div><dt>Recursos</dt><dd>—</dd></div>
+            <div><dt>Fuentes</dt><dd>—</dd></div>
+            <div><dt>Precio</dt><dd>0 €</dd></div>
+          </dl>
         </div>
 
-        <div class="hero-visual" aria-hidden="true">
-          <canvas id="bitcrush-canvas" class="bitcrush-canvas" width="240" height="56">FILMIX</canvas>
-        </div>
+        <aside class="spotlight" id="hero-spotlight" aria-label="Recurso destacado">
+          <p class="spotlight-tag">Destacado</p>
+          <div id="spotlight-body"></div>
+        </aside>
       </div>
     </section>
 
-    <section class="section" id="catalogo">
+    <section class="source-strip" aria-label="Sitios de origen de los recursos">
+      <div class="source-track" id="source-ticker"></div>
+    </section>
+
+    <section class="shop" id="tienda">
       <div class="wrap">
         <header class="section-head">
           <div>
-            <p class="kicker">01 / catálogo</p>
-            <h2>DESCARGA. MEZCLA. CREA.</h2>
+            <p class="kicker">Catálogo</p>
+            <h2>ELIGE. DESCARGA. ACREDITA.</h2>
           </div>
           <p class="section-note">
-            Cada ficha indica su licencia base.
+            Todo es gratuito. Cada ficha indica quién lo hizo, de dónde viene y qué permite su licencia.
           </p>
         </header>
 
-        <div class="catalog-tools">
-          <label class="field search-field" for="catalog-search">
-            <span class="field-label">Buscar</span>
-            <span class="search-wrap">
-              <span class="search-glyph" aria-hidden="true">/</span>
-              <input id="catalog-search" type="search" placeholder="lut, pad, paleta, componente…" autocomplete="off" spellcheck="false">
-            </span>
+        <div class="shop-tools">
+          <label class="search-box" for="shop-search">
+            <span class="visually-hidden">Buscar recursos</span>
+            <span class="search-glyph" aria-hidden="true">/</span>
+            <input id="shop-search" type="search" placeholder="Busca «growl», «LUT», «Inter», «HDRI»…" autocomplete="off" spellcheck="false">
           </label>
+
           <div class="chip-row" id="category-chips" role="group" aria-label="Filtrar por categoría"></div>
-          <label class="field sort-field" for="catalog-sort">
-            <span class="field-label">Orden</span>
-            <select id="catalog-sort">
-              <option value="recent">Más recientes</option>
-              <option value="title">Título A–Z</option>
-              <option value="category">Categoría</option>
-            </select>
-          </label>
+
+          <div class="shop-selects">
+            <label class="field" for="license-filter">
+              <span class="field-label">Licencia</span>
+              <select id="license-filter"></select>
+            </label>
+            <label class="field" for="sort-select">
+              <span class="field-label">Orden</span>
+              <select id="sort-select">
+                <option value="recent">Más recientes</option>
+                <option value="title">Título A–Z</option>
+                <option value="category">Categoría</option>
+              </select>
+            </label>
+          </div>
         </div>
 
         <p class="catalog-meta" id="catalog-meta" aria-live="polite"></p>
-        <div class="grid" id="catalog-grid"></div>
+        <div class="product-grid" id="catalog-grid"></div>
         <div class="empty-state" id="catalog-empty" hidden>
-          <p>No hay assets con esos filtros. Prueba otra búsqueda o <a href="#solicitar">pide un recurso</a>.</p>
+          <p>No hay recursos con esos filtros. Prueba otra búsqueda o <a href="#pedir">pide uno</a>.</p>
         </div>
         <noscript>
-          <p class="noscript">Filmix necesita JavaScript para mostrar el catálogo y calcular el tema. Los archivos siguen disponibles en <a href="assets/catalog.json">assets/catalog.json</a>.</p>
+          <p class="noscript">Filmix necesita JavaScript para mostrar la tienda. El catálogo completo está en <a href="assets/catalog.json">assets/catalog.json</a>.</p>
         </noscript>
       </div>
     </section>
 
-    <section class="section section-alt" id="solicitar">
+    <section class="how" id="como-funciona">
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="kicker">Cómo funciona</p>
+            <h2>TRES PASOS, CERO LETRA PEQUEÑA.</h2>
+          </div>
+        </header>
+        <ol class="how-grid">
+          <li>
+            <span class="how-num" aria-hidden="true">01</span>
+            <h3>Elige y comprueba</h3>
+            <p>Cada ficha muestra formato, licencia, editor original y el enlace a su sitio. Si es un recurso de Filmix, se descarga aquí; si es externo, se abre en su origen.</p>
+          </li>
+          <li>
+            <span class="how-num" aria-hidden="true">02</span>
+            <h3>Úsalo según su licencia</h3>
+            <p>CC0, MIT, OFL o licencias de sitio como Mixkit o Pexels. La ficha traduce qué permite cada una y qué obliga a hacer.</p>
+          </li>
+          <li>
+            <span class="how-num" aria-hidden="true">03</span>
+            <h3>Acredita y agradece</h3>
+            <p>Aunque la licencia no lo exija, Filmix muestra el crédito listo para copiar. Reconocer el trabajo de quien lo libera es parte del trato.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="licenses" id="licencias">
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="kicker">Licencias</p>
+            <h2>GRATIS NO SIGNIFICA SIN REGLAS.</h2>
+          </div>
+          <p class="section-note">
+            La licencia exacta está en cada ficha. Esta tabla resume las familias que verás.
+          </p>
+        </header>
+
+        <div class="license-grid">
+          <div class="license-table-wrap">
+            <table class="license-table">
+              <caption class="visually-hidden">Familias de licencia presentes en Filmix</caption>
+              <thead>
+                <tr><th scope="col">Familia</th><th scope="col">Permite</th><th scope="col">Se usa para</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Dominio público · CC0</th><td>Uso libre, comercial incluido, sin atribución.</td><td>LUTs, HDRIs, texturas y sonidos.</td></tr>
+                <tr><th scope="row">Permisivas · MIT, ISC, Apache</th><td>Usar, modificar y redistribuir con aviso de licencia.</td><td>Código, componentes e iconos.</td></tr>
+                <tr><th scope="row">Creative Commons · BY, BY-SA</th><td>Uso libre con atribución; los derivados heredan la licencia si es SA.</td><td>Contenido de colaboradores y LUTs abiertos.</td></tr>
+                <tr><th scope="row">Fuentes abiertas · OFL, ITF FFL</th><td>Instalar y usar gratis, también en comercial; no revender la fuente.</td><td>Tipografía.</td></tr>
+                <tr><th scope="row">Licencias de sitio</th><td>Gratis con condiciones propias del editor; normalmente sin atribución y sin reventa.</td><td>Stock, samples, plantillas y efectos.</td></tr>
+              </tbody>
+            </table>
+            <p class="license-foot">
+              ¿Necesitas otros términos para un recurso de Filmix? Abre una solicitud desde su ficha.
+            </p>
+          </div>
+
+          <aside class="grants-panel">
+            <div class="panel-head">
+              <span>registro de licencias</span>
+            </div>
+            <p class="grants-intro">Solicitudes aprobadas por el owner. Solo se publican los datos autorizados.</p>
+            <div id="grants-list" class="grants-list" aria-live="polite">
+              <p class="muted">Cargando registro…</p>
+            </div>
+            <a class="text-link" href="data/license-grants.json">Ver JSON completo <span aria-hidden="true">↗</span></a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="request" id="pedir">
       <div class="wrap request-grid">
         <div class="request-copy">
-          <p class="kicker">02 / solicitud</p>
+          <p class="kicker">Solicitud</p>
           <h2>MANDA TU RECURSO.</h2>
           <p class="lede">
-            Cuéntanos qué es, para qué sirve y con qué licencia puede compartirse.
-            El owner revisa antes de publicar.
+            ¿Tienes una fuente, un pack, una plantilla o un dispositivo que quieras compartir?
+            El owner revisa la licencia y lo publica con su crédito.
           </p>
           <ul class="rules">
             <li><span aria-hidden="true">▸</span> Material propio o con permiso.</li>
             <li><span aria-hidden="true">▸</span> Un recurso por solicitud.</li>
-            <li><span aria-hidden="true">▸</span> Licencia CC0, MIT o CC BY.</li>
+            <li><span aria-hidden="true">▸</span> Licencia clara: CC0, MIT, OFL, CC BY o equivalente.</li>
           </ul>
         </div>
 
@@ -144,13 +237,14 @@
             </label>
             <label class="field">
               <span class="field-label">Formato</span>
-              <input name="format" type="text" maxlength="120" placeholder="Preset .vital, LUT .cube, pack…">
+              <input name="format" type="text" maxlength="120" placeholder="WOFF2, LUT .cube, pack…">
             </label>
             <label class="field">
               <span class="field-label">Licencia propuesta</span>
               <select name="license">
                 <option value="CC0-1.0">CC0 1.0 — dominio público</option>
                 <option value="MIT">MIT — código</option>
+                <option value="OFL-1.1">OFL 1.1 — tipografía</option>
                 <option value="CC-BY-4.0">CC BY 4.0 — con atribución</option>
                 <option value="CUSTOM">A medida — a comentar</option>
                 <option value="UNSURE">No estoy seguro</option>
@@ -186,57 +280,12 @@
       </div>
     </section>
 
-    <section class="section" id="licencias">
-      <div class="wrap">
-        <header class="section-head">
-          <div>
-            <p class="kicker">03 / licencias</p>
-            <h2>GRATIS POR DEFECTO.</h2>
-          </div>
-          <p class="section-note">
-            La licencia base está en cada ficha. Los casos especiales se revisan uno a uno.
-          </p>
-        </header>
-
-        <div class="license-grid">
-          <div class="license-table-wrap">
-            <table class="license-table">
-              <caption class="visually-hidden">Licencias disponibles en Filmix</caption>
-              <thead>
-                <tr><th scope="col">Licencia</th><th scope="col">Permite</th><th scope="col">Se usa para</th></tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">CC0 1.0</th><td>Uso libre, incluido comercial, sin atribución.</td><td>Assets creativos originales.</td></tr>
-                <tr><th scope="row">MIT</th><td>Usar, modificar y redistribuir código con aviso de licencia.</td><td>Componentes y código del sitio.</td></tr>
-                <tr><th scope="row">CC BY 4.0</th><td>Uso libre con atribución razonable.</td><td>Recursos de colaboradores.</td></tr>
-                <tr><th scope="row">A medida</th><td>Términos acordados por proyecto.</td><td>Uso comercial ampliado, clientes, redistribución.</td></tr>
-              </tbody>
-            </table>
-            <p class="license-foot">
-              ¿Necesitas otros términos? Abre una solicitud desde la ficha.
-            </p>
-          </div>
-
-          <aside class="grants-panel">
-            <div class="panel-head">
-              <span>registro de licencias</span>
-            </div>
-            <p class="grants-intro">Solicitudes aprobadas. Solo se publican los datos autorizados.</p>
-            <div id="grants-list" class="grants-list" aria-live="polite">
-              <p class="muted">Cargando registro…</p>
-            </div>
-            <a class="text-link" href="data/license-grants.json">Ver JSON completo <span aria-hidden="true">↗</span></a>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="owner-strip" id="owner">
+    <section class="owner-strip">
       <div class="wrap owner-strip-inner">
-        <h2>SOLO OWNER.</h2>
+        <h2>PUBLICAR ES DEL OWNER.</h2>
         <div class="owner-strip-actions">
-          <p>Publicar y emitir licencias requiere permiso de escritura en GitHub.</p>
-          <a class="btn btn-primary" href="owner.html">Abrir panel <span aria-hidden="true">→</span></a>
+          <p>La tienda es abierta; publicar y emitir licencias requiere permiso de escritura en GitHub.</p>
+          <a class="btn" href="owner.html">Abrir panel <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -246,34 +295,58 @@
     <div class="wrap foot-grid">
       <div class="foot-brand">
         <p class="foot-title">FILMIX</p>
-        <p class="foot-copy">Biblioteca abierta de assets.</p>
+        <p class="foot-copy">Tienda abierta de recursos para creadores. Gratis y con crédito.</p>
         <p class="foot-legal"><a href="LICENSE">Código MIT</a> · <a href="LICENSE-ASSETS">Assets CC0</a></p>
       </div>
       <div class="foot-links">
-        <h3>Sitio</h3>
-        <a href="#catalogo">Catálogo</a>
-        <a href="#solicitar">Pedir</a>
+        <h3>Tienda</h3>
+        <a href="#tienda">Catálogo</a>
+        <a href="#como-funciona">Cómo funciona</a>
         <a href="#licencias">Licencias</a>
-        <a href="owner.html">Owner</a>
+        <a href="#pedir">Pedir un recurso</a>
       </div>
       <div class="foot-links">
-        <h3>Documentos</h3>
+        <h3>Proyecto</h3>
         <a href="README.md">README</a>
         <a href="CONTRIBUTING.md">Contribuir</a>
         <a href="docs/ARCHITECTURE.md">Arquitectura</a>
-        <a href="SECURITY.md">Seguridad</a>
+        <a href="owner.html">Owner</a>
+      </div>
+      <div class="foot-links">
+        <h3>Créditos</h3>
+        <p class="foot-note">Cada recurso pertenece a su editor original y se enlaza a su sitio. Filmix solo cura, traduce la licencia y agradece.</p>
       </div>
     </div>
     <div class="wrap foot-bottom">
-      <span>© <span id="year">2026</span> Filmix contributors</span>
+      <span>© <span id="year">2026</span> Filmix contributors · recursos de terceros con sus licencias</span>
       <a href="#top">Volver arriba ↑</a>
     </div>
   </footer>
 
   <dialog class="modal" id="asset-dialog" aria-labelledby="asset-dialog-title">
-    <div class="modal-inner">
+    <div class="modal-inner modal-inner-wide">
       <button type="button" class="modal-close" data-close-dialog aria-label="Cerrar ficha">×</button>
       <div id="asset-detail"></div>
+    </div>
+  </dialog>
+
+  <dialog class="kit-dialog" id="kit-dialog" aria-labelledby="kit-title">
+    <div class="kit-panel">
+      <header class="kit-head">
+        <div>
+          <p class="kicker">Tu selección</p>
+          <h2 id="kit-title">MI KIT <span id="kit-total">0</span></h2>
+        </div>
+        <button type="button" class="modal-close" data-close-dialog aria-label="Cerrar mi kit">×</button>
+      </header>
+      <p class="kit-note">Guarda recursos para volver a ellos. Filmix no aloja los externos: cada enlace lleva a su origen.</p>
+      <div id="kit-list" class="kit-list"></div>
+      <p class="kit-empty" id="kit-empty">Tu kit está vacío. Añade recursos desde la tienda.</p>
+      <footer class="kit-foot">
+        <button type="button" class="btn btn-primary" id="kit-copy">Copiar créditos</button>
+        <button type="button" class="btn" id="kit-clear">Vaciar</button>
+      </footer>
+      <p class="form-status" id="kit-status" role="status" aria-live="polite"></p>
     </div>
   </dialog>
 
@@ -286,7 +359,7 @@
         <input type="hidden" name="assetId" id="license-asset-id">
         <div class="form-grid">
           <label class="field field-wide">
-            <span class="field-label">Asset</span>
+            <span class="field-label">Recurso</span>
             <input type="text" id="license-asset-name" readonly>
           </label>
           <label class="field">

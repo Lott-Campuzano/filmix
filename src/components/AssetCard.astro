@@ -1,0 +1,99 @@
+---
+import MediaPreview from "./MediaPreview.astro";
+import {
+  accountShort,
+  authorName,
+  categoryFor,
+  costShort,
+  isLocal,
+  licenseOf,
+  sourceName,
+  type Asset,
+} from "../lib/catalog";
+import { licenseKindLabel } from "../lib/licenses";
+
+interface Props {
+  asset: Asset;
+  eager?: boolean;
+}
+
+const { asset, eager = false } = Astro.props;
+const category = categoryFor(asset.category);
+const license = licenseOf(asset);
+const local = isLocal(asset);
+const href = `/recurso/${asset.id}`;
+
+const search = [
+  asset.title,
+  asset.summary,
+  asset.description,
+  authorName(asset),
+  sourceName(asset),
+  category.name,
+  ...(asset.tags ?? []),
+  ...(asset.formats ?? []),
+  ...(asset.platforms ?? []),
+  ...(asset.compatibility ?? []),
+  costShort[asset.cost || "unknown"],
+  accountShort[asset.account || "none"],
+]
+  .join(" ")
+  .toLowerCase();
+---
+
+<article
+  class="asset-card"
+  data-asset-card
+  data-id={asset.id}
+  data-category={asset.category}
+  data-category-name={category.name}
+  data-license={asset.license}
+  data-license-kind={license.kind}
+  data-cost={asset.cost || "unknown"}
+  data-account={asset.account || "none"}
+  data-legacy={asset.legacy ? "true" : "false"}
+  data-title={asset.title}
+  data-updated={asset.updated || ""}
+  data-search={search}
+>
+  <MediaPreview asset={asset} eager={eager}>
+    <a class="absolute inset-0 z-10" href={href} aria-label={`Ver la ficha de ${asset.title}`}></a>
+    <div class="preview-badges">
+      <span class="badge">{category.name}</span>
+      <span class={`badge badge-kind badge-kind-${license.kind}`}>{licenseKindLabel[license.kind]}</span>
+      {asset.legacy && <span class="badge badge-legacy">Legacy</span>}
+    </div>
+  </MediaPreview>
+
+  <div class="asset-card-body">
+    <h3 class="asset-title">
+      <a href={href} class="transition hover:text-accent">{asset.title}</a>
+    </h3>
+    <p class="asset-summary">{asset.summary}</p>
+    <p class="asset-source">
+      <span>{local ? "Original" : "Fuente"}</span>
+      <strong>{sourceName(asset)}</strong>
+      <span aria-hidden="true">·</span>
+      <span>{authorName(asset)}</span>
+    </p>
+    <p class="asset-meta">
+      <span>{costShort[asset.cost || "unknown"]}</span>
+      <span aria-hidden="true">·</span>
+      <span>{accountShort[asset.account || "none"]}</span>
+    </p>
+    <div class="flex items-center justify-between gap-2">
+      <a class="btn btn-small" href={href}>
+        Ver ficha <span aria-hidden="true">→</span>
+      </a>
+      <button
+        type="button"
+        class="btn-icon kit-toggle"
+        data-kit={asset.id}
+        data-title={asset.title}
+        aria-pressed="false"
+        aria-label={`Añadir ${asset.title} a tu kit`}
+        title="Añadir a mi kit"
+      >+</button>
+    </div>
+  </div>
+</article>

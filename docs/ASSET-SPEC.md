@@ -1,182 +1,163 @@
-# Especificación de assets
+# Especificación de recursos
 
-Todo recurso publicado en Filmix cumple estas reglas. El validador las comprueba antes
-de cada despliegue.
+`src/data/catalog.json` es la fuente única. El validador
+(`node tools/validate.mjs`) comprueba el esquema, las licencias y los archivos
+antes de construir.
 
-## 1. Carpetas
-
-```text
-assets/
-├─ vital-presets/<slug>/README.md
-├─ affinity/<slug>/README.md
-├─ davinci-resolve/<slug>/README.md
-└─ web-components/<slug>/README.md
-```
-
-- `<slug>` es minúsculas, números y guiones: `neon-drift`, `paper-ink`.
-- Cada asset vive en su propia carpeta.
-- Cada carpeta incluye un `README.md` con qué es, cómo se usa y su licencia.
-- No se permiten rutas absolutas, `..` ni enlaces simbólicos.
-
-## 2. Catálogo
-
-`assets/catalog.json` es la fuente de verdad. `assets/catalog.js` se genera con:
-
-```bash
-node tools/build-catalog.mjs
-```
-
-No edites `catalog.js` a mano. CI comprueba la sincronía.
-
-### Estructura
+## Estructura del catálogo
 
 ```json
 {
-  "version": "2026.12.07",
-  "updated": "2026-12-07",
+  "version": "2026.12.08",
+  "updated": "2026-12-09",
   "categories": [
     {
-      "id": "vital",
-      "name": "Vital",
-      "dir": "assets/vital-presets",
-      "prefix": "vital",
-      "glyph": "~",
-      "tagline": "Presets y recetas para el sintetizador Vital."
+      "id": "fonts",
+      "name": "Tipografía",
+      "dir": "assets/typefaces",
+      "prefix": "font",
+      "glyph": "Aa",
+      "tagline": "Familias libres para interfaz, editorial y display."
     }
   ],
-  "assets": [
-    {
-      "id": "vital-neon-drift",
-      "title": "Neon Drift",
-      "category": "vital",
-      "summary": "Bajo synthwave con movimiento lento.",
-      "description": "Descripción larga con contexto y uso.",
-      "tags": ["bass", "synthwave"],
-      "formats": ["Markdown", "JSON"],
-      "license": "CC0-1.0",
-      "licenseNote": "Receta original dedicada al dominio público.",
-      "version": "1.0.0",
-      "updated": "2026-12-07",
-      "author": "Filmix",
-      "files": [
-        {
-          "label": "Receta completa",
-          "path": "assets/vital-presets/neon-drift/README.md"
-        }
-      ],
-      "links": []
-    }
+  "assets": []
+}
+```
+
+Categorías actuales: `fonts`, `video`, `audio`, `color`, `textures`, `design`,
+`extensions`, `code`, `stock` y `tools`.
+
+## Recurso
+
+| Campo | Obligatorio | Regla |
+| --- | --- | --- |
+| `id` | Sí | Slug único en kebab-case. |
+| `title` | Sí | Nombre visible. |
+| `category` | Sí | Debe existir en `categories`. |
+| `origin` | Sí | `external` o `local`. |
+| `summary` | Sí | Una frase para la tarjeta. |
+| `description` | Sí | Texto de la ficha. |
+| `tags` | Sí | Array no vacío de strings. |
+| `formats` | Sí | Array no vacío de strings. |
+| `license` | Sí | Id registrado en `src/lib/licenses.ts`. |
+| `licenseNote` | No | Aclaración de la licencia concreta. |
+| `author` | Sí | Persona, estudio o comunidad. |
+| `source` | Sí | `site`, `url`, `editor` y `thanks`. |
+| `platforms` | No | Sistemas disponibles. |
+| `compatibility` | No | DAW, host, motor o dispositivo compatible. |
+| `cost` | No | `none`, `optional`, `paid`, `unknown`. |
+| `costNote` | No | Qué parte tiene coste. |
+| `account` | No | `none`, `optional`, `required`. |
+| `accountNote` | No | Dónde y para qué hace falta cuenta. |
+| `repo` | No | URL https del repositorio. |
+| `legacy` | No | `true` para proyectos antiguos o sin mantenimiento. |
+| `verified` | No | Fecha `YYYY-MM-DD` de revisión del enlace. |
+| `updated` | Sí | Fecha `YYYY-MM-DD` del último cambio. |
+| `preview` | No | `kind`, `label` y `palette` para el fallback CSS. |
+| `media` | No | `poster` y `sample { type, url }`. |
+| `files` | Según origen | Vacío en externos; no vacío en locales. |
+| `links` | No | Enlaces adicionales con `label` y `url` https. |
+
+## Recursos externos
+
+```json
+{
+  "id": "audio-dexed",
+  "origin": "external",
+  "license": "GPL-3.0",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "compatibility": ["DAW con VST3/AU/LV2", "Standalone"],
+  "cost": "none",
+  "account": "none",
+  "repo": "https://github.com/asb2m10/dexed",
+  "source": {
+    "site": "Dexed",
+    "url": "https://asb2m10.github.io/dexed/",
+    "editor": "asb2m10",
+    "thanks": "Gracias a asb2m10 por publicar Dexed y mantener su licencia accesible."
+  }
+}
+```
+
+- No se alojan binarios de terceros.
+- `source.url` debe ser la página oficial, no un reupload ni un acortador.
+- Si el recurso requiere cuenta, dilo en `account` y `accountNote`.
+- Si hay funciones o packs de pago, usa `cost: "optional"` o `"paid"`.
+
+## Recursos locales
+
+```json
+{
+  "id": "vital-neon-drift",
+  "origin": "local",
+  "files": [
+    { "label": "Preset (.vital)", "path": "assets/audio/vital/neon-drift.vital" },
+    { "label": "README", "path": "assets/audio/vital/neon-drift/README.md" }
   ]
 }
 ```
 
-### Campos obligatorios
+- Las rutas son relativas a `public/` y deben empezar por `assets/`.
+- Deben estar dentro de la carpeta de su categoría (`category.dir`).
+- Máximo 20 MB por archivo.
+- Se recomienda un `README.md` por carpeta con autoría y licencia.
+- Solo se publican originales propios o proyectos con permiso explícito.
 
-| Campo | Regla |
-|---|---|
-| `id` | Slug único en minúsculas |
-| `title` | Texto no vacío |
-| `category` | Una de las cuatro categorías |
-| `summary` | Texto corto para la tarjeta |
-| `description` | Texto largo para la ficha |
-| `tags` | Array no vacío de strings |
-| `formats` | Array no vacío de strings |
-| `license` | `CC0-1.0`, `MIT`, `CC-BY-4.0` o `CUSTOM` |
-| `licenseNote` | Texto no vacío |
-| `version` | `1.0.0` |
-| `updated` | `YYYY-MM-DD` válido |
-| `author` | Texto no vacío |
-| `files` | Array no vacío; cada archivo debe existir |
-| `links` | Array (puede estar vacío) |
+## Previews y medios
 
-Cada archivo declara `label` y `path`. El `path` debe empezar por el `dir` de su
-categoría y existir en el repositorio.
+```json
+{
+  "preview": { "kind": "wave", "label": "DX", "palette": ["#0b0b0a", "#f4f1e9", "#c8ff3d"] },
+  "media": {
+    "poster": "https://opengraph.githubassets.com/1/asb2m10/dexed",
+    "sample": { "type": "audio", "url": "https://cdn.freesound.org/previews/…mp3" }
+  }
+}
+```
 
-## 3. Licencias
+- `poster` puede ser https o una ruta `/assets/`.
+- `sample.type` es `video` o `audio`; la URL debe ser reproducible.
+- Si no hay póster, la tarjeta pinta el fallback CSS con `preview`.
+- Los dominios de medios deben estar permitidos en la CSP de `vercel.json`.
 
-| ID | Nombre | Obligaciones |
-|---|---|---|
-| `CC0-1.0` | CC0 1.0 | Ninguna; dominio público |
-| `MIT` | MIT | Conservar aviso de copyright y licencia |
-| `CC-BY-4.0` | CC BY 4.0 | Atribución razonable |
-| `CUSTOM` | A medida | Términos acordados por el owner |
+## Registro de permisos
 
-La licencia base se muestra en la ficha. Cualquier otro uso se solicita. Las licencias
-a medida aprobadas se registran en `data/license-grants.json`.
-
-## 4. Archivos
-
-- Máximo **20 MB por archivo**.
-- Nombres sin espacios; el publicador los normaliza.
-- Nada de material con copyright ajeno, marcas registradas ni fuentes sin licencia.
-- Un asset por carpeta. No mezcles dos recursos no relacionados.
-- Los archivos grandes o binarios deben justificar su tamaño.
-- Para packs de varios archivos, incluye un `README.md` que explique el conjunto.
-
-## 5. Registro de licencias
+`data/license-grants.json` es público:
 
 ```json
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "grants": [
     {
       "id": "LIC-2026-0001",
       "assetId": "vital-neon-drift",
-      "holder": "Estudio Demo",
+      "holder": "Titular privado",
       "scope": "commercial",
-      "project": "Cortometraje",
-      "notes": "",
-      "issued": "2026-12-07",
-      "public": true
+      "issued": "2026-12-09",
+      "public": false
     }
   ]
 }
 ```
 
-- `id`: `LIC-AAAA-0000`, único.
-- `assetId`: debe existir en el catálogo.
-- `scope`: `personal`, `commercial`, `client`, `education`, `redistribution` u `other`.
-- `issued`: fecha válida.
-- `public`: booleano. Si es `false`, el titular se guarda como `"Titular privado"`.
+Scopes: `personal`, `commercial`, `client`, `education`, `redistribution`,
+`other`. Si el titular pide privacidad, usa `"Titular privado"`.
 
-**El JSON es público.** No escribas datos personales que el titular no haya autorizado.
-
-## 6. Validar
+## Validación
 
 ```bash
 node tools/validate.mjs
+node tools/check-links.mjs
+npm run build
 ```
 
-Comprueba:
+El validador falla si:
 
-- campos y tipos;
-- IDs únicos;
-- categorías y licencias válidas;
-- rutas seguras y existentes;
-- README por carpeta;
-- tamaño máximo;
-- sincronía `catalog.json` ↔ `catalog.js`;
-- IDs y referencias del registro de licencias.
-
-Salida esperada:
-
-```text
-OK · catálogo válido.
-```
-
-## 7. Publicar
-
-Panel: [`owner.html`](../owner.html).
-
-CLI:
-
-```bash
-node tools/publish.mjs --category affinity --title "Mi paleta" \
-  --summary "Ocho tonos para editorial" \
-  --files ./README.md,./palette.css,./palette.json \
-  --license CC0-1.0 --tags palette,editorial --commit --push
-```
-
-El CLI copia los archivos, actualiza el catálogo, valida y restaura el catálogo si algo
-falla. Los archivos copiados no se borran automáticamente: revísalos si hubo error.
+- falta un campo obligatorio;
+- la licencia no está registrada;
+- un recurso externo declara archivos;
+- un recurso local apunta a un archivo inexistente;
+- una ruta se sale de `public/assets/`;
+- una URL de crédito no es https;
+- el registro de permisos referencia un recurso inexistente.

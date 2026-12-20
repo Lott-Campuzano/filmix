@@ -1,0 +1,29 @@
+<dialog id="fallback-dialog" aria-labelledby="fallback-title">
+  <div class="dialog-inner">
+    <div class="dialog-head">
+      <div>
+        <p class="kicker">Solicitud preparada</p>
+        <h2 id="fallback-title" class="text-3xl">Copia la solicitud.</h2>
+      </div>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Cerrar">×</button>
+    </div>
+
+    <p id="fallback-lede" class="mt-3 text-sm leading-relaxed text-muted">
+      Copia este texto y pégalo en un issue nuevo del repositorio.
+    </p>
+
+    <label class="field mt-4">
+      <span class="field-label">Texto de la solicitud</span>
+      <textarea class="textarea min-h-60" id="fallback-text" readonly></textarea>
+    </label>
+
+    <div id="fallback-status" class="status" role="status"></div>
+
+    <div class="modal-actions">
+      <button type="button" class="btn btn-primary btn-small" id="fallback-copy">Copiar texto</button>
+      <a class="btn btn-small" id="fallback-mail" hidden>Abrir correo</a>
+      <a class="btn btn-small" id="fallback-github" href="https://github.com/Lott-Campuzano/filmix/issues/new" target="_blank" rel="noopener noreferrer">Abrir GitHub ↗</a>
+      <button type="button" class="btn btn-small" data-close-dialog>Cerrar</button>
+    </div>
+  </div>
+</dialog>

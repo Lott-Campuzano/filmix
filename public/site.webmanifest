@@ -1,0 +1,19 @@
+{
+  "name": "FLMX — recursos abiertos para creativos",
+  "short_name": "FLMX",
+  "description": "Repositorio comunitario de recursos abiertos para creativos e ingenieros.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0a",
+  "theme_color": "#0b0b0a",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

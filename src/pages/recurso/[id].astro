@@ -1,0 +1,357 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import AssetCard from "../../components/AssetCard.astro";
+import MediaPreview from "../../components/MediaPreview.astro";
+import {
+  accountLabel,
+  assets,
+  authorName,
+  categoryFor,
+  compatibilityLabel,
+  costLabel,
+  creditText,
+  isLocal,
+  licenseOf,
+  platformLabel,
+  sourceName,
+  type Asset,
+} from "../../lib/catalog";
+import { licenseKindLabel } from "../../lib/licenses";
+import { site } from "../../lib/site";
+
+export function getStaticPaths() {
+  return assets.map((asset) => ({
+    params: { id: asset.id },
+    props: { asset },
+  }));
+}
+
+interface Props {
+  asset: Asset;
+}
+
+const { asset } = Astro.props;
+const category = categoryFor(asset.category);
+const license = licenseOf(asset);
+const local = isLocal(asset);
+const credit = creditText(asset, true);
+
+const related = [
+  ...assets.filter((item) => item.category === asset.category && item.id !== asset.id),
+  ...assets.filter((item) => item.category !== asset.category && item.id !== asset.id),
+].slice(0, 3);
+
+const sourceLink = local
+  ? site.repo && asset.files?.[0]
+    ? `https://github.com/${site.repo}/tree/${site.branch}/${asset.files[0].path.split("/").slice(0, -1).join("/")}`
+    : asset.source?.url
+  : asset.source?.url;
+
+const meta = [
+  ["Categoría", category.name],
+  ["Licencia", license.name],
+  ["Tipo de licencia", licenseKindLabel[license.kind]],
+  ["Autor", authorName(asset)],
+  ["Fuente", sourceName(asset)],
+  ["Sistemas", platformLabel(asset)],
+  ["Funciona en", compatibilityLabel(asset)],
+  ["Coste adicional", costLabel[asset.cost || "unknown"]],
+  ["Cuenta", accountLabel[asset.account || "none"]],
+  ["Formatos", (asset.formats ?? []).join(" · ") || "—"],
+  ["Versión", asset.version || "—"],
+  ["Actualizado", asset.updated || "—"],
+  ["Enlace revisado", asset.verified || "—"],
+];
+---
+
+<BaseLayout
+  title={`${asset.title} — ${category.name}`}
+  description={`${asset.summary} Fuente: ${sourceName(asset)}. Autor: ${authorName(asset)}. Licencia: ${license.name}.`}
+  image={asset.media?.poster}
+>
+  <nav class="shell pt-6" aria-label="Migas de pan">
+    <ol class="flex flex-wrap items-center gap-2 font-pixel text-[10px] uppercase tracking-[0.14em] text-muted">
+      <li><a class="hover:text-accent" href="/catalogo">Catálogo</a></li>
+      <li aria-hidden="true">/</li>
+      <li><a class="hover:text-accent" href={`/catalogo?c=${category.id}`}>{category.name}</a></li>
+      <li aria-hidden="true">/</li>
+      <li class="text-fg" aria-current="page">{asset.title}</li>
+    </ol>
+  </nav>
+
+  <article class="shell py-8 sm:py-10">
+    <div class="grid gap-8 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,0.75fr)] lg:items-start">
+      <div>
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="badge badge-accent">{category.name}</span>
+          <span class={`badge badge-kind badge-kind-${license.kind}`}>{licenseKindLabel[license.kind]}</span>
+          <span class="badge">{license.short}</span>
+          <span class="badge">{local ? "Original FLMX" : "Enlace externo"}</span>
+          {asset.legacy && <span class="badge badge-legacy">Legacy</span>}
+          {(asset.tags ?? []).slice(0, 3).map((tag) => (
+            <span class="tag">{tag}</span>
+          ))}
+        </div>
+
+        <h1 class="display mt-5 text-[clamp(2.8rem,7vw,5.5rem)]">{asset.title}</h1>
+        <p class="lede mt-4 max-w-2xl">{asset.summary}</p>
+
+        <div class="detail-media mt-7">
+          {asset.media?.sample?.type === "video" ? (
+            <video
+              controls
+              preload="metadata"
+              playsinline
+              poster={asset.media.poster}
+              src={asset.media.sample.url}
+            >
+              Tu navegador no reproduce vídeo HTML5.
+            </video>
+          ) : asset.media?.sample?.type === "audio" ? (
+            <div class="flex h-full flex-col justify-center gap-4 p-5">
+              {asset.media.poster && (
+                <img
+                  class="max-h-56 w-full object-cover"
+                  src={asset.media.poster}
+                  alt={`Muestra de ${asset.title}`}
+                  loading="eager"
+                  decoding="async"
+                  referrerpolicy="no-referrer"
+                />
+              )}
+              <audio controls preload="none" src={asset.media.sample.url}>
+                Tu navegador no reproduce audio HTML5.
+              </audio>
+              <p class="font-pixel text-[10px] uppercase tracking-[0.14em] text-muted">
+                Muestra alojada en el sitio original. No se redistribuye el archivo.
+              </p>
+            </div>
+          ) : (
+            <MediaPreview asset={asset} eager />
+          )}
+        </div>
+
+        <div class="prose-flmx mt-8 max-w-3xl">
+          <p>{asset.description}</p>
+        </div>
+
+        {asset.files && asset.files.length > 0 && (
+          <section class="mt-8 border border-line bg-panel p-4">
+            <h2 class="font-pixel text-[10px] uppercase tracking-[0.18em] text-accent">Archivos del repositorio</h2>
+            <ul class="file-list">
+              {asset.files.map((file) => (
+                <li>
+                  <span>{file.label}</span>
+                  <a href={`/${file.path}`} download>Descargar ↓</a>
+                </li>
+              ))}
+            </ul>
+            <p class="mt-3 text-xs leading-relaxed text-muted">
+              Estos archivos son originales de FLMX u OpenMAX y se publican bajo la licencia de la
+              ficha. Los recursos de terceros no se copian: se enlazan a su fuente.
+            </p>
+          </section>
+        )}
+
+        <section class="mt-8">
+          <h2 class="font-display text-2xl font-black">Licencia, en claro</h2>
+          <div class="callout mt-3">
+            <p class="font-pixel text-[10px] uppercase tracking-[0.16em] text-accent">{license.name}</p>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{asset.licenseNote || license.summary}</p>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{license.summary}</p>
+            <div class="mt-3 grid gap-2 border-t border-line/70 pt-3 text-sm text-muted sm:grid-cols-2">
+              <p><strong class="text-fg">Coste adicional:</strong> {costLabel[asset.cost || "unknown"]}</p>
+              <p><strong class="text-fg">Cuenta:</strong> {accountLabel[asset.account || "none"]}</p>
+            </div>
+            {(asset.costNote || asset.accountNote) && (
+              <p class="mt-2 text-xs leading-relaxed text-muted">
+                {asset.costNote || asset.accountNote}
+              </p>
+            )}
+            <a class="link mt-3 inline-block text-sm" href={license.url} target="_blank" rel="noopener noreferrer">
+              Leer la licencia original ↗
+            </a>
+          </div>
+        </section>
+
+        <section class="mt-8" id="credito">
+          <h2 class="font-display text-2xl font-black">Crédito listo para copiar</h2>
+          <div class="mt-3 border border-line bg-panel p-4">
+            <p class="text-sm leading-relaxed text-muted">{credit}</p>
+            <button
+              type="button"
+              class="btn btn-small mt-3"
+              data-copy-credit={credit}
+            >
+              Copiar crédito
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <aside class="flex flex-col gap-4 lg:sticky lg:top-24">
+        <div class="border border-line bg-panel p-4">
+          <p class="kicker">De dónde viene</p>
+          <div class="source-box mt-3">
+            <h3 class="font-display text-xl font-black">{sourceName(asset)}</h3>
+            <dl>
+              <dt>Sitio</dt>
+              <dd>{asset.source?.site || "—"}</dd>
+              <dt>Editor</dt>
+              <dd>{asset.source?.editor || authorName(asset)}</dd>
+              <dt>Autor</dt>
+              <dd>{authorName(asset)}</dd>
+            </dl>
+            {asset.source?.thanks && <p class="source-thanks">{asset.source.thanks}</p>}
+          </div>
+
+          <div class="mt-3 flex flex-col gap-2">
+            {sourceLink && (
+              <a
+                class="btn btn-primary justify-between"
+                href={sourceLink}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {local ? "Ver el proyecto" : "Ir al sitio oficial"} <span aria-hidden="true">↗</span>
+              </a>
+            )}
+            {asset.repo && asset.repo !== sourceLink && (
+              <a
+                class="btn justify-between"
+                href={asset.repo}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Repositorio <span aria-hidden="true">↗</span>
+              </a>
+            )}
+            <button
+              type="button"
+              class="btn justify-between"
+              data-kit={asset.id}
+              data-title={asset.title}
+              aria-pressed="false"
+            >
+              Añadir a mi kit <span aria-hidden="true">+</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="border border-line bg-panel p-4">
+          <p class="kicker">Ficha técnica</p>
+          <dl class="detail-meta mt-3">
+            {meta.map(([label, value]) => (
+              <div>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+
+        {asset.links && asset.links.length > 0 && (
+          <div class="border border-line bg-panel p-4">
+            <p class="kicker">Enlaces</p>
+            <ul class="mt-3 space-y-2 text-sm">
+              {asset.links.map((link) => (
+                <li>
+                  <a class="link" href={link.url} target="_blank" rel="noopener noreferrer">{link.label} ↗</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </aside>
+    </div>
+  </article>
+
+  <section class="border-t border-line bg-panel" id="solicitar-licencia">
+    <div class="shell grid gap-8 py-12 lg:grid-cols-[0.85fr_1.15fr]">
+      <div>
+        <p class="kicker">Solicitud</p>
+        <h2 class="display mt-3 text-4xl">¿Necesitas un permiso concreto?</h2>
+        <p class="mt-4 text-sm leading-relaxed text-muted">
+          Esta ficha ya indica la licencia base. Si tu caso no encaja —por ejemplo, redistribuir
+          dentro de un producto, usarlo en un cliente o adaptarlo— envía una solicitud. El owner
+          responde en público y, si la concede, queda registrada en el registro de licencias.
+        </p>
+        <p class="mt-3 text-sm leading-relaxed text-muted">
+          La solicitud no concede derechos por sí sola. La licencia original sigue mandando hasta
+          que haya una respuesta.
+        </p>
+      </div>
+
+      <form
+        id="license-form"
+        class="border border-line bg-bg p-5"
+        data-asset-title={asset.title}
+        data-license-name={license.name}
+      >
+        <input type="text" name="website" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <input type="hidden" name="assetId" value={asset.id} />
+        <input type="hidden" name="assetName" value={asset.title} />
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="field sm:col-span-2">
+            <span class="field-label">Recurso</span>
+            <input class="input" type="text" value={`${asset.title} — ${license.name}`} readonly />
+          </label>
+          <label class="field">
+            <span class="field-label">Tipo de uso</span>
+            <select class="select" name="use" required>
+              <option value="personal">Proyecto personal</option>
+              <option value="commercial">Comercial</option>
+              <option value="client">Trabajo para cliente</option>
+              <option value="education">Educación</option>
+              <option value="redistribution">Redistribución</option>
+              <option value="other">Otro</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field-label">Proyecto</span>
+            <input class="input" type="text" name="project" placeholder="Nombre o descripción breve" required />
+          </label>
+          <label class="field">
+            <span class="field-label">Tu nombre</span>
+            <input class="input" type="text" name="name" autocomplete="name" required />
+          </label>
+          <label class="field">
+            <span class="field-label">Contacto</span>
+            <input class="input" type="email" name="contact" autocomplete="email" placeholder="tu@correo.com" required />
+          </label>
+          <label class="field sm:col-span-2">
+            <span class="field-label">Detalles del uso</span>
+            <textarea
+              class="textarea"
+              name="details"
+              placeholder="Dónde se verá, durante cuánto tiempo, si se modifica, si se redistribuye…"
+              required></textarea>
+          </label>
+        </div>
+
+        <label class="mt-4 flex items-start gap-2 text-xs leading-relaxed text-muted">
+          <input class="mt-0.5 accent-accent" type="checkbox" required />
+          <span>Entiendo que el owner puede guardar mis datos para responder y que la solicitud no concede la licencia hasta que haya una respuesta. Si se usa GitHub, el hilo será público.</span>
+        </label>
+
+        <div class="mt-4 flex flex-wrap items-center gap-2">
+          <button type="submit" class="btn btn-primary btn-small">Enviar solicitud →</button>
+          <a class="btn btn-small" href="/pedir">Ver requisitos</a>
+        </div>
+        <div id="license-status" class="status" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="shell py-12">
+    <div class="flex items-end justify-between gap-4">
+      <h2 class="display text-3xl">También te puede servir</h2>
+      <a class="btn btn-small" href={`/catalogo?c=${category.id}`}>Ver {category.name} ↗</a>
+    </div>
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {related.map((item) => (
+        <AssetCard asset={item} />
+      ))}
+    </div>
+  </section>
+</BaseLayout>

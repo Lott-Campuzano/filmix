@@ -1,245 +1,182 @@
-```text
-███████╗██╗██╗     ███╗   ███╗██╗██╗  ██╗
-██╔════╝██║██║     ████╗ ████║██║╚██╗██╔╝
-█████╗  ██║██║     ██╔████╔██║██║ ╚███╔╝
-██╔══╝  ██║██║     ██║╚██╔╝██║██║ ██╔██╗
-██║     ██║███████╗██║ ╚═╝ ██║██║██╔╝ ██╗
-╚═╝     ╚═╝╚══════╝╚═╝     ╚═╝╚═╝╚═╝  ╚═╝
-```
+# FLMX
 
-# Filmix
+**Repositorio comunitario de recursos abiertos para creativos e ingenieros.**
 
-**Assets libres para gente que hace cosas.**
+FLMX reúne tipografías, vídeo, audio, color, texturas, iconos, stock, código y
+herramientas. Cada ficha responde a tres preguntas: **quién lo hizo**, **de
+dónde viene** y **qué permite su licencia**. Los recursos externos se enlazan a
+su fuente oficial; no se redistribuyen binarios de terceros.
 
-Filmix es una biblioteca abierta de recursos para creativos: presets de Vital, paletas y
-plantillas de Affinity, LUTs para DaVinci Resolve y componentes web. Se descarga sin
-cuenta y sin tracking. **Cualquiera puede solicitar una carga o una licencia. Solo el
-owner puede publicar recursos.**
+- Sitio multipágina en Astro + Tailwind, en español.
+- Catálogo versionado en `src/data/catalog.json`.
+- Registro público de licencias en `data/license-grants.json`.
+- Solicitudes privadas con Supabase + Resend, con caída al issue público de
+  GitHub si no hay configuración.
+- CSP estricta, sin cookies ni analítica.
+- Dos tipografías autoalojadas: **Inter** y **JetBrains Mono** (SIL OFL 1.1).
 
-El sitio cambia de tema según tu hora local: **día de 07:00 a 19:00**, **noche de 19:00
-a 07:00**. El botón del encabezado rota entre **Auto → Día → Noche** y guarda la
-preferencia en el navegador.
+## Stack
 
----
+| Pieza | Versión / uso |
+| --- | --- |
+| Astro | 7.4.14, salida estática |
+| Tailwind CSS | 4.3.5 con `@tailwindcss/vite` |
+| JS de cliente | `public/site.js`, sin islas ni frameworks |
+| Datos | `src/data/catalog.json` |
+| Solicitudes | `api/request.js` (Vercel) + Supabase |
+| Correo | Resend, opcional |
+| Despliegue | Vercel |
 
-## Modelo de permisos
-
-| Acción | Visitante | Colaborador | Owner |
-|---|---|---|---|
-| Ver y descargar assets | Sí | Sí | Sí |
-| Solicitar una carga | Sí | Sí | Sí |
-| Solicitar una licencia | Sí | Sí | Sí |
-| Publicar / editar el catálogo | **No** | **No** | **Sí** |
-| Emitir licencias | **No** | **No** | **Sí** |
-
-La frontera de seguridad no es una contraseña en el navegador: es **el permiso de
-escritura del repositorio de GitHub**. El panel del owner y el CLI necesitan un token
-con `Contents: Read and write`. Sin ese token no se puede publicar nada.
-
----
-
-## Dirección de arte
-
-Filmix usa una estética pop de cartel callejero y tecnología de 8 bits: bordes duros,
-sombras desplazadas, trama de puntos y una paleta ácida que cambia entre día y noche.
-
-- **Doto** (matriz LED) para titulares y marca.
-- **Pixelify Sans** (8 bits) para texto, controles y etiquetas.
-- Ambas son de Google Fonts, se sirven desde `assets/fonts` con licencia OFL y no
-  hacen peticiones externas.
-- **Día:** papel cálido con lima, magenta, azul eléctrico, cian y naranja.
-- **Noche:** fondo casi negro con los mismos neones a plena saturación.
-- **Bitcrush:** `assets/bitcrush.js` dibuja el logotipo pixelado en canvas, con ruido,
-  glitch y scanlines. Se pausa con `prefers-reduced-motion` y cuando la pestaña no está visible.
-
----
-
-## Arrancar en local
-
-No hay build, ni dependencias, ni base de datos. Solo HTML, CSS y JavaScript.
+## Comandos
 
 ```bash
-python -m http.server 8080
+npm install
+npm run dev          # http://localhost:4321
+npm run validate     # esquema, licencias y archivos locales
+npm run check:links  # comprueba enlaces oficiales (red)
+npm run build        # valida y genera dist/
+npm run preview      # sirve dist/
 ```
-
-Abre `http://localhost:8080`.
-
-En Windows:
-
-```powershell
-.\serve.ps1
-```
-
-En macOS/Linux:
-
-```bash
-chmod +x serve.sh
-./serve.sh
-```
-
-> El catálogo se carga desde `assets/catalog.js` para funcionar incluso abriendo el
-> archivo directamente, pero las solicitudes y el registro de licencias necesitan un
-> servidor local o un hosting estático.
-
----
-
-## Repositorio y despliegue
-
-El código vive en [Lott-Campuzano/filmix](https://github.com/Lott-Campuzano/filmix). Es
-un sitio estático sin build, pensado para desplegarse en Vercel (o cualquier hosting
-estático) apuntando a la raíz del repositorio. `assets/site.config.js` y
-`.github/ISSUE_TEMPLATE/config.yml` ya apuntan a ese repositorio.
-
-Si haces un fork:
-
-1. Edita `assets/site.config.js` con tu usuario y la URL pública de tu sitio.
-2. Sustituye `Lott-Campuzano` en `.github/ISSUE_TEMPLATE/config.yml` por tu usuario.
-3. Importa el repo en Vercel: framework **Other**, sin build command y salida en la
-   raíz. Cada push a `main` publica automáticamente.
-4. Crea las etiquetas `asset-request`, `upload-request` y `license-request` en
-   **Issues → Labels**.
-
-El workflow `.github/workflows/validate.yml` valida el catálogo en cada push y pull
-request; el despliegue lo hace el hosting.
-
----
-
-## Cómo funcionan las solicitudes
-
-- **Carga**: el formulario de la web abre un issue con título, categoría, formato,
-  licencia propuesta y contexto. Queda público y etiquetado.
-- **Licencia**: la ficha de cada asset abre una solicitud con el uso previsto, el
-  proyecto y el contacto. El owner responde en el issue.
-- Si el repositorio no está configurado o el navegador bloquea la pestaña, la web
-  muestra el texto listo para copiar y, si hay `contactEmail`, un enlace de email.
-
-Detalles en [`docs/REQUESTS.md`](docs/REQUESTS.md).
-
----
-
-## Publicar como owner
-
-Hay dos caminos, ambos con validación:
-
-### Panel web
-
-Abre [`owner.html`](owner.html), conecta `usuario/repo`, la rama y un token
-fine-grained con `Contents: Read and write` e `Issues: Read and write`.
-
-El panel:
-
-- publica archivos, `catalog.json` y `catalog.js` en **un commit atómico**;
-- lista las solicitudes abiertas y permite precargar el formulario desde un issue;
-- emite licencias en `data/license-grants.json`;
-- no guarda el token salvo que marques “recordar en esta pestaña”.
-
-### CLI
-
-```bash
-node tools/publish.mjs \
-  --category davinci-resolve \
-  --title "Mi LUT" \
-  --summary "LUT cálida para exteriores" \
-  --files ./lut/README.md,./lut/mi-lut.cube \
-  --license CC0-1.0 \
-  --tags lut,exterior \
-  --commit
-```
-
-Otros comandos:
-
-```bash
-node tools/validate.mjs
-node tools/build-catalog.mjs
-node tools/publish.mjs license --asset resolve-teal-orange \
-  --holder "Estudio Demo" --scope commercial --project "Cortometraje" --commit
-```
-
-Guía completa: [`docs/PUBLISHING.md`](docs/PUBLISHING.md).
-
----
 
 ## Estructura
 
 ```text
-filmix/
-├─ index.html               Sitio público
-├─ styles.css               Tema claro/oscuro y componentes
-├─ app.js                   Catálogo, tema, solicitudes
-├─ owner.html               Panel privado del owner
-├─ owner.js                 API de GitHub, publicación y licencias
-├─ 404.html
-├─ assets/
-│  ├─ site.config.js        Repo, rama, contacto
-│  ├─ theme-boot.js         Evita el flash de tema
-│  ├─ bitcrush.js           Logo pixelado animado en canvas
-│  ├─ catalog.json          Fuente de verdad del catálogo
-│  ├─ catalog.js            Generado desde catalog.json
-│  ├─ fonts/                Doto y Pixelify Sans (OFL)
-│  ├─ vital-presets/
-│  ├─ affinity/
-│  ├─ davinci-resolve/
-│  └─ web-components/
-├─ data/
-│  └─ license-grants.json   Registro público de licencias
-├─ docs/
-│  ├─ ARCHITECTURE.md
-│  ├─ ASSET-SPEC.md
-│  ├─ PUBLISHING.md
-│  ├─ REQUESTS.md
-│  └─ THEME.md
-├─ tools/
-│  ├─ build-catalog.mjs
-│  ├─ validate.mjs
-│  ├─ publish.mjs
-│  └─ generate-luts.py
-├─ .github/
-│  ├─ workflows/validate.yml
-│  ├─ ISSUE_TEMPLATE/
-│  └─ pull_request_template.md
-├─ CONTRIBUTING.md
-├─ CODE_OF_CONDUCT.md
-├─ SECURITY.md
-├─ LICENSE                  Código · MIT
-└─ LICENSE-ASSETS           Assets · CC0
+api/request.js              Función serverless de solicitudes
+data/license-grants.json    Registro público de permisos
+public/
+  assets/                   Recursos propios y muestras
+  site.js                   Filtros, kit, tema y formularios
+  theme-boot.js             Tema antes del primer pintado
+src/
+  components/               Header, footer, tarjetas, previews, diálogos
+  data/catalog.json         Fuente única del catálogo
+  data/font-sources.json    Directorio de sitios de tipografía (/fuentes)
+  data/credits.json         Perfiles de agradecimiento (/gracias)
+  layouts/BaseLayout.astro  Metadatos, CSP-friendly y estructura
+  lib/catalog.ts            Tipos y helpers del catálogo
+  lib/licenses.ts           Registro de licencias y tipos
+  lib/site.ts               Marca, navegación y contacto
+  pages/                    Landing, catálogo, fichas, legal, pedir, owner
+  styles/global.css         Tokens, tipografías y componentes
+supabase/migrations/        SQL de flmx_requests
+tools/                      Validación, enlaces y mantenimiento
+docs/                       Arquitectura, publicación, solicitudes y Supabase
 ```
 
----
+## Catálogo
 
-## Licencias
+Cada recurso vive en `src/data/catalog.json`. Campos principales:
 
-- **Código del sitio y componentes:** MIT. Ver [`LICENSE`](LICENSE).
-- **Assets creativos originales:** CC0 1.0. Ver [`LICENSE-ASSETS`](LICENSE-ASSETS).
-- **Assets bajo CC BY 4.0:** se indica en la ficha y requiere atribución.
-- **Licencias a medida:** se solicitan desde la ficha y se registran en
-  [`data/license-grants.json`](data/license-grants.json).
+```json
+{
+  "id": "tools-krita",
+  "title": "Krita",
+  "category": "tools",
+  "origin": "external",
+  "summary": "Pintura digital libre…",
+  "description": "…",
+  "tags": ["pintura", "ilustración"],
+  "formats": ["Standalone", "PSD"],
+  "license": "GPL-3.0",
+  "author": "Krita Foundation",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "compatibility": ["Tableta gráfica", "Animación 2D"],
+  "cost": "none",
+  "account": "none",
+  "repo": "https://github.com/KDE/krita",
+  "source": {
+    "site": "Krita",
+    "url": "https://krita.org/",
+    "editor": "Krita Foundation",
+    "thanks": "Gracias a Krita Foundation por mantener…"
+  },
+  "preview": { "kind": "icons", "label": "KR", "palette": ["#101010", "#f4f1e9", "#c8ff3d"] },
+  "updated": "2026-12-09",
+  "verified": "2026-12-09"
+}
+```
 
-Las marcas mencionadas (Vital, Affinity, DaVinci Resolve, etc.) pertenecen a sus
-respectivos dueños. Filmix no está afiliado a ninguna.
+Reglas:
 
----
+- `origin`: `external` (enlace) o `local` (archivos propios en `public/assets/`).
+- Los externos no llevan `files`; los locales sí, con rutas relativas a `public/`.
+- `license` debe existir en `src/lib/licenses.ts`.
+- `cost`: `none`, `optional`, `paid` o `unknown`.
+- `account`: `none`, `optional` o `required`.
+- `legacy`: marca herramientas antiguas o sin mantenimiento.
+- `verified`: fecha de la última revisión del enlace.
 
-## Documentación
+Esquema completo en [`docs/ASSET-SPEC.md`](docs/ASSET-SPEC.md).
 
-- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — permisos, flujos y modelo de amenazas.
-- [`docs/ASSET-SPEC.md`](docs/ASSET-SPEC.md) — esquema del catálogo y reglas de archivos.
-- [`docs/PUBLISHING.md`](docs/PUBLISHING.md) — panel, CLI, token y despliegue.
-- [`docs/REQUESTS.md`](docs/REQUESTS.md) — solicitudes, etiquetas y revisión.
-- [`docs/THEME.md`](docs/THEME.md) — tema dinámico y accesibilidad.
-- [`CONTRIBUTING.md`](CONTRIBUTING.md) — cómo proponer y qué no subir.
-- [`SECURITY.md`](SECURITY.md) — reporte de vulnerabilidades y manejo del token.
+## Licencias y créditos
 
----
+El catálogo solo admite licencias abiertas reales: CC0, dominio público, CC BY,
+CC BY-SA, MIT, ISC, 0BSD, Apache, BSD, GPL, LGPL, MPL, AGPL, EPL, EUPL, OFL,
+zlib, BSL y Unlicense. El tipo de licencia (pública, permisiva o copyleft) se
+muestra como insignia en cada tarjeta y ficha.
 
-## Roadmap
+Las licencias de plataforma, freeware, personales o propietarias no entran al
+catálogo. Los directorios que mezclan ese tipo de fuentes viven en `/fuentes`
+(`src/data/font-sources.json`) solo como guía de consulta, sin añadir sus
+familias como recursos.
 
-- [ ] Previews visuales por asset.
-- [ ] Filtros por formato y licencia.
-- [ ] Descarga ZIP por categoría.
-- [ ] Verificación automática de enlaces y archivos.
-- [ ] Búsqueda con índice estático.
-- [ ] Migración opcional a backend con Supabase si el catálogo crece.
+Los recursos externos pertenecen a sus autores. FLMX cita sitio, editor y
+agradecimiento, y enlaza a la fuente oficial. Si un recurso no se puede
+acreditar o su licencia no está clara, no se publica.
 
----
+## Solicitudes
 
-Hecho por y para creativos. Si usas Filmix, cuéntalo. Si mejoras un asset, compártelo.
+- `pedir` propone recursos.
+- La ficha de cada recurso permite pedir un permiso concreto.
+- Con Supabase configurado, la solicitud se guarda en `flmx_requests` y se avisa
+  por correo al owner.
+- Sin configuración, el cliente abre un issue público en GitHub o muestra el
+  texto para copiarlo.
+- Solo el owner publica. Cualquiera puede solicitar.
+
+Ver [`docs/REQUESTS.md`](docs/REQUESTS.md) y [`docs/SUPABASE.md`](docs/SUPABASE.md).
+
+## Variables de entorno
+
+Copia `.env.example` a `.env` y configura lo mismo en Vercel:
+
+```env
+PUBLIC_FLMX_EMAIL=
+SUPABASE_URL=
+SUPABASE_SERVICE_ROLE_KEY=
+RESEND_API_KEY=
+FLMX_NOTIFY_EMAIL=
+FLMX_FROM_EMAIL=FLMX <onboarding@resend.dev>
+```
+
+`SUPABASE_SERVICE_ROLE_KEY` nunca debe llevar prefijo `PUBLIC_` ni llegar al
+navegador.
+
+## Despliegue en Vercel
+
+1. Importa el repositorio en Vercel.
+2. Framework: Astro. Build: `npm run build`. Output: `dist`.
+3. Añade las variables de entorno.
+4. Despliega. `vercel.json` aplica CSP, cabeceras de seguridad y caché.
+5. Comprueba `/catalogo`, `/recurso/tools-krita`, `/api/request` y `/sitemap.xml`.
+
+No se usa GitHub Pages.
+
+## Actualización semanal
+
+Cada semana:
+
+1. Buscar y verificar recursos nuevos o legacy.
+2. Comprobar licencia, autor, coste, cuenta y sistemas.
+3. Añadir la ficha al JSON con `updated` y `verified`.
+4. Ejecutar `npm run validate`, `npm run check:links` y `npm run build`.
+5. Revisar el diff, hacer commit y push. Vercel despliega.
+6. Anotar la revisión en el historial del repositorio.
+
+Checklist detallada en [`docs/PUBLISHING.md`](docs/PUBLISHING.md).
+
+## Marcas
+
+FLMX es el único nombre del proyecto. Las marcas y recursos citados pertenecen
+a sus titulares; se usan con fines de atribución y enlace. FLMX no está
+afiliado a ellos.

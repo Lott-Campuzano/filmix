@@ -1,0 +1,142 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import AssetCard from "../components/AssetCard.astro";
+import { assets, categories, categoryCount, licenseOf } from "../lib/catalog";
+import { licenseKindLabel, licenses, type LicenseKind } from "../lib/licenses";
+
+const total = assets.length;
+const sortedLicenses = Object.values(licenses).sort((a, b) => a.name.localeCompare(b.name, "es"));
+const kindOrder: LicenseKind[] = [
+  "public",
+  "permissive",
+  "copyleft",
+  "platform",
+  "freeware",
+  "personal",
+  "proprietary",
+  "custom",
+];
+const kinds = kindOrder.filter((kind) => assets.some((asset) => licenseOf(asset).kind === kind));
+const legacyCount = assets.filter((asset) => asset.legacy).length;
+---
+
+<BaseLayout
+  title="Catálogo de recursos abiertos"
+  description={`${total} recursos abiertos para creativos e ingenieros: tipografía, vídeo, audio, color, texturas, iconos, stock, código y herramientas. Fuente, autor y licencia en cada ficha.`}
+>
+  <header class="border-b border-line">
+    <div class="shell py-12 sm:py-16">
+      <p class="kicker">Catálogo · versión 2026.12</p>
+      <div class="mt-4 grid gap-6 lg:grid-cols-[1.35fr_0.65fr] lg:items-end">
+        <h1 class="display text-[clamp(3rem,9vw,6.8rem)]">
+          Todo lo que<br />puedes usar<span class="text-accent">.</span>
+        </h1>
+        <p class="lede max-w-lg">
+          {total} recursos con licencia verificada. Filtra por categoría, licencia o busca por
+          nombre, autor o formato. Cada tarjeta lleva a una ficha con el crédito completo.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <div class="sticky top-16 z-40 border-b border-line bg-bg/92 backdrop-blur-md">
+    <div class="shell py-3">
+      <div class="flex flex-col gap-3">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center">
+          <label class="relative flex-1">
+            <span class="visually-hidden">Buscar recursos</span>
+            <input
+              id="catalog-search"
+              class="input pl-9"
+              type="search"
+              placeholder="Buscar: fuente, LUT, extensión, autor…"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted" aria-hidden="true">⌕</span>
+          </label>
+
+          <div class="flex gap-2">
+            <label class="min-w-0">
+              <span class="visually-hidden">Filtrar por tipo de licencia</span>
+              <select id="catalog-kind" class="select py-2.5 text-xs">
+                <option value="all">Todos los tipos</option>
+                {kinds.map((kind) => (
+                  <option value={kind}>{licenseKindLabel[kind]}</option>
+                ))}
+              </select>
+            </label>
+
+            <label class="min-w-0">
+              <span class="visually-hidden">Filtrar por licencia</span>
+              <select id="catalog-license" class="select py-2.5 text-xs">
+                <option value="all">Todas las licencias</option>
+                {sortedLicenses.map((license) => (
+                  <option value={license.id}>{license.short} · {license.name}</option>
+                ))}
+              </select>
+            </label>
+
+            <label class="min-w-0">
+              <span class="visually-hidden">Ordenar</span>
+              <select id="catalog-sort" class="select py-2.5 text-xs">
+                <option value="recent">Recientes</option>
+                <option value="title">Título A–Z</option>
+                <option value="category">Categoría</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
+          <button type="button" class="chip" data-filter-category="all" aria-pressed="true">
+            Todas <span class="chip-count">{total}</span>
+          </button>
+          {categories.map((category) => (
+            <button type="button" class="chip" data-filter-category={category.id} aria-pressed="false">
+              {category.name} <span class="chip-count">{categoryCount(category.id)}</span>
+            </button>
+          ))}
+          <button type="button" class="chip" id="catalog-legacy" aria-pressed="false">
+            Legacy <span class="chip-count">{legacyCount}</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="shell py-8 sm:py-10">
+    <div class="mb-5 flex flex-wrap items-center justify-between gap-3">
+      <p id="catalog-count" class="font-pixel text-[11px] uppercase tracking-[0.18em] text-muted" aria-live="polite">
+        {total} recursos
+      </p>
+      <button type="button" id="catalog-reset" class="btn btn-small" hidden>Limpiar filtros</button>
+    </div>
+
+    <div id="catalog-grid" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      {assets.map((asset, index) => (
+        <AssetCard asset={asset} eager={index < 4} />
+      ))}
+    </div>
+
+    <div id="catalog-empty" class="mt-6 border border-dashed border-line p-10 text-center" hidden>
+      <p class="font-display text-3xl font-black">Nada por aquí.</p>
+      <p class="mt-2 text-sm text-muted">
+        Prueba con otra palabra, cambia la licencia o quita los filtros.
+      </p>
+      <button type="button" class="btn btn-primary btn-small mt-5" id="catalog-reset-empty">
+        Ver todos los recursos
+      </button>
+    </div>
+  </section>
+
+  <section class="border-t border-line bg-panel">
+    <div class="shell flex flex-col gap-4 py-8 sm:flex-row sm:items-center sm:justify-between">
+      <p class="max-w-2xl text-sm leading-relaxed text-muted">
+        ¿Falta un recurso que usas a diario? Puedes proponerlo con su licencia y su autor. El owner
+        revisa que sea reutilizable antes de publicarlo.
+      </p>
+      <a class="btn btn-primary btn-small self-start" href="/pedir">Pedir una carga →</a>
+    </div>
+  </section>
+</BaseLayout>

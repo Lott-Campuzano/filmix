@@ -25,9 +25,27 @@
   var FORMAT_MAP = {
     ".md": "Markdown", ".json": "JSON", ".css": "CSS", ".js": "JavaScript",
     ".mjs": "JavaScript", ".html": "HTML", ".cube": "Cube LUT", ".vital": "Vital preset",
-    ".txt": "Texto", ".svg": "SVG", ".png": "PNG", ".jpg": "JPG", ".jpeg": "JPG",
-    ".webp": "WebP", ".pdf": "PDF", ".zip": "ZIP"
+    ".amxd": "AMXD", ".maxpat": "Maxpat", ".txt": "Texto", ".svg": "SVG",
+    ".png": "PNG", ".jpg": "JPG", ".jpeg": "JPG", ".webp": "WebP", ".pdf": "PDF", ".zip": "ZIP"
   };
+  var PREVIEW_DEFAULTS = {
+    fonts: { kind: "type", label: "Aa" },
+    video: { kind: "frames" },
+    audio: { kind: "wave" },
+    color: { kind: "swatch" },
+    textures: { kind: "mesh" },
+    design: { kind: "code" },
+    stock: { kind: "grid" },
+    tools: { kind: "code" }
+  };
+  var PREVIEW_PALETTES = [
+    ["#0b0b0c", "#f4f1e9", "#c8ff3d"],
+    ["#04131a", "#e9fbff", "#22d3ee"],
+    ["#0f0817", "#f3ecff", "#a78bfa"],
+    ["#150e04", "#fff6e5", "#fbbf24"],
+    ["#06120c", "#eafff2", "#34d399"],
+    ["#12070d", "#ffeef5", "#ff4d8d"]
+  ];
 
   var state = {
     repo: "",
@@ -555,10 +573,18 @@
       prepared.push({ file: readmeFile, name: "README.md", path: folder + "/README.md" });
     }
 
+    var previewBase = PREVIEW_DEFAULTS[category.id] || { kind: "type", label: "FX" };
+    var preview = {
+      kind: previewBase.kind,
+      palette: PREVIEW_PALETTES[(state.catalog.assets || []).length % PREVIEW_PALETTES.length]
+    };
+    if (previewBase.label) preview.label = previewBase.label;
+
     var asset = {
       id: id,
       title: title,
       category: category.id,
+      origin: "local",
       summary: String(data.summary || "").trim(),
       description: String(data.description || "").trim(),
       tags: tags,
@@ -568,6 +594,7 @@
       version: version,
       updated: today(),
       author: "Filmix",
+      preview: preview,
       files: prepared.map(function (item) {
         return { label: /^readme\.md$/i.test(item.name) ? "Documentación" : item.name, path: item.path };
       }),
@@ -903,7 +930,7 @@
         return categories[i].id;
       }
     }
-    return categories.length ? categories[0].id : "vital";
+    return categories.length ? categories[0].id : "design";
   }
 
   function scopeFromText(text) {

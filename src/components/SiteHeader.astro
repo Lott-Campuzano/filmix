@@ -1,0 +1,79 @@
+---
+import { navigation, site } from "../lib/site";
+
+const pathname = Astro.url.pathname;
+const isActive = (href: string) =>
+  pathname === href || (href !== "/" && pathname.startsWith(`${href}/`));
+---
+
+<header class="sticky top-0 z-50 border-b border-line bg-bg/85 backdrop-blur-md">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <div class="shell flex h-16 items-center justify-between gap-3">
+    <a
+      href="/"
+      class="font-display text-[30px] font-black leading-none tracking-[-0.06em] text-fg transition hover:text-accent"
+      aria-label={`${site.name}, inicio`}
+    >FLMX</a>
+
+    <nav class="hidden items-center gap-5 md:flex" aria-label="Navegación principal">
+      {navigation.map((item) => (
+        <a
+          href={item.href}
+          class:list={[
+            "font-pixel text-[11px] uppercase tracking-[0.18em] transition",
+            isActive(item.href) ? "text-accent" : "text-muted hover:text-fg",
+          ]}
+          aria-current={isActive(item.href) ? "page" : undefined}
+        >{item.label}</a>
+      ))}
+    </nav>
+
+    <div class="flex items-center gap-1.5">
+      <button
+        type="button"
+        id="kit-open"
+        class="btn btn-small hidden sm:inline-flex"
+        aria-haspopup="dialog"
+      >
+        Mi kit <span id="kit-count" class="bg-accent px-1.5 py-0.5 font-pixel text-[9px] text-onaccent">0</span>
+      </button>
+
+      <button
+        type="button"
+        id="theme-toggle"
+        class="btn btn-small"
+        aria-live="polite"
+        aria-label="Cambiar tema"
+      >
+        <span id="theme-icon" aria-hidden="true">[◐]</span>
+        <span id="theme-label" class="hidden sm:inline">Auto</span>
+      </button>
+
+      <button
+        type="button"
+        class="btn btn-small md:hidden"
+        data-menu-toggle
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >Menú</button>
+    </div>
+  </div>
+
+  <nav id="mobile-nav" class="shell hidden border-t border-line py-3 md:hidden" aria-label="Navegación móvil" hidden>
+    <div class="flex flex-col">
+      {navigation.map((item) => (
+        <a
+          href={item.href}
+          class:list={[
+            "border-b border-line/60 py-2.5 font-pixel text-xs uppercase tracking-[0.16em] last:border-0",
+            isActive(item.href) ? "text-accent" : "text-muted",
+          ]}
+        >{item.label}</a>
+      ))}
+      <button type="button" class="mt-2 text-left font-pixel text-xs uppercase tracking-[0.16em] text-accent" id="kit-open-mobile">
+        Mi kit · <span id="kit-count-mobile">0</span>
+      </button>
+    </div>
+  </nav>
+</header>

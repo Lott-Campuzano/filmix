@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FLMX">
+  <rect width="64" height="64" fill="#0b0b0a"/>
+  <rect x="3" y="3" width="58" height="58" fill="none" stroke="#c8ff3d" stroke-width="2"/>
+  <g fill="#c8ff3d">
+    <rect x="14" y="13" width="8" height="38"/>
+    <rect x="22" y="13" width="22" height="8"/>
+    <rect x="22" y="29" width="16" height="8"/>
+  </g>
+  <g fill="#ff5c8a">
+    <rect x="44" y="13" width="6" height="6"/>
+    <rect x="44" y="45" width="6" height="6"/>
+  </g>
+  <g fill="#6ee7ff">
+    <rect x="44" y="29" width="6" height="6"/>
+    <rect x="14" y="45" width="6" height="6"/>
+  </g>
+</svg>

@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   catalog:
-    name: catálogo y archivos
+    name: catálogo, archivos y build
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -19,7 +19,38 @@ jobs:
       - name: Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
+          cache: npm
+
+      - name: Instalar
+        run: npm ci
 
       - name: Validar catálogo
-        run: node tools/validate.mjs
+        run: npm run validate
+
+      - name: Construir
+        run: npm run build
+
+  links:
+    name: enlaces oficiales
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Revisar enlaces
+        run: node tools/check-links.mjs
+
+      - name: Guardar informe
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-report
+          path: tools/link-report.json
+          if-no-files-found: ignore

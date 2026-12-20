@@ -1,0 +1,22 @@
+{
+  "name": "flmx",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FLMX — repositorio comunitario de recursos para creativos.",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "validate": "node tools/validate.mjs",
+    "check:links": "node tools/check-links.mjs",
+    "build": "node tools/validate.mjs --quiet && astro build",
+    "build:astro": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.14",
+    "tailwindcss": "^4.3.5"
+  }
+}

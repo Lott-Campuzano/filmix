@@ -1,0 +1,147 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { assets, categories } from "../lib/catalog";
+import { licenses } from "../lib/licenses";
+import { site } from "../lib/site";
+
+const total = assets.length;
+const external = assets.filter((asset) => asset.origin === "external").length;
+const local = total - external;
+const grants = 0;
+const repo = site.repo;
+const editCatalog = `https://github.com/${repo}/edit/${site.branch}/src/data/catalog.json`;
+const editGrants = `https://github.com/${repo}/edit/${site.branch}/data/license-grants.json`;
+const issues = `https://github.com/${repo}/issues`;
+
+const checklist = [
+  "id único en kebab-case, con prefijo de categoría",
+  "title, summary y description en español",
+  "category existente y origin external o local",
+  "author y source.site / source.url / source.editor",
+  "source.thanks con agradecimiento explícito",
+  "license del registro permitido y licenseNote clara",
+  "media.poster real o preview CSS de respaldo",
+  "files solo si el binario es propio o tiene permiso",
+  "updated con la fecha del cambio",
+];
+---
+
+<BaseLayout
+  title="Consola del owner"
+  description="Panel de trabajo del owner de FLMX: estado del catálogo, publicación y revisión de solicitudes."
+  noindex
+>
+  <header class="border-b border-line">
+    <div class="shell py-10 sm:py-14">
+      <p class="kicker">Solo owner · noindex</p>
+      <div class="mt-4 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <h1 class="display text-[clamp(2.8rem,8vw,5.5rem)]">Consola.</h1>
+        <p class="max-w-md text-sm leading-relaxed text-muted">
+          Esta página no edita nada por sí sola. Resume el estado del catálogo y lleva a los archivos
+          y hilos que sí se editan en GitHub, con revisión y validación antes de publicar.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <section class="shell py-10">
+    <dl class="grid grid-cols-2 gap-4 sm:grid-cols-5">
+      <div class="stat">
+        <dt>Recursos</dt>
+        <dd>{total}</dd>
+      </div>
+      <div class="stat">
+        <dt>Externos</dt>
+        <dd>{external}</dd>
+      </div>
+      <div class="stat">
+        <dt>Locales</dt>
+        <dd>{local}</dd>
+      </div>
+      <div class="stat">
+        <dt>Categorías</dt>
+        <dd>{categories.length}</dd>
+      </div>
+      <div class="stat">
+        <dt>Licencias</dt>
+        <dd>{Object.keys(licenses).length}</dd>
+      </div>
+    </dl>
+
+    <div class="mt-8 grid gap-4 lg:grid-cols-3">
+      <a class="card flex flex-col gap-3 p-5 transition hover:border-accent" href={editCatalog} target="_blank" rel="noopener noreferrer">
+        <p class="kicker">Fuente única</p>
+        <p class="font-display text-2xl font-black">Editar catalog.json</p>
+        <p class="text-sm leading-relaxed text-muted">Todos los recursos, categorías y créditos viven aquí.</p>
+        <span class="btn btn-small mt-auto self-start">Abrir en GitHub ↗</span>
+      </a>
+      <a class="card flex flex-col gap-3 p-5 transition hover:border-accent" href={editGrants} target="_blank" rel="noopener noreferrer">
+        <p class="kicker">Registro público</p>
+        <p class="font-display text-2xl font-black">Editar license-grants.json</p>
+        <p class="text-sm leading-relaxed text-muted">Permisos especiales concedidos, sin datos privados.</p>
+        <span class="btn btn-small mt-auto self-start">Abrir en GitHub ↗</span>
+      </a>
+      <a class="card flex flex-col gap-3 p-5 transition hover:border-accent" href={`${issues}?q=is%3Aissue+is%3Aopen`} target="_blank" rel="noopener noreferrer">
+        <p class="kicker">Cola de revisión</p>
+        <p class="font-display text-2xl font-black">Solicitudes abiertas</p>
+        <p class="text-sm leading-relaxed text-muted">Cargas, licencias y correcciones pendientes de respuesta.</p>
+        <span class="btn btn-small mt-auto self-start">Ver issues ↗</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="border-y border-line bg-panel">
+    <div class="shell grid gap-8 py-10 lg:grid-cols-2">
+      <div>
+        <p class="kicker">Publicar</p>
+        <h2 class="display mt-3 text-3xl">El camino seguro.</h2>
+        <ol class="mt-4 space-y-3 text-sm leading-relaxed text-muted">
+          <li><strong class="text-fg">1.</strong> Edita <code>src/data/catalog.json</code> o añade el archivo local en <code>public/assets/</code>.</li>
+          <li><strong class="text-fg">2.</strong> Ejecuta <code>node tools/validate.mjs</code> para comprobar esquema, categorías y licencias.</li>
+          <li><strong class="text-fg">3.</strong> Ejecuta <code>npm run build</code> y revisa que no haya errores de Astro.</li>
+          <li><strong class="text-fg">4.</strong> Revisa el cambio en local con <code>npm run preview</code>.</li>
+          <li><strong class="text-fg">5.</strong> Commit y push a <code>{site.branch}</code>. Vercel construye y publica.</li>
+        </ol>
+      </div>
+
+      <div>
+        <p class="kicker">Checklist de ficha</p>
+        <h2 class="display mt-3 text-3xl">Antes de publicar.</h2>
+        <ul class="mt-4 space-y-2 text-sm leading-relaxed text-muted">
+          {checklist.map((item) => (
+            <li class="flex gap-2">
+              <span class="font-display text-accent" aria-hidden="true">□</span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell py-10">
+    <div class="grid gap-4 lg:grid-cols-2">
+      <div class="callout">
+        <p class="font-pixel text-[10px] uppercase tracking-[0.16em] text-accent">Regla de oro</p>
+        <p class="mt-2 text-sm leading-relaxed text-muted">
+          Si la licencia no está clara o el autor no se puede identificar, no se publica. Es mejor
+          perder un recurso que romper la confianza del catálogo.
+        </p>
+      </div>
+      <div class="callout callout-warn">
+        <p class="font-pixel text-[10px] uppercase tracking-[0.16em] text-hot">Seguridad</p>
+        <p class="mt-2 text-sm leading-relaxed text-muted">
+          Esta consola no se autentica y no debe contener tokens, correos privados ni rutas internas.
+          La autenticación real vive en GitHub. Cualquier dato mostrado aquí es público por diseño.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-6 flex flex-wrap gap-2">
+      <a class="btn btn-primary btn-small" href={editCatalog} target="_blank" rel="noopener noreferrer">Editar catálogo ↗</a>
+      <a class="btn btn-small" href={`${issues}?q=label%3Aasset-request`} target="_blank" rel="noopener noreferrer">Cargas ↗</a>
+      <a class="btn btn-small" href={`${issues}?q=label%3Alicense-request`} target="_blank" rel="noopener noreferrer">Licencias ↗</a>
+      <a class="btn btn-small" href="/legal#registro">Registro público</a>
+    </div>
+  </section>
+</BaseLayout>

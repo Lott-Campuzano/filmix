@@ -29,3 +29,7 @@ _site/
 *.mp4
 *.wav
 *.aiff
+
+# Local tooling caches
+.astro/
+tools/cache/

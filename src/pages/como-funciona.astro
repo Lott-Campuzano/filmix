@@ -1,0 +1,212 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { assets, categories, sourceList } from "../lib/catalog";
+
+const total = assets.length;
+const sourceNames = sourceList();
+const faqs = [
+  {
+    q: "¿Esto es una tienda?",
+    a: "No. FLMX no vende, no cobra ni aloja un carrito. Es un catálogo que enlaza a recursos publicados por otras personas y añade una capa de crédito y licencia. Si un recurso es de pago en su origen, la ficha lo indica y el enlace lleva al sitio oficial.",
+  },
+  {
+    q: "¿Puedo descargar los recursos desde aquí?",
+    a: "Solo los originales de FLMX y OpenMAX, que se publican bajo MIT y están identificados como locales. Los recursos de terceros se enlazan a su fuente: no redistribuimos binarios ajenos.",
+  },
+  {
+    q: "¿Quién decide qué entra?",
+    a: "El owner revisa cada propuesta. La regla es simple: licencia verificable, autor identificable y permiso de reutilización. Si la licencia es ambigua o el sitio no permite reutilizar, no entra.",
+  },
+  {
+    q: "¿Puedo proponer un recurso o corregir un crédito?",
+    a: "Sí. Cualquiera puede abrir una solicitud de carga o una corrección. El owner comprueba la licencia, el autor y el enlace antes de publicar. Las correcciones de atribución se atienden con prioridad.",
+  },
+  {
+    q: "¿Cómo se mantiene el catálogo?",
+    a: "El catálogo es un JSON versionado en el repositorio. Cada cambio pasa por revisión y por un validador que comprueba categorías, licencias, rutas y créditos. El sitio se genera con Astro y se publica como estático.",
+  },
+  {
+    q: "¿Usáis cookies o trackers?",
+    a: "No. El tema y el kit se guardan en localStorage de tu navegador. No hay analítica, ni píxeles, ni cookies de terceros. Las imágenes y muestras se cargan desde los sitios originales.",
+  },
+];
+---
+
+<BaseLayout
+  title="Cómo funciona y quién lo hace"
+  description="FLMX es un repositorio comunitario de recursos abiertos. Así se eligen, se acreditan y se publican las fichas, y quién está detrás."
+>
+  <header class="border-b border-line">
+    <div class="shell py-12 sm:py-16">
+      <p class="kicker">El proyecto</p>
+      <h1 class="display mt-4 max-w-5xl text-[clamp(3rem,9vw,6.6rem)]">
+        Un catálogo<br />hecho a mano<span class="text-accent">.</span>
+      </h1>
+      <p class="lede mt-6 max-w-2xl">
+        FLMX reúne recursos abiertos para creativos e ingenieros y los ordena con una obsesión:
+        que siempre se pueda responder <strong class="text-fg">quién lo hizo</strong>,
+        <strong class="text-fg">de dónde viene</strong> y
+        <strong class="text-fg">qué permite su licencia</strong>.
+      </p>
+    </div>
+  </header>
+
+  <section class="shell py-14" id="quien">
+    <div class="grid gap-10 lg:grid-cols-[1fr_0.9fr]">
+      <div>
+        <p class="kicker">Quién lo hace</p>
+        <h2 class="display mt-3 text-[clamp(2.4rem,6vw,4.4rem)]">Lott-Campuzano</h2>
+        <div class="prose-flmx mt-5 max-w-xl">
+          <p>
+            FLMX es un proyecto de <strong>Lott-Campuzano</strong>. Nació de una costumbre: guardar
+            enlaces de recursos que funcionan y perder siempre la pista de la licencia y del autor.
+          </p>
+          <p>
+            La idea no es acumular enlaces, sino dejar un rastro limpio. Cada recurso conserva su
+            nombre, su sitio de origen, su editor original y un agradecimiento explícito. Si no se
+            puede acreditar, no se publica.
+          </p>
+          <p>
+            <strong>FLMX son cuatro letras.</strong> No hay una marca alternativa, ni un icono
+            suelto, ni una tienda detrás. Es el nombre de este repositorio y de los originales que
+            se publican en él.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid content-start gap-4">
+        <div class="card p-5">
+          <p class="kicker">Qué es</p>
+          <ul class="mt-3 space-y-2 text-sm leading-relaxed text-muted">
+            <li>Un catálogo curado de recursos reutilizables.</li>
+            <li>Una ficha por recurso con fuente, autor y licencia.</li>
+            <li>Un registro público de licencias concedidas.</li>
+            <li>Un punto de partida para citar bien.</li>
+          </ul>
+        </div>
+        <div class="card border-hot/40 p-5">
+          <p class="kicker text-hot">Qué no es</p>
+          <ul class="mt-3 space-y-2 text-sm leading-relaxed text-muted">
+            <li>Una tienda, un marketplace o un servicio de suscripción.</li>
+            <li>Un espejo de descargas de terceros.</li>
+            <li>Un buscador automático sin revisión humana.</li>
+            <li>Una excusa para saltarse una licencia.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-y border-line bg-panel">
+    <div class="shell py-14 sm:py-16">
+      <p class="kicker">El proceso</p>
+      <h2 class="display mt-3 text-[clamp(2.4rem,6vw,4.4rem)]">De la propuesta a la ficha.</h2>
+
+      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {[
+          {
+            n: "01",
+            title: "Propuesta",
+            body: "Alguien envía un recurso con enlace, autor, licencia y una explicación de para qué sirve.",
+          },
+          {
+            n: "02",
+            title: "Verificación",
+            body: "El owner abre la fuente original y comprueba que la licencia permite reutilizar y que el autor es identificable.",
+          },
+          {
+            n: "03",
+            title: "Ficha",
+            body: "Se escribe el resumen, se asignan categoría y formatos, se añade el crédito y una muestra visual o sonora.",
+          },
+          {
+            n: "04",
+            title: "Publicación",
+            body: "El cambio entra en el JSON, pasa el validador y se publica en el sitio. Queda en el historial del repositorio.",
+          },
+        ].map((step) => (
+          <div class="step">
+            <p class="step-num">{step.n}</p>
+            <h3>{step.title}</h3>
+            <p>{step.body}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="shell py-14">
+    <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
+      <div>
+        <p class="kicker">Reglas de curaduría</p>
+        <h2 class="display mt-3 text-4xl">Lo que no entra.</h2>
+        <p class="mt-4 text-sm leading-relaxed text-muted">
+          La calidad del catálogo depende de lo que se deja fuera. Estas reglas se aplican también
+          a las solicitudes de la comunidad.
+        </p>
+      </div>
+
+      <ul class="grid gap-3 sm:grid-cols-2">
+        {[
+          "Recursos sin licencia visible o con términos contradictorios.",
+          "Sitios que prohíben la reutilización o exigen atribución imposible de cumplir.",
+          "Reuploads de material ajeno sin permiso.",
+          "Packs que mezclan recursos de varias licencias sin separarlas.",
+          "Modelos 3D, fuentes o samples sin autor identificable.",
+          "Herramientas que solo funcionan con una cuenta de pago y no documentan su licencia.",
+          "Contenido generado con IA sin declarar la procedencia.",
+          "Enlaces afiliados, acortadores o descargas que ocultan el origen.",
+        ].map((rule) => (
+          <li class="flex gap-3 border border-line bg-panel p-4 text-sm leading-relaxed text-muted">
+            <span class="font-display text-accent" aria-hidden="true">✕</span>
+            <span>{rule}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="border-y border-line bg-panel">
+    <div class="shell py-14">
+      <div class="grid gap-6 sm:grid-cols-3">
+        <div class="stat">
+          <dt>Recursos publicados</dt>
+          <dd>{total}</dd>
+        </div>
+        <div class="stat">
+          <dt>Categorías</dt>
+          <dd>{categories.length}</dd>
+        </div>
+        <div class="stat">
+          <dt>Fuentes acreditadas</dt>
+          <dd>{sourceNames.length}</dd>
+        </div>
+      </div>
+      <p class="mt-6 max-w-3xl text-sm leading-relaxed text-muted">
+        Las fuentes incluyen estudios, fundaciones y proyectos independientes: desde Google Fonts,
+        Fontshare o Mixkit hasta Poly Haven, Lucide, OpenMAX y FLMX. Cada nombre aparece en la ficha
+        del recurso que le corresponde.
+      </p>
+    </div>
+  </section>
+
+  <section class="shell py-14 sm:py-16">
+    <p class="kicker">Preguntas frecuentes</p>
+    <h2 class="display mt-3 text-4xl">Antes de pedir.</h2>
+
+    <div class="faq mt-6">
+      {faqs.map((faq) => (
+        <details>
+          <summary>{faq.q}</summary>
+          <p>{faq.a}</p>
+        </details>
+      ))}
+    </div>
+
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a class="btn btn-primary" href="/pedir">Pedir un recurso →</a>
+      <a class="btn" href="/legal">Licencias y normas</a>
+      <a class="btn btn-ghost" href="/catalogo">Explorar catálogo</a>
+    </div>
+  </section>
+</BaseLayout>

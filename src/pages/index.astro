@@ -1,0 +1,266 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import AssetCard from "../components/AssetCard.astro";
+import MediaPreview from "../components/MediaPreview.astro";
+import {
+  assets,
+  categories,
+  categoryCount,
+  categoryPreviewAssets,
+  spotlight,
+  sourceList,
+} from "../lib/catalog";
+import { licenses } from "../lib/licenses";
+
+const picks = spotlight();
+const featured = picks.slice(0, 4);
+const total = assets.length;
+const external = assets.filter((asset) => asset.origin === "external").length;
+const local = total - external;
+const sourceNames = sourceList();
+const marqueeNames = [
+  "Google Fonts",
+  "Fontshare",
+  "Mixkit",
+  "Pexels",
+  "Unsplash",
+  "Poly Haven",
+  "ambientCG",
+  "Freesound",
+  "Pixabay",
+  "Lucide",
+  "Phosphor",
+  "Tabler",
+  "Font Awesome",
+  "Bootstrap",
+  "Tailwind CSS",
+  "Astro",
+  "Blender",
+  "Krita",
+  "Inkscape",
+  "Penpot",
+  "OpenMAX",
+  "FLMX",
+];
+const licenseCount = Object.keys(licenses).length;
+const stats = [
+  { label: "Recursos", value: String(total) },
+  { label: "Categorías", value: String(categories.length) },
+  { label: "Fuentes", value: String(sourceNames.length) },
+  { label: "Licencias", value: String(licenseCount) },
+];
+---
+
+<BaseLayout>
+  <section class="relative overflow-hidden border-b border-line">
+    <div class="pointer-events-none absolute inset-0 opacity-[0.35]" aria-hidden="true">
+      <div class="absolute -left-24 top-10 size-72 rounded-full bg-accent/20 blur-3xl"></div>
+      <div class="absolute -right-20 bottom-0 size-80 rounded-full bg-hot/10 blur-3xl"></div>
+    </div>
+
+    <div class="shell relative py-12 sm:py-16 lg:py-20">
+      <div class="grid gap-10 lg:grid-cols-[minmax(0,1.12fr)_minmax(0,0.88fr)] lg:items-end">
+        <div>
+          <p class="kicker">Repositorio comunitario · Sin tienda · Sin reuploads</p>
+          <h1 class="display mt-5 text-[clamp(3.4rem,10vw,7.4rem)]">
+            Recursos<br />
+            abiertos<span class="text-accent">.</span>
+          </h1>
+          <p class="mt-2 font-pixel text-[clamp(11px,2vw,13px)] uppercase tracking-[0.22em] text-muted">
+            Para gente que diseña, programa, graba y edita.
+          </p>
+
+          <p class="lede mt-7 max-w-xl">
+            Tipografías, vídeo, audio, color, texturas, iconos, stock, código y herramientas.
+            Cada ficha muestra <strong class="text-fg">de dónde viene</strong>, quién lo hizo y con
+            qué licencia puedes usarlo. Nada se reempaqueta: se enlaza a la fuente original.
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a class="btn btn-primary" href="/catalogo">
+              Explorar el catálogo <span aria-hidden="true">→</span>
+            </a>
+            <a class="btn" href="/como-funciona">Cómo funciona</a>
+            <a class="btn btn-ghost" href="/pedir">Pedir un recurso</a>
+          </div>
+
+          <dl class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
+            {stats.map((stat) => (
+              <div class="stat">
+                <dt>{stat.label}</dt>
+                <dd>{stat.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+
+        <div class="relative">
+          <div class="mosaic aspect-square">
+            {featured.map((asset, index) => (
+              <a
+                href={`/recurso/${asset.id}`}
+                class="group relative overflow-hidden border border-line"
+                aria-label={`Ver ${asset.title}`}
+              >
+                <MediaPreview asset={asset} eager={index === 0} />
+                <span class="badge absolute bottom-2 left-2 z-10 max-w-[calc(100%-1rem)] truncate">
+                  {asset.title}
+                </span>
+                <span class="absolute inset-0 z-[5] bg-accent/0 transition group-hover:bg-accent/10"></span>
+              </a>
+            ))}
+          </div>
+          <p class="mt-3 flex items-center justify-between gap-3 font-pixel text-[10px] uppercase tracking-[0.16em] text-muted">
+            <span>{external} enlaces externos · {local} originales</span>
+            <a class="text-accent hover:underline" href="/catalogo">Ver todos ↗</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      {[0, 1].map((copy) =>
+        marqueeNames.map((name) => (
+          <span class="flex items-center gap-8 font-pixel text-[11px] uppercase tracking-[0.2em] text-muted">
+            <span>{name}</span>
+            <span class="text-accent">✦</span>
+          </span>
+        )),
+      )}
+    </div>
+  </div>
+
+  <section class="shell py-16 sm:py-20">
+    <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <div>
+        <p class="kicker">Qué hay dentro</p>
+        <h2 class="display mt-3 text-[clamp(2.4rem,6vw,4.2rem)]">Diez puertas.</h2>
+      </div>
+      <p class="max-w-md text-sm leading-relaxed text-muted">
+        Cada categoría reúne recursos que puedes usar hoy. Las fichas indican el sitio de origen,
+        el editor original y la licencia exacta.
+      </p>
+    </div>
+
+    <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {categories.map((category) => {
+        const [poster] = categoryPreviewAssets(category.id, 1);
+        return (
+          <a class="category-card group" href={`/catalogo?c=${category.id}`}>
+            <div class="relative overflow-hidden">
+              {poster ? (
+                <MediaPreview asset={poster} />
+              ) : (
+                <div class="aspect-[16/9] bg-panel2"></div>
+              )}
+              <span class="badge absolute top-2 left-2">{categoryCount(category.id)} recursos</span>
+            </div>
+            <div class="category-card-body">
+              <div>
+                <h3>{category.name}</h3>
+                <p>{category.tagline}</p>
+              </div>
+              <span class="category-glyph" aria-hidden="true">{category.glyph}</span>
+            </div>
+          </a>
+        );
+      })}
+
+      <a
+        class="category-card group border-accent/50 bg-accent/5"
+        href="/catalogo"
+      >
+        <div class="flex flex-1 flex-col justify-between gap-6 p-5">
+          <p class="kicker">Todo junto</p>
+          <p class="font-display text-3xl font-black leading-[0.95]">
+            {total} recursos<br />en una sola vista.
+          </p>
+          <span class="btn btn-primary btn-small self-start">Abrir catálogo →</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="border-y border-line bg-panel">
+    <div class="shell py-16 sm:py-20">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p class="kicker">Selección de la casa</p>
+          <h2 class="display mt-3 text-[clamp(2.4rem,6vw,4.2rem)]">Para empezar.</h2>
+        </div>
+        <a class="btn btn-small self-start" href="/catalogo">Ver los {total} recursos ↗</a>
+      </div>
+
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {featured.map((asset, index) => (
+          <AssetCard asset={asset} eager={index < 2} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="shell py-16 sm:py-20">
+    <div class="grid gap-6 lg:grid-cols-3">
+      {[
+        {
+          n: "01",
+          title: "Se elige con criterio",
+          body: "Solo entra lo que tiene una licencia verificable y un autor identificable. Si no está claro, no entra.",
+        },
+        {
+          n: "02",
+          title: "Se enlaza al origen",
+          body: "No copiamos binarios de terceros. El botón principal lleva al sitio oficial para descargar o instalar.",
+        },
+        {
+          n: "03",
+          title: "Se acredita siempre",
+          body: "Cada ficha guarda sitio, editor, licencia y un texto de crédito listo para copiar en tu proyecto.",
+        },
+      ].map((step) => (
+        <article class="card p-5">
+          <p class="step-num">{step.n}</p>
+          <h3 class="mt-4 font-display text-2xl font-black">{step.title}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-muted">{step.body}</p>
+        </article>
+      ))}
+    </div>
+
+    <div class="mt-6 flex flex-wrap items-center justify-between gap-4 border border-line bg-panel p-5">
+      <div>
+        <p class="kicker">Licencias</p>
+        <p class="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+          El catálogo reúne {licenseCount} licencias distintas: dominio público, permisivas,
+          copyleft y licencias de plataforma. El registro público explica qué permite cada una.
+        </p>
+      </div>
+      <a class="btn btn-primary btn-small" href="/legal#licencias">Ver el registro →</a>
+    </div>
+  </section>
+
+  <section class="border-t border-line">
+    <div class="shell py-16 sm:py-24">
+      <div class="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
+        <div>
+          <p class="kicker">¿Falta algo?</p>
+          <h2 class="display mt-3 text-[clamp(2.6rem,7vw,5.4rem)]">
+            Si lo usas,<br /><span class="text-accent">que se sepa.</span>
+          </h2>
+          <p class="lede mt-5 max-w-xl">
+            Puedes pedir que se añada un recurso, proponer una corrección de crédito o solicitar
+            una licencia concreta. El owner revisa cada solicitud antes de publicar.
+          </p>
+        </div>
+        <div class="flex flex-col gap-3">
+          <a class="btn btn-primary justify-between" href="/pedir">
+            Pedir una carga <span aria-hidden="true">→</span>
+          </a>
+          <a class="btn justify-between" href="/catalogo">Buscar un recurso <span aria-hidden="true">→</span></a>
+          <a class="btn justify-between" href="/como-funciona#quien">Quién está detrás <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
