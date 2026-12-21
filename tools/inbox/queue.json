@@ -20898,6 +20898,60 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "ovsx-kater-kater",
+   "source": "openvsx",
+   "title": "Kater SQL",
+   "url": "https://open-vsx.org/extension/kater/kater",
+   "repo": "",
+   "homepage": "https://landing.kater.ai/docs/integrations/vscode/",
+   "author": "kater",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "Write, run and chart Kater SQL in VS Code, Cursor and Windsurf, with the same editor as the Kater portal.",
+   "topics": [
+    "analytics",
+    "icon-theme",
+    "kater",
+    "kater sql",
+    "kater-chart",
+    "kater-dataset"
+   ],
+   "metrics": {
+    "downloads": 67080,
+    "version": "0.2.4346"
+   },
+   "pushedAt": "2026-12-21",
+   "score": 67.9,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "ovsx-monosans-djlint",
+   "source": "openvsx",
+   "title": "djLint",
+   "url": "https://open-vsx.org/extension/monosans/djlint",
+   "repo": "https://github.com/djlint/djlint-vscode",
+   "homepage": "https://github.com/djlint/djlint-vscode",
+   "author": "monosans",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "HTML template formatter and linter (Django, Jinja, Twig, Nunjucks, Handlebars, Mustache, Liquid, Go templates, Angular, Tera, Askama, Mako)",
+   "topics": [
+    "angular",
+    "askama",
+    "django",
+    "django templates",
+    "django-html",
+    "djlint"
+   ],
+   "metrics": {
+    "downloads": 66788,
+    "version": "2026.12.5"
+   },
+   "pushedAt": "2026-12-15",
+   "score": 67.9,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gh-iamlukethedev-claw3d",
    "source": "github",
    "title": "Claw3D",
@@ -21095,6 +21149,33 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "ovsx-yss-tazawa-plantuml-markdown-preview",
+   "source": "openvsx",
+   "title": "PlantUML Markdown Preview",
+   "url": "https://open-vsx.org/extension/yss-tazawa/plantuml-markdown-preview",
+   "repo": "https://github.com/yss-tazawa/plantuml-markdown-preview",
+   "homepage": "https://github.com/yss-tazawa/plantuml-markdown-preview#readme",
+   "author": "yss-tazawa",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "PlantUML, Mermaid & D2 diagrams, right inside your Markdown preview. Fast, Secure, or Easy — pick the mode that fits.",
+   "topics": [
+    "d2",
+    "diagram",
+    "export",
+    "html",
+    "java",
+    "keybindings"
+   ],
+   "metrics": {
+    "downloads": 65912,
+    "version": "0.9.14"
+   },
+   "pushedAt": "2026-12-08",
+   "score": 67.8,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gh-driesvints-blade-icons",
    "source": "github",
    "title": "blade-icons",
@@ -21118,6 +21199,30 @@
    "pushedAt": "2026-11-09",
    "score": 67.8,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "ovsx-gulajavaministudio-mayukaithemevsc",
+   "source": "openvsx",
+   "title": "Mayukai Theme",
+   "url": "https://open-vsx.org/extension/GulajavaMinistudio/mayukaithemevsc",
+   "repo": "https://github.com/gulajavaministudio/mayukai-theme",
+   "homepage": "https://github.com/GulajavaMinistudio/Mayukai-Theme",
+   "author": "GulajavaMinistudio",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "Dark theme based on mixing swatch of Ayu Theme, Andromeda Theme, Monokai, Material Colors, Original Gruvbox Darktooth Colors, and Dracula Colors.",
+   "topics": [
+    "color-theme",
+    "icon-theme",
+    "theme"
+   ],
+   "metrics": {
+    "downloads": 66130,
+    "version": "3.3.0"
+   },
+   "pushedAt": "2026-07-01",
+   "score": 67.8,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "gh-ritwickdey-vscode-live-server",
@@ -26073,6 +26178,33 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "ovsx-kamikillerto-vscode-colorize",
+   "source": "openvsx",
+   "title": "colorize",
+   "url": "https://open-vsx.org/extension/kamikillerto/vscode-colorize",
+   "repo": "https://github.com/kamikillerto/vscode-colorize",
+   "homepage": "https://github.com/kamikillerto/vscode-colorize/blob/master/README.MD",
+   "author": "kamikillerto",
+   "license": "Apache-2.0",
+   "category": "extensions",
+   "summary": "A vscode extension to help visualize css colors in files.",
+   "topics": [
+    "color",
+    "css",
+    "hexa",
+    "hsl",
+    "preprocessor",
+    "rgb"
+   ],
+   "metrics": {
+    "downloads": 67302,
+    "version": "0.17.1"
+   },
+   "pushedAt": "2025-03-06",
+   "score": 62.9,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gh-libredwg-libredwg",
    "source": "github",
    "title": "libredwg",
@@ -26879,6 +27011,32 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "ovsx-littlefoxteam-vscode-python-test-adapter",
+   "source": "openvsx",
+   "title": "Python Test Explorer for Visual Studio Code",
+   "url": "https://open-vsx.org/extension/littlefoxteam/vscode-python-test-adapter",
+   "repo": "https://github.com/kondratyev-nv/vscode-python-test-adapter",
+   "homepage": "https://github.com/kondratyev-nv/vscode-python-test-adapter",
+   "author": "littlefoxteam",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "Run your Python tests in the Sidebar of Visual Studio Code",
+   "topics": [
+    "pytest",
+    "python",
+    "test",
+    "testing",
+    "unittest"
+   ],
+   "metrics": {
+    "downloads": 65234,
+    "version": "0.8.1"
+   },
+   "pushedAt": "2023-09-26",
+   "score": 57.8,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "npm-potree-core",
    "source": "npm",
    "title": "potree-core",
@@ -27240,6 +27398,34 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "npm-modern-palette",
+   "source": "npm",
+   "title": "modern-palette",
+   "url": "https://www.npmjs.com/package/modern-palette",
+   "repo": "https://github.com/qq15725/modern-palette",
+   "homepage": "https://github.com/qq15725/modern-palette",
+   "author": "wengxiangmin",
+   "license": "MIT",
+   "category": "color",
+   "summary": "Generate and use color palette through images or color data, consistent with ffmpeg.",
+   "topics": [
+    "modern-palette",
+    "palette",
+    "color-quantization",
+    "color-dithering",
+    "ffmpeg",
+    "palettegen",
+    "paletteuse"
+   ],
+   "metrics": {
+    "weekly": 27545,
+    "version": "2.0.0"
+   },
+   "pushedAt": "2024-01-10",
+   "score": 89,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "npm-react-native-circular-progress-indicator",
    "source": "npm",
    "title": "react-native-circular-progress-indicator",
@@ -27269,227 +27455,33 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-tonaljs-voice-leading",
+   "id": "npm-roamwright",
    "source": "npm",
-   "title": "@tonaljs/voice-leading",
-   "url": "https://www.npmjs.com/package/@tonaljs/voice-leading",
-   "repo": "",
-   "homepage": "",
-   "author": "danigb",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Voice leading logic for transitions between voicings",
-   "topics": [
-    "chord",
-    "voicing",
-    "voicings",
-    "music",
-    "theory",
-    "@tonaljs"
-   ],
-   "metrics": {
-    "weekly": 25508,
-    "version": "5.2.6"
-   },
-   "pushedAt": "2026-12-18",
-   "score": 88.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-tonaljs-voicing",
-   "source": "npm",
-   "title": "@tonaljs/voicing",
-   "url": "https://www.npmjs.com/package/@tonaljs/voicing",
-   "repo": "",
-   "homepage": "",
-   "author": "danigb",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Voicings and Voice Leading for Chords",
-   "topics": [
-    "chord",
-    "voicing",
-    "voicings",
-    "music",
-    "theory",
-    "@tonaljs"
-   ],
-   "metrics": {
-    "weekly": 25945,
-    "version": "5.4.6"
-   },
-   "pushedAt": "2026-12-18",
-   "score": 88.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-tonaljs-voicing-dictionary",
-   "source": "npm",
-   "title": "@tonaljs/voicing-dictionary",
-   "url": "https://www.npmjs.com/package/@tonaljs/voicing-dictionary",
-   "repo": "",
-   "homepage": "",
-   "author": "danigb",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Collections of chord voicings",
-   "topics": [
-    "chord",
-    "voicing",
-    "voicings",
-    "music",
-    "theory",
-    "@tonaljs"
-   ],
-   "metrics": {
-    "weekly": 25047,
-    "version": "5.1.18"
-   },
-   "pushedAt": "2026-12-18",
-   "score": 88.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-retouche-dev",
-   "source": "npm",
-   "title": "retouche-dev",
-   "url": "https://www.npmjs.com/package/retouche-dev",
-   "repo": "https://github.com/damien-schneider/retouche",
-   "homepage": "https://retouche.dev",
-   "author": "damien-schneider",
-   "license": "MIT",
-   "category": "fonts",
-   "summary": "Dots on every element whose call site overrides your design system's typography.",
-   "topics": [
-    "bun",
-    "design-system",
-    "devtools",
-    "nextjs",
-    "overlay",
-    "react",
-    "typography",
-    "vite"
-   ],
-   "metrics": {
-    "weekly": 25906,
-    "version": "0.1.5"
-   },
-   "pushedAt": "2026-12-06",
-   "score": 88.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-angular-highcharts",
-   "source": "npm",
-   "title": "angular-highcharts",
-   "url": "https://www.npmjs.com/package/angular-highcharts",
-   "repo": "https://github.com/cebor/angular-highcharts",
-   "homepage": "https://cebor.github.io/angular-highcharts/",
+   "title": "roamwright",
+   "url": "https://www.npmjs.com/package/roamwright",
+   "repo": "https://github.com/enestaylan/roamwright",
+   "homepage": "https://github.com/enestaylan/roamwright",
    "author": "GitHub Actions",
    "license": "MIT",
-   "category": "code",
-   "summary": "[![NPM version](https://img.shields.io/npm/v/angular-highcharts.svg)](https://npmjs.org/package/angular-highcharts) [![NPM downloads](https://img.shields.io/npm/dt/angular-highcharts.svg)](https://npmjs.org/package/angular-highcharts) [![Build Status](htt",
+   "category": "textures",
+   "summary": "A procedural worldbuilding engine built on top of Three.js. Generate landscapes with rivers and changing weather, animate crowds, and explore on foot or in flight.",
    "topics": [
-    "angular",
-    "highcharts",
-    "chart",
-    "directive",
-    "component"
+    "threejs",
+    "three",
+    "procedural",
+    "procedural-generation",
+    "worldbuilding",
+    "world-generation",
+    "terrain",
+    "landscape"
    ],
    "metrics": {
-    "weekly": 25352,
-    "version": "22.0.9"
+    "weekly": 26397,
+    "version": "0.322.0"
    },
-   "pushedAt": "2026-11-28",
+   "pushedAt": "2026-12-21",
    "score": 88.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-kugiri",
-   "source": "npm",
-   "title": "kugiri",
-   "url": "https://www.npmjs.com/package/kugiri",
-   "repo": "https://github.com/edoardolunardi/kugiri",
-   "homepage": "https://github.com/edoardolunardi/kugiri#readme",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "code",
-   "summary": "Splits text into lines, words and characters exactly where the browser already broke it.",
-   "topics": [
-    "text",
-    "split",
-    "lines",
-    "words",
-    "chars",
-    "graphemes",
-    "typography",
-    "animation"
-   ],
-   "metrics": {
-    "weekly": 26035,
-    "version": "0.5.3"
-   },
-   "pushedAt": "2026-09-16",
-   "score": 88.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-color-interpolate",
-   "source": "npm",
-   "title": "color-interpolate",
-   "url": "https://www.npmjs.com/package/color-interpolate",
-   "repo": "https://github.com/colorjs/color-interpolate",
-   "homepage": "https://github.com/colorjs/color-interpolate#readme",
-   "author": "dy",
-   "license": "MIT",
-   "category": "color",
-   "summary": "Pick color from a given color palette by index",
-   "topics": [
-    "color",
-    "interpolate",
-    "lerp",
-    "interpolate-arrays",
-    "interpolation",
-    "smootstep",
-    "palette",
-    "colormap"
-   ],
-   "metrics": {
-    "weekly": 25932,
-    "version": "2.1.1"
-   },
-   "pushedAt": "2026-07-22",
-   "score": 88.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-react-native-filament",
-   "source": "npm",
-   "title": "react-native-filament",
-   "url": "https://www.npmjs.com/package/react-native-filament",
-   "repo": "https://github.com/margelo/react-native-filament",
-   "homepage": "https://margelo.github.io/react-native-filament",
-   "author": "hannojg",
-   "license": "MIT",
-   "category": "design",
-   "summary": "A real-time physically based 3D rendering engine for React Native",
-   "topics": [
-    "react-native",
-    "filament",
-    "3d",
-    "rendering",
-    "engine",
-    "gltf",
-    "model",
-    "threejs"
-   ],
-   "metrics": {
-    "weekly": 25094,
-    "version": "1.11.0"
-   },
-   "pushedAt": "2026-05-27",
-   "score": 88.9,
-   "firstSeen": "2026-12-20"
+   "firstSeen": "2026-12-21"
   }
  ]
 }
