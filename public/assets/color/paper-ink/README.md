@@ -49,4 +49,4 @@ Evita Rust sobre Moss en texto pequeño: el contraste no alcanza para lectura pr
 CC0 1.0. Uso libre, incluido comercial, sin atribución.
 Ver [`LICENSE-ASSETS`](../../../LICENSE-ASSETS).
 
-> Affinity es una marca de Serif Europe Ltd. Filmix no está afiliado.
+> Affinity es una marca de Serif Europe Ltd. FLMX no está afiliado.

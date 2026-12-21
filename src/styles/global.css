@@ -1692,6 +1692,7 @@ dialog {
   border-radius: 2px;
   background: var(--c-panel);
   padding: 0;
+  margin: auto;
   color: var(--c-fg);
 }
 

@@ -33,3 +33,10 @@ _site/
 # Local tooling caches
 .astro/
 tools/cache/
+
+# QA and tests
+playwright-report/
+test-results/
+blob-report/
+.playwright/
+behemoth-report.json

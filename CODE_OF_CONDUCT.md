@@ -2,7 +2,7 @@
 
 ## Nuestro compromiso
 
-Filmix quiere ser un espacio útil para gente que crea. Nos comprometemos a que la
+FLMX quiere ser un espacio útil para gente que crea. Nos comprometemos a que la
 participación sea libre de acoso para todas las personas, independientemente de su edad,
 cuerpo, discapacidad, etnia, identidad y expresión de género, nivel de experiencia,
 nacionalidad, apariencia, raza, religión u orientación sexual.
@@ -27,7 +27,7 @@ nacionalidad, apariencia, raza, religión u orientación sexual.
 ## Alcance
 
 Aplica a issues, pull requests, comentarios, documentación y cualquier espacio del
-proyecto. También aplica cuando alguien representa a Filmix en otro espacio.
+proyecto. También aplica cuando alguien representa a FLMX en otro espacio.
 
 ## Aplicación
 

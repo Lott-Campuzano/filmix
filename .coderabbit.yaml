@@ -1,0 +1,59 @@
+# Configuración de CodeRabbit para FLMX
+# Revisión automatizada alineada con ISO/IEC 25010, ISO/IEC 27001 y las reglas del proyecto.
+language: "es-ES"
+early_access: false
+reviews:
+  profile: "assertive"
+  request_changes_workflow: true
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+    base_branches:
+      - main
+      - test
+  path_instructions:
+    - path: "src/**"
+      instructions: |
+        Verifica estrictamente:
+        1. Marca: usar SIEMPRE "FLMX". No introducir "Filmix", "Tienda Abierta", "FX",
+           "OpenCreativa" ni lenguaje de tienda, precios o superlativos comerciales.
+        2. Regla de licencias: el catálogo solo admite licencias abiertas reales
+           (públicas, permisivas o copyleft). Si un recurso no tiene autor, fuente y
+           licencia verificables, no debe entrar. No inventar datos.
+        3. Recursos externos: `origin: "external"` sin `files`; solo se enlaza a la
+           fuente oficial. Los locales viven en `public/assets/` con permiso explícito.
+        4. Seguridad: renderizado escapado de Astro, DOM con `textContent`, sin
+           `eval`/`new Function`, sin secretos en el bundle, CSP de producción intacta.
+        5. Accesibilidad: `lang="es"`, skip-link, foco visible, contraste WCAG AA/APCA,
+           `prefers-reduced-motion` y textos alternativos.
+        6. Sin "IA slop": nada de tarjetas de relleno, degradados decorativos ni
+           animaciones porque sí. Mantener la dirección editorial de archivo.
+        7. Tipografías autoalojadas: solo Inter y JetBrains Mono.
+    - path: "public/**"
+      instructions: |
+        Comprueba que no haya binarios de terceros sin permiso, archivos con doble
+        extensión, ejecutables, SVG/HTML con scripts, cookies, analítica ni llamadas
+        directas a bases de datos. `site.js` debe seguir siendo JS vanilla sin
+        dependencias y respetar `data-base` para GitHub Pages.
+    - path: "src/data/catalog.json"
+      instructions: |
+        Mantener exactamente 1000 recursos. Verificar que cada alta sustituya a una
+        baja de menor valor, que las licencias existan en `src/lib/licenses.ts` y
+        que no aparezcan repos privados ni proyectos sin licencia abierta.
+    - path: "tools/**"
+      instructions: |
+        Revisa timeouts, reintentos y límites de tamaño en los scripts de red. Los
+        workflows solo pueden escribir con permisos mínimos. No exponer secretos ni
+        tokens en logs. Mantener `tools/behemoth/` como copia vendorizada con su
+        licencia MIT y documentar cualquier parche local.
+    - path: "scripts/**"
+      instructions: |
+        La suite QA de FLMX debe comprobar los 13 dominios ISO/IEC 25010 y 27001 sin
+        depender de servicios externos. Cualquier comprobación nueva debe ser
+        determinista y explicar en el mensaje qué falló y por qué.
+chat:
+  auto_reply: true

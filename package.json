@@ -13,11 +13,26 @@
     "build": "node tools/validate.mjs --quiet && astro build",
     "build:astro": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "check:types": "astro check",
+    "test:unit": "node scripts/unit-tests.mjs",
+    "qa": "node scripts/qa-suite.mjs",
+    "behemoth:scan": "node tools/behemoth/bin/scan-malware.mjs --target .",
+    "behemoth:selftest": "node tools/behemoth/bin/scan-malware.mjs --self-test",
+    "behemoth:verify": "node --test tools/behemoth/tests/behemoth-contract.test.ts && node tools/behemoth/bin/scan-malware.mjs --self-test",
+    "behemoth:qa": "npm run build && node tools/behemoth/bin/run-qa.mjs --target .",
+    "test:e2e": "playwright test",
+    "test": "npm run check:types && npm run test:unit && npm run behemoth:qa && npm run test:e2e"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.14",
     "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
   }
 }

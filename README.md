@@ -38,6 +38,13 @@ npm run discover     # búsqueda diaria de candidatos (requiere GITHUB_TOKEN)
 npm run check:links  # comprueba enlaces oficiales (red)
 npm run build        # valida y genera dist/
 npm run preview      # sirve dist/
+npm run check:types  # astro check (tipos y plantillas)
+npm run test:unit    # 16 pruebas unitarias de catálogo, licencias y seguridad
+npm run qa           # 13 dominios QA (96 comprobaciones) sobre el repositorio
+npm run behemoth:verify  # contrato Behemoth + autoverificación del escáner
+npm run behemoth:qa  # build + Behemoth run-qa (incluye pruebas unitarias)
+npm run test:e2e     # Playwright: 1440/768/375, contraste WCAG y APCA
+npm test             # compuerta completa (equivale a test-gate.yml)
 ```
 
 ## Estructura
@@ -67,8 +74,16 @@ tools/
   discover-daily.mjs        Descubrimiento diario (GitHub, npm, Open VSX)
   inbox/                    Cola de revisión del owner (no publica nada)
   check-links.mjs           Comprobación de enlaces
+  behemoth/                 Behemoth vendorizado (MIT, commit fijado en FLMX.md)
+scripts/
+  unit-tests.mjs            Pruebas unitarias de negocio, datos y seguridad
+  qa-suite.mjs              Suite QA de 13 dominios (ISO/IEC 25010 y 27001)
+tests/e2e/                  Playwright: accesibilidad, contraste, filtros, kit
+playwright.config.ts        Proyectos 1440 / 768 / 375 contra `npm run preview`
+.coderabbit.yaml            Reglas de revisión automática alineadas con FLMX
 .github/workflows/
   validate.yml              Validación y build en push/PR
+  test-gate.yml             Compuerta completa para `test`, `main` y PR
   deploy-pages.yml          Construcción y despliegue en GitHub Pages
   discover-daily.yml        Búsqueda diaria y actualización de la cola
 docs/                       Arquitectura, publicación, descubrimiento, etc.
@@ -179,6 +194,26 @@ GITHUB_TOKEN=
 `GITHUB_TOKEN` solo lo usa el descubrimiento diario (en Actions se pasa
 `secrets.GITHUB_TOKEN`). `PUBLIC_FLMX_API` debe apuntar a un endpoint propio
 que acepte el JSON del formulario y responda `{ "ok": true }`.
+
+## Pruebas y compuerta
+
+La rama `test` es la compuerta antes de `main`: si una prueba falla, el cambio se
+queda en `test` y no se fusiona. El workflow `.github/workflows/test-gate.yml`
+ejecuta en cada push a `test`/`main` y en pull requests:
+
+1. `npm ci`, `npm audit --audit-level=high` y `npm run check:types`.
+2. `npm run validate` y `npm run build`.
+3. `scripts/unit-tests.mjs` (catálogo, licencias abiertas, URLs https, fuentes,
+   marca, cola diaria y Behemoth vendorizado).
+4. `tools/behemoth/bin/run-qa.mjs` (13 dominios, 96 comprobaciones) y
+   `npm run behemoth:verify` (contrato + autoverificación del escáner).
+5. Playwright contra `dist/` en 1440, 768 y 375: contraste real WCAG AA y APCA
+   en tema día y noche, skip-link, tema persistente, Escape, diálogos centrados,
+   filtros del catálogo, kit local, formularios con fallback y cero overflow.
+
+En local, `npm test` encadena tipado, unitarias, Behemoth QA y E2E. Si no hay
+Chromium de Playwright, en Windows se usa el Microsoft Edge instalado; los
+artefactos de QA se ignoran en git.
 
 ## Despliegue en GitHub Pages
 

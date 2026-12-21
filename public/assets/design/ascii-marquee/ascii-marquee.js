@@ -1,5 +1,5 @@
-/* ASCII Marquee — Filmix
-   MIT · https://github.com/TU-USUARIO/filmix
+/* ASCII Marquee — FLMX
+   MIT · https://github.com/Lott-Campuzano/filmix
    <fx-ascii-marquee speed="30" label="...">...</fx-ascii-marquee> */
 
 (function () {

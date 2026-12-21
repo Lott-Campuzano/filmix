@@ -1,0 +1,77 @@
+name: test-gate
+
+# Compuerta de calidad y seguridad para la rama test antes de fusionar con main.
+# También se ejecuta sobre main y en pull requests hacia cualquiera de las dos.
+on:
+  push:
+    branches: [test, main]
+  pull_request:
+    branches: [main, test]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-gate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    name: compuerta · validar, construir, QA, Behemoth y E2E
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SITE_URL: https://lott-campuzano.github.io
+      BASE_PATH: /filmix
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Auditar dependencias (altas y críticas)
+        run: npm audit --audit-level=high
+
+      - name: Comprobar tipos y plantillas
+        run: npm run check:types
+
+      - name: Validar catálogo
+        run: npm run validate
+
+      - name: Construir sitio
+        run: npm run build
+
+      - name: Pruebas unitarias de negocio y seguridad
+        run: node scripts/unit-tests.mjs
+
+      - name: Behemoth QA (13 dominios ISO/IEC 25010 y 27001)
+        run: node tools/behemoth/bin/run-qa.mjs --target . --json behemoth-report.json
+
+      - name: Behemoth contrato y autoverificación del escáner
+        run: npm run behemoth:verify
+
+      - name: Instalar Chromium para Playwright
+        run: npx playwright install --with-deps chromium
+
+      - name: Pruebas E2E (1440 / 768 / 375, contraste WCAG y APCA)
+        run: npm run test:e2e
+
+      - name: Guardar artefactos de QA
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-reports
+          path: |
+            behemoth-report.json
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14

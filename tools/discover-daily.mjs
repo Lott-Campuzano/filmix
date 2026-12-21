@@ -107,6 +107,9 @@ const clean = (value, max = 320) =>
     .trim()
     .slice(0, max);
 
+const httpsClean = (value, max = 240) =>
+  clean(value, max).replace(/^http:\/\//i, "https://");
+
 const slug = (value) =>
   String(value || "")
     .toLowerCase()
@@ -482,7 +485,7 @@ async function discoverGitHub() {
         title,
         url: `https://github.com/${item.full_name}`,
         repo: `https://github.com/${item.full_name}`,
-        homepage: item.homepage ? clean(item.homepage, 240) : "",
+        homepage: httpsClean(item.homepage, 240),
         author: clean(item.owner?.login || item.full_name.split("/")[0], 80),
         license,
         category,
@@ -616,7 +619,7 @@ async function discoverNpm() {
         title,
         url: `https://www.npmjs.com/package/${pkg.name}`,
         repo,
-        homepage: links.homepage ? clean(links.homepage, 240) : "",
+        homepage: httpsClean(links.homepage, 240),
         author: clean(pkg.publisher?.username || pkg.maintainers?.[0]?.username || "comunidad npm", 80),
         license,
         category,
@@ -741,7 +744,7 @@ async function discoverOpenVsx() {
         title: displayName,
         url: `https://open-vsx.org/extension/${ext.namespace}/${ext.name}`,
         repo,
-        homepage: detail.homepage ? clean(detail.homepage, 240) : "",
+        homepage: httpsClean(detail.homepage, 240),
         author: clean(detail.namespace || ext.namespace, 80),
         license,
         category,

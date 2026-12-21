@@ -56,4 +56,4 @@ patch a mano (o comparar valores mientras diseñas el tuyo).
 CC0 1.0. Puedes usar, modificar y redistribuir esta receta sin atribución.
 Ver [`LICENSE-ASSETS`](../../../LICENSE-ASSETS).
 
-> Vital es un producto de su respectivo desarrollador. Filmix no está afiliado.
+> Vital es un producto de su respectivo desarrollador. FLMX no está afiliado.

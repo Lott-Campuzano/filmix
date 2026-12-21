@@ -1,6 +1,6 @@
 ---
 name: Solicitud de carga
-about: Propón un recurso para el catálogo de Filmix
+about: Propón un recurso para el catálogo de FLMX
 title: "[Carga] "
 labels: asset-request, upload-request
 assignees: ""

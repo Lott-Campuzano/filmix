@@ -144,9 +144,48 @@ Antes de dar por buena una semana:
 npm run validate
 npm run check:links
 npm run build
+npm test
 ```
+
+La compuerta de CI está en `.github/workflows/test-gate.yml`; un cambio solo se
+fusiona con `main` si esa ejecución termina en verde. Behemoth vive
+vendorizado en `tools/behemoth/` (MIT, commit fijado en `tools/behemoth/FLMX.md`)
+y `run-qa.mjs` invoca automáticamente `scripts/qa-suite.mjs` y
+`scripts/unit-tests.mjs` si existen.
 
 Y comprobar en producción `https://lott-campuzano.github.io/filmix/`, el
 catálogo, una ficha, `/fuentes/`, `/novedades/`, `/gracias/`, `/legal/`,
 `/pedir/`, `/sitemap.xml` y que el formulario abre el issue o muestra el texto
 copiable.
+
+## Reversión y recuperación
+
+El sitio no tiene base de datos ni estado en servidor: todo se puede reconstruir
+desde este repositorio. Si una publicación sale mal:
+
+1. **Revertir el commit.** En `main`, revertir el cambio problemático con
+   `git revert <commit>` (o abrir un PR de reversión desde `test`). El push a
+   `main` lanza de nuevo `deploy-pages.yml`.
+2. **Redesplegar una versión anterior.** En GitHub, abrir **Actions →
+   deploy-pages**, elegir el último despliegue correcto y usar **Re-run all jobs**;
+   o lanzar `workflow_dispatch` sobre el commit bueno. Pages guarda el historial
+   de despliegues del entorno `github-pages`, así que también se puede volver a
+   promover una ejecución anterior desde ahí.
+3. **Catálogo.** La fuente única es `src/data/catalog.json` dentro de git. Un
+   `git checkout <commit> -- src/data/catalog.json` restaura los 1000 recursos y
+   `npm run validate && npm run build` confirma que sigue siendo válido.
+4. **Cola diaria.** `tools/inbox/queue.json` y `tools/inbox/latest.json` también
+   están versionados. Si la ejecución de `discover-daily` deja la cola corrupta o
+   vacía, se restauran del commit anterior; la siguiente ejecución (04:23 UTC) la
+   regenera sin tocar el catálogo publicado.
+5. **Archivos locales.** Los recursos propios viven en `public/assets/` y en
+   git; no se depende de ningún alojamiento externo para servirlos.
+6. **Comprobación posterior.** Ejecutar `npm run validate`, `npm run build`,
+   `node tools/behemoth/bin/run-qa.mjs --target .` y revisar
+   `https://lott-campuzano.github.io/filmix/`. La rama `test` es la compuerta:
+   solo se fusiona con `main` cuando pasa la compuerta completa.
+
+La configuración del repositorio (Pages con origen **GitHub Actions**, rama
+`main`, entorno `github-pages`) no se guarda en el código; si se pierde, se
+vuelve a activar en **Settings → Pages → Source: GitHub Actions** y se lanza el
+workflow manualmente.

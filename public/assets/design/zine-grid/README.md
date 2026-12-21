@@ -32,4 +32,4 @@ pero los números sirven en cualquier herramienta.
 CC0 1.0. Usa y adapta el sistema sin atribución.
 Ver [`LICENSE-ASSETS`](../../../LICENSE-ASSETS).
 
-> Affinity es una marca de Serif Europe Ltd. Filmix no está afiliado.
+> Affinity es una marca de Serif Europe Ltd. FLMX no está afiliado.

@@ -1,6 +1,6 @@
 ---
 name: Solicitud de licencia
-about: Pide términos de uso para un asset de Filmix
+about: Pide términos de uso para un recurso de FLMX
 title: "[Licencia] "
 labels: license-request
 assignees: ""

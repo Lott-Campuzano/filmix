@@ -1,8 +1,8 @@
 {
-  "format": "filmix-vital-recipe",
+  "format": "flmx-vital-recipe",
   "formatVersion": 1,
   "name": "Neon Drift",
-  "author": "Filmix",
+  "author": "FLMX",
   "created": "2026-12-07",
   "license": "CC0-1.0",
   "tags": ["bass", "synthwave", "starter"],

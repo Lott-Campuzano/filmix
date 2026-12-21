@@ -44,4 +44,4 @@ redistribución dentro de un producto o soporte, solicita una licencia a medida.
 
 CC0 1.0. Ver [`LICENSE-ASSETS`](../../../LICENSE-ASSETS).
 
-> DaVinci Resolve es una marca de Blackmagic Design. Filmix no está afiliado.
+> DaVinci Resolve es una marca de Blackmagic Design. FLMX no está afiliado.

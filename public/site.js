@@ -186,11 +186,25 @@
     var button = $("[data-menu-toggle]");
     var nav = $("#mobile-nav");
     if (!button || !nav) return;
+    function setOpen(open) {
+      button.setAttribute("aria-expanded", String(open));
+      nav.hidden = !open;
+      nav.classList.toggle("hidden", !open);
+    }
+    var kitMobile = $("#kit-open-mobile");
+    if (kitMobile) {
+      kitMobile.addEventListener("click", function () {
+        setOpen(false);
+      });
+    }
     button.addEventListener("click", function () {
-      var open = button.getAttribute("aria-expanded") === "true";
-      button.setAttribute("aria-expanded", String(!open));
-      nav.hidden = open;
-      nav.classList.toggle("hidden", open);
+      setOpen(button.getAttribute("aria-expanded") !== "true");
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key !== "Escape") return;
+      if (button.getAttribute("aria-expanded") !== "true") return;
+      setOpen(false);
+      button.focus();
     });
   }
 

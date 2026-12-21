@@ -1,8 +1,8 @@
 {
-  "format": "filmix-vital-recipe",
+  "format": "flmx-vital-recipe",
   "formatVersion": 1,
   "name": "Glass Choir",
-  "author": "Filmix",
+  "author": "FLMX",
   "created": "2026-12-06",
   "license": "CC0-1.0",
   "tags": ["pad", "ambient", "score"],

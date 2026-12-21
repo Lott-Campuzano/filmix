@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Publicador de Filmix — solo para el owner.
+/* Publicador de FLMX — solo para el owner.
 
    Añade un asset, actualiza el catálogo, valida y opcionalmente hace commit/push.
    También emite licencias en data/license-grants.json.
@@ -36,7 +36,7 @@ import {
 import { validateProject } from "./validate.mjs";
 
 const HELP = `
-Filmix · publicador del owner
+FLMX · publicador del owner
 
 Uso:
   node tools/publish.mjs [opciones]                 Añadir un asset
@@ -53,7 +53,7 @@ Opciones de asset:
   --license-note <txt>   Nota de licencia (por defecto: texto estándar)
   --tags <a,b>           Etiquetas (por defecto: id de categoría)
   --version <x.y.z>      Versión (por defecto 1.0.0)
-  --author <texto>       Autor (por defecto Filmix)
+  --author <texto>       Autor (por defecto FLMX)
   --slug <slug>          Carpeta e id (por defecto: título)
   --id <slug>            ID completo del asset (por defecto: prefijo-slug)
   --force                Permite escribir en una carpeta existente
@@ -188,7 +188,7 @@ function readmeTemplate(asset, fileNames) {
     "",
     asset.licenseNote,
     "",
-    "Publicado con Filmix. Si necesitas otros términos, abre una solicitud de licencia.",
+    "Publicado con FLMX. Si necesitas otros términos, abre una solicitud de licencia.",
     ""
   ].filter((line) => line !== undefined).join("\n");
 }
@@ -280,7 +280,7 @@ async function publishAsset(flags, ask, rlState) {
   const license = String(flags.license || "CC0-1.0");
   assertAllowed(license, LICENSES, "Licencia");
   const description = String(flags.description || summary);
-  const author = String(flags.author || "Filmix");
+  const author = String(flags.author || "FLMX");
   const version = String(flags.version || "1.0.0");
   if (!/^\d+\.\d+\.\d+$/.test(version)) fail("La versión debe tener formato 1.0.0.");
 
@@ -381,7 +381,7 @@ async function publishAsset(flags, ask, rlState) {
   console.log("OK · asset publicado y catálogo validado.");
   console.log(`Ficha local: ${folder}/README.md`);
   console.log(`Siguiente: node tools/build-catalog.mjs (ya hecho)`);
-  console.log(`GitHub: https://github.com/TU-USUARIO/filmix/tree/main/${folder}`);
+  console.log(`GitHub: https://github.com/Lott-Campuzano/filmix/tree/main/${folder}`);
   console.log("");
   runGitFlow(flags, `asset: añade ${id}`);
 

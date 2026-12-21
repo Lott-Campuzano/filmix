@@ -21,6 +21,7 @@ jobs:
   build:
     name: construir
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     env:
       SITE_URL: https://lott-campuzano.github.io
       BASE_PATH: /filmix
@@ -52,6 +53,7 @@ jobs:
     name: publicar
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

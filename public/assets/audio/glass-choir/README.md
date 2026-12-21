@@ -54,4 +54,4 @@ ambient, música incidental y capas superiores que necesitan aire sin tapar la m
 
 CC0 1.0. Sin atribución obligatoria. Ver [`LICENSE-ASSETS`](../../../LICENSE-ASSETS).
 
-> Vital es un producto de su respectivo desarrollador. Filmix no está afiliado.
+> Vital es un producto de su respectivo desarrollador. FLMX no está afiliado.

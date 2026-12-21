@@ -1,6 +1,6 @@
-# Contribuir a Filmix
+# Contribuir a FLMX
 
-Gracias por querer sumar. Filmix es una biblioteca abierta para creativos, pero el
+Gracias por querer sumar. FLMX es una biblioteca abierta para creativos, pero el
 catálogo no se publica solo. Hay dos formas de participar:
 
 1. **Solicitar** un recurso, una mejora o una licencia.

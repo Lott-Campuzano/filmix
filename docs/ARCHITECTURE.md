@@ -5,6 +5,12 @@ de lectura: el catálogo se compila desde JSON y las fichas son páginas
 estáticas. Se publica en GitHub Pages como *project site* en
 <https://lott-campuzano.github.io/filmix/>.
 
+`src/data/catalog.json` es la fuente única del catálogo y vive versionado en git:
+no hay base de datos ni copia paralela en `public/`. La cola diaria
+(`tools/inbox/`) y el registro de permisos (`data/license-grants.json`) también
+están en git, así que todo el estado publicado se puede restaurar desde un commit
+anterior.
+
 ## Flujo
 
 ```text

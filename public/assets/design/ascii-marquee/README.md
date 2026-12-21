@@ -14,7 +14,7 @@ desde JavaScript.
 ```html
 <script src="ascii-marquee.js" defer></script>
 
-<fx-ascii-marquee speed="28" label="Especialidades de Filmix">
+<fx-ascii-marquee speed="28" label="Especialidades de FLMX">
   <span>VITAL PRESETS</span>
   <span>◆</span>
   <span>AFFINITY ASSETS</span>
