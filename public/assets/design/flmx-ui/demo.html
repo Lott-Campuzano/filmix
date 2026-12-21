@@ -53,17 +53,6 @@
     </div>
   </main>
 
-  <script>
-    document.querySelectorAll("[data-theme-set]").forEach(function (button) {
-      button.addEventListener("click", function () {
-        var value = button.getAttribute("data-theme-set");
-        if (value === "auto") {
-          document.documentElement.removeAttribute("data-theme");
-        } else {
-          document.documentElement.setAttribute("data-theme", value);
-        }
-      });
-    });
-  </script>
+  <script src="demo.js" defer></script>
 </body>
 </html>

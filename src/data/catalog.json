@@ -5324,6 +5324,10 @@
         {
           "label": "Demo",
           "path": "assets/design/flmx-ui/demo.html"
+        },
+        {
+          "label": "Script de la demo",
+          "path": "assets/design/flmx-ui/demo.js"
         }
       ],
       "links": [],
@@ -5388,6 +5392,10 @@
         {
           "label": "Demo",
           "path": "assets/design/ascii-marquee/demo.html"
+        },
+        {
+          "label": "Script de la demo",
+          "path": "assets/design/ascii-marquee/demo.js"
         }
       ],
       "links": [],
