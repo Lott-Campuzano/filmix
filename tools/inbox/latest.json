@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T05:09:51.957Z",
-  "runId": "2026-12-20",
+  "generatedAt": "2026-12-21T11:59:12.201Z",
+  "runId": "2026-12-21",
   "target": 1000,
-  "durationMs": 163428,
+  "durationMs": 187761,
   "catalog": {
     "assets": 1000,
     "version": "2026.12.19"
@@ -12,36 +12,36 @@
     "total": 1000,
     "bySource": {
       "github": 500,
-      "npm": 431,
-      "openvsx": 69
+      "npm": 422,
+      "openvsx": 78
     },
     "byCategory": {
       "design": 335,
-      "code": 147,
       "audio": 143,
-      "fonts": 98,
-      "extensions": 92,
-      "video": 74,
-      "tools": 55,
-      "color": 34,
-      "textures": 22
+      "code": 142,
+      "extensions": 101,
+      "fonts": 97,
+      "video": 75,
+      "tools": 54,
+      "color": 32,
+      "textures": 21
     },
     "byLicense": {
       "MIT": 688,
-      "Apache-2.0": 118,
+      "Apache-2.0": 119,
       "GPL-3.0": 53,
-      "AGPL-3.0": 26,
+      "AGPL-3.0": 24,
       "BSD-3-Clause": 20,
       "OFL-1.1": 20,
-      "ISC": 13,
+      "ISC": 14,
+      "CC0-1.0": 10,
       "LGPL-2.1": 9,
-      "CC0-1.0": 9,
       "BSD-2-Clause": 8,
       "GPL-2.0": 8,
       "LGPL-3.0": 7,
       "MPL-2.0": 6,
-      "Unlicense": 4,
       "Zlib": 4,
+      "Unlicense": 3,
       "CC-BY-4.0": 2,
       "CC-BY-SA-4.0": 2,
       "0BSD": 1,
@@ -76,23 +76,23 @@
     ]
   },
   "run": {
-    "discovered": 1258,
-    "added": 1258,
-    "kept": 999,
-    "addedInQueue": 20,
-    "dropped": 1257,
+    "discovered": 1264,
+    "added": 1264,
+    "kept": 1000,
+    "addedInQueue": 16,
+    "dropped": 1264,
     "pruned": 0,
     "bySource": {
-      "github": 650,
-      "npm": 589,
-      "openvsx": 19
+      "github": 648,
+      "npm": 607,
+      "openvsx": 9
     },
     "queries": {
       "github": 30,
       "npm": 23,
       "openvsx": 20
     },
-    "requests": 294,
+    "requests": 293,
     "errors": []
   }
 }

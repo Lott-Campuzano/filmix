@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "target": 1000,
  "note": "Candidatos pendientes de revisión del owner. Este archivo no publica nada en el catálogo.",
  "pending": [
@@ -4639,6 +4639,31 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "npm-ttf2eot",
+   "source": "npm",
+   "title": "ttf2eot",
+   "url": "https://www.npmjs.com/package/ttf2eot",
+   "repo": "https://github.com/fontello/ttf2eot",
+   "homepage": "https://github.com/fontello/ttf2eot#readme",
+   "author": "vitaly",
+   "license": "MIT",
+   "category": "fonts",
+   "summary": "Convert TTF font to EOT",
+   "topics": [
+    "font",
+    "ttf",
+    "eot",
+    "convertor"
+   ],
+   "metrics": {
+    "weekly": 652378,
+    "version": "3.1.0"
+   },
+   "pushedAt": "2022-02-04",
+   "score": 94.9,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "npm-emf-converter",
    "source": "npm",
    "title": "emf-converter",
@@ -4859,6 +4884,33 @@
    "pushedAt": "2026-10-30",
    "score": 94.6,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-cropper-element-canvas",
+   "source": "npm",
+   "title": "@cropper/element-canvas",
+   "url": "https://www.npmjs.com/package/@cropper/element-canvas",
+   "repo": "https://github.com/fengyuanchen/cropperjs",
+   "homepage": "https://github.com/fengyuanchen/cropperjs/tree/main/packages/element-canvas/#readme",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "design",
+   "summary": "A custom canvas element for the Cropper.",
+   "topics": [
+    "canvas",
+    "cropper",
+    "cropper.js",
+    "cropper-element",
+    "custom-element",
+    "web-component"
+   ],
+   "metrics": {
+    "weekly": 543246,
+    "version": "2.3.1"
+   },
+   "pushedAt": "2026-10-16",
+   "score": 94.6,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "npm-antv-expr",
@@ -5134,6 +5186,63 @@
    "pushedAt": "2026-09-14",
    "score": 94.3,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-react-native-progress",
+   "source": "npm",
+   "title": "react-native-progress",
+   "url": "https://www.npmjs.com/package/react-native-progress",
+   "repo": "https://github.com/oblador/react-native-progress",
+   "homepage": "https://github.com/oblador/react-native-progress",
+   "author": "oblador",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Progress indicators and spinners for React Native using ReactART",
+   "topics": [
+    "react-native",
+    "react-component",
+    "react-native-component",
+    "react",
+    "mobile",
+    "ios",
+    "ui",
+    "progress"
+   ],
+   "metrics": {
+    "weekly": 468878,
+    "version": "5.0.1"
+   },
+   "pushedAt": "2023-10-26",
+   "score": 94.3,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "npm-canvas-fit",
+   "source": "npm",
+   "title": "canvas-fit",
+   "url": "https://www.npmjs.com/package/canvas-fit",
+   "repo": "https://github.com/hughsk/canvas-fit",
+   "homepage": "https://github.com/hughsk/canvas-fit",
+   "author": "hughsk",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Small module for fitting a canvas element within the bounds of its parent.",
+   "topics": [
+    "canvas",
+    "fit",
+    "screen",
+    "window",
+    "browser",
+    "stretch",
+    "resize"
+   ],
+   "metrics": {
+    "weekly": 467591,
+    "version": "1.5.0"
+   },
+   "pushedAt": "2015-08-27",
+   "score": 94.3,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "npm-react-native-audio-api",
@@ -8736,6 +8845,35 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "npm-react-audio-visualize",
+   "source": "npm",
+   "title": "react-audio-visualize",
+   "url": "https://www.npmjs.com/package/react-audio-visualize",
+   "repo": "https://github.com/samhirtarif/react-audio-visualize",
+   "homepage": "https://github.com/samhirtarif/react-audio-visualize#readme",
+   "author": "samhirtarif",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "An audio visualizer for React. Provides separate components to visualize both live audio and audio blobs.",
+   "topics": [
+    "audio",
+    "visualize",
+    "visualise",
+    "visualizer",
+    "visualiser",
+    "audio visualiser",
+    "audio visualizer",
+    "audio visualize"
+   ],
+   "metrics": {
+    "weekly": 73100,
+    "version": "1.2.0"
+   },
+   "pushedAt": "2024-09-07",
+   "score": 90.8,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "npm-gantt-task-react",
    "source": "npm",
    "title": "gantt-task-react",
@@ -10812,143 +10950,6 @@
     "version": "3.4.1"
    },
    "pushedAt": "2026-12-17",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-potree-core",
-   "source": "npm",
-   "title": "potree-core",
-   "url": "https://www.npmjs.com/package/potree-core",
-   "repo": "https://github.com/tentone/potree-core",
-   "homepage": "https://github.com/tentone/potree-core#readme",
-   "author": "tentone",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Potree wrapper for three.js applications",
-   "topics": [
-    "three",
-    "potree",
-    "3d",
-    "webgl"
-   ],
-   "metrics": {
-    "weekly": 30370,
-    "version": "2.0.17"
-   },
-   "pushedAt": "2026-10-26",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-react-fusioncharts",
-   "source": "npm",
-   "title": "react-fusioncharts",
-   "url": "https://www.npmjs.com/package/react-fusioncharts",
-   "repo": "https://github.com/fusioncharts/react-fusioncharts-component",
-   "homepage": "https://github.com/fusioncharts/react-fusioncharts-component",
-   "author": "meherhowji",
-   "license": "MIT",
-   "category": "code",
-   "summary": "Simple and Lightweight React component for FusionCharts JavaScript Charting Library",
-   "topics": [
-    "react",
-    "react-component",
-    "component",
-    "fusioncharts",
-    "javascript-charts",
-    "interactive-charts",
-    "charts",
-    "graphs"
-   ],
-   "metrics": {
-    "weekly": 29920,
-    "version": "4.2.0"
-   },
-   "pushedAt": "2025-09-05",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-diffusion-studio-ffmpeg-js",
-   "source": "npm",
-   "title": "@diffusion-studio/ffmpeg-js",
-   "url": "https://www.npmjs.com/package/@diffusion-studio/ffmpeg-js",
-   "repo": "https://github.com/diffusion-studio/ffmpeg-js",
-   "homepage": "https://github.com/diffusion-studio/ffmpeg-js#readme",
-   "author": "kpaulus",
-   "license": "MIT",
-   "category": "video",
-   "summary": "FFmpeg.js - Use FFmpeg in the browser powered by WebAssembly",
-   "topics": [
-    "ffmpeg",
-    "webassembly",
-    "emscripten",
-    "audio",
-    "browser",
-    "video",
-    "video processing",
-    "audio processing"
-   ],
-   "metrics": {
-    "weekly": 30431,
-    "version": "0.2.3"
-   },
-   "pushedAt": "2023-08-13",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-normals",
-   "source": "npm",
-   "title": "normals",
-   "url": "https://www.npmjs.com/package/normals",
-   "repo": "https://github.com/mikolalysenko/normals",
-   "homepage": "https://github.com/mikolalysenko/normals#readme",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "Estimates normals for meshes",
-   "topics": [
-    "normal",
-    "mesh",
-    "normals",
-    "estimate",
-    "3d",
-    "geometry"
-   ],
-   "metrics": {
-    "weekly": 30229,
-    "version": "1.1.0"
-   },
-   "pushedAt": "2016-05-20",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-extract-frustum-planes",
-   "source": "npm",
-   "title": "extract-frustum-planes",
-   "url": "https://www.npmjs.com/package/extract-frustum-planes",
-   "repo": "https://github.com/mikolalysenko/extract-frustum-planes",
-   "homepage": "https://github.com/mikolalysenko/extract-frustum-planes",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Extracts the planes for a WebGL viewing frustum",
-   "topics": [
-    "view",
-    "frustum",
-    "plane",
-    "extract",
-    "webgl",
-    "3d"
-   ],
-   "metrics": {
-    "weekly": 29996,
-    "version": "1.0.0"
-   },
-   "pushedAt": "2014-06-19",
    "score": 89.2,
    "firstSeen": "2026-12-20"
   },
@@ -20314,6 +20315,60 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "ovsx-recca0120-vscode-phpunit",
+   "source": "openvsx",
+   "title": "PHPUnit & Pest Test Explorer",
+   "url": "https://open-vsx.org/extension/recca0120/vscode-phpunit",
+   "repo": "https://github.com/recca0120/vscode-phpunit",
+   "homepage": "https://github.com/recca0120/vscode-phpunit#readme",
+   "author": "recca0120",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "Run PHPUnit and Pest tests in VS Code with the native Test Explorer. Supports Docker, SSH, Laravel Sail, ParaTest, and Xdebug step-debugging.",
+   "topics": [
+    "keybindings",
+    "laravel",
+    "pest",
+    "php",
+    "phpunit",
+    "test"
+   ],
+   "metrics": {
+    "downloads": 75221,
+    "version": "3.10.4"
+   },
+   "pushedAt": "2026-12-04",
+   "score": 68.5,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "ovsx-dannysteenman-iam-service-principal-snippets",
+   "source": "openvsx",
+   "title": "AWS IAM Service Principal Snippets",
+   "url": "https://open-vsx.org/extension/dannysteenman/iam-service-principal-snippets",
+   "repo": "https://github.com/towardsthecloud/vscode-iam-service-principal-snippets",
+   "homepage": "https://towardsthecloud.com",
+   "author": "dannysteenman",
+   "license": "Apache-2.0",
+   "category": "extensions",
+   "summary": "Context-aware completions for documented AWS IAM service principals in JSON, YAML, Terraform and AWS CDK.",
+   "topics": [
+    "aws",
+    "iam",
+    "json",
+    "jsonc",
+    "policy",
+    "principal"
+   ],
+   "metrics": {
+    "downloads": 74389,
+    "version": "1.92.1"
+   },
+   "pushedAt": "2026-10-29",
+   "score": 68.5,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gh-achno-gowall",
    "source": "github",
    "title": "gowall",
@@ -20372,6 +20427,33 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "ovsx-lyuwenhan-code-formatter-and-minifier",
+   "source": "openvsx",
+   "title": "Code Formatter & Minifier",
+   "url": "https://open-vsx.org/extension/lyuwenhan/code-formatter-and-minifier",
+   "repo": "https://github.com/lyuwenhan/vscode-extensions",
+   "homepage": "https://lyuwenhan.github.io",
+   "author": "lyuwenhan",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "One-click VS Code extension to compress, format, and organize JavaScript, CSS, HTML, and JSON/JSONL files.",
+   "topics": [
+    "beautifier",
+    "beautify",
+    "code cleanup",
+    "code editor",
+    "code format",
+    "code formatter"
+   ],
+   "metrics": {
+    "downloads": 73058,
+    "version": "1.1.36"
+   },
+   "pushedAt": "2026-10-24",
+   "score": 68.4,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gh-marcomusy-vedo",
    "source": "github",
    "title": "vedo",
@@ -20425,6 +20507,33 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "ovsx-bowlerr-offline-markdown-preview",
+   "source": "openvsx",
+   "title": "Offline Markdown Preview",
+   "url": "https://open-vsx.org/extension/bowlerr/offline-markdown-preview",
+   "repo": "https://github.com/bowlerr/offline-markdown-preview",
+   "homepage": "https://github.com/Bowlerr/offline-markdown-preview#readme",
+   "author": "bowlerr",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "Offline Markdown preview for VS Code and compatible editors, with Mermaid diagrams, KaTeX math, secure local rendering, HTML/PDF export, and scroll sync.",
+   "topics": [
+    "export",
+    "html",
+    "katex",
+    "markdown",
+    "markdown-preview",
+    "math"
+   ],
+   "metrics": {
+    "downloads": 71108,
+    "version": "0.5.4"
+   },
+   "pushedAt": "2026-10-24",
+   "score": 68.2,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gh-adobe-leonardo",
    "source": "github",
    "title": "leonardo",
@@ -20452,6 +20561,33 @@
    "pushedAt": "2026-07-08",
    "score": 68.2,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "ovsx-circlecodesolution-ccs-flutter-color",
+   "source": "openvsx",
+   "title": "Flutter Color",
+   "url": "https://open-vsx.org/extension/circlecodesolution/ccs-flutter-color",
+   "repo": "https://github.com/neodisk17/vscode-ext-flutter-color-viewer",
+   "homepage": "https://github.com/neodisk17/vscode-ext-flutter-color-viewer/blob/master/README.md",
+   "author": "circlecodesolution",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "This plugin help you to visualize the colors used in your project.",
+   "topics": [
+    "android",
+    "color",
+    "dart",
+    "futlter",
+    "ios",
+    "json"
+   ],
+   "metrics": {
+    "downloads": 71135,
+    "version": "2.3.1"
+   },
+   "pushedAt": "2026-06-12",
+   "score": 68.2,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "ovsx-enkia-tokyo-night",
@@ -20594,6 +20730,33 @@
    "pushedAt": "2026-12-18",
    "score": 68.1,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "ovsx-kide-kide-test-explorer",
+   "source": "openvsx",
+   "title": "KIDE Test Explorer & Debug",
+   "url": "https://open-vsx.org/extension/kide/kide-test-explorer",
+   "repo": "",
+   "homepage": "",
+   "author": "kide",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "DotNet Test Explorer",
+   "topics": [
+    ".NET",
+    "C#",
+    "color-theme",
+    "csharp",
+    "debuggers",
+    "dotnet"
+   ],
+   "metrics": {
+    "downloads": 69600,
+    "version": "26.10.238"
+   },
+   "pushedAt": "2026-10-19",
+   "score": 68.1,
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "gh-cytopiateam-cytopia",
@@ -25188,6 +25351,33 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "ovsx-ahmadawais-shades-of-purple",
+   "source": "openvsx",
+   "title": "Shades of Purple",
+   "url": "https://open-vsx.org/extension/ahmadawais/shades-of-purple",
+   "repo": "https://github.com/ahmadawais/shades-of-purple-vscode",
+   "homepage": "https://github.com/ahmadawais/shades-of-purple-vscode#readme",
+   "author": "ahmadawais",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "🦄 A professional theme suite with hand-picked & bold shades of purple for your VS Code editor and terminal apps. One of the excellent, most downloaded, and top-rated VSCode Themes on the marketplace. Part of VSCode.pro course.",
+   "topics": [
+    "Cobalt",
+    "color-theme",
+    "Dark Theme",
+    "Shade of Purple",
+    "Shades of Purple",
+    "terminal"
+   ],
+   "metrics": {
+    "downloads": 75733,
+    "version": "7.3.6"
+   },
+   "pushedAt": "2025-10-15",
+   "score": 63.6,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gh-spite-three-meshline",
    "source": "github",
    "title": "THREE.MeshLine",
@@ -26428,33 +26618,33 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-qymis-tech-qymcad",
+   "id": "gh-dominikscholz-walzer",
    "source": "github",
-   "title": "QymCAD",
-   "url": "https://github.com/QymIs-Tech/QymCAD",
-   "repo": "https://github.com/QymIs-Tech/QymCAD",
-   "homepage": "https://cad.qymis.tech",
-   "author": "QymIs-Tech",
-   "license": "AGPL-3.0",
-   "category": "tools",
-   "summary": "Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)",
+   "title": "walzer",
+   "url": "https://github.com/DominikScholz/walzer",
+   "repo": "https://github.com/DominikScholz/walzer",
+   "homepage": "https://dominikscholz.github.io/walzer/",
+   "author": "DominikScholz",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
    "topics": [
-    "3d-modeling",
-    "3d-printing",
-    "brep",
-    "cad",
-    "cross-platform",
-    "desktop-app",
-    "opencascade",
-    "parametric-cad"
+    "ai",
+    "audio",
+    "game-audio",
+    "live-coding",
+    "music",
+    "rust",
+    "typescript",
+    "wasm"
    ],
    "metrics": {
-    "stars": 986,
-    "forks": 75
+    "stars": 987,
+    "forks": 83
    },
    "pushedAt": "2026-12-11",
    "score": 62.5,
-   "firstSeen": "2026-12-20"
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "ovsx-wayou-vscode-todo-highlight",
@@ -26633,6 +26823,221 @@
    },
    "pushedAt": "2022-02-14",
    "score": 58.7,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "ovsx-csstools-postcss",
+   "source": "openvsx",
+   "title": "PostCSS Language Support",
+   "url": "https://open-vsx.org/extension/csstools/postcss",
+   "repo": "https://github.com/csstools/postcss-language",
+   "homepage": "https://github.com/csstools/postcss-language#readme",
+   "author": "csstools",
+   "license": "CC0-1.0",
+   "category": "extensions",
+   "summary": "Syntax highlighting for modern and experimental CSS in VSCode",
+   "topics": [
+    "css",
+    "cssnext",
+    "csswg",
+    "experimental",
+    "future",
+    "grammar"
+   ],
+   "metrics": {
+    "downloads": 74991,
+    "version": "1.0.8"
+   },
+   "pushedAt": "2020-08-11",
+   "score": 58.5,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "ovsx-laurenttreguier-vscode-simple-icons",
+   "source": "openvsx",
+   "title": "Simple icons",
+   "url": "https://open-vsx.org/extension/LaurentTreguier/vscode-simple-icons",
+   "repo": "https://github.com/laurenttreguier/vscode-simple-icons",
+   "homepage": "",
+   "author": "LaurentTreguier",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "An icon theme that tries to be simple",
+   "topics": [
+    "icon",
+    "icon-theme",
+    "icons",
+    "simple",
+    "theme"
+   ],
+   "metrics": {
+    "downloads": 68891,
+    "version": "1.16.0"
+   },
+   "pushedAt": "2021-09-05",
+   "score": 58.1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "npm-potree-core",
+   "source": "npm",
+   "title": "potree-core",
+   "url": "https://www.npmjs.com/package/potree-core",
+   "repo": "https://github.com/tentone/potree-core",
+   "homepage": "https://github.com/tentone/potree-core#readme",
+   "author": "tentone",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Potree wrapper for three.js applications",
+   "topics": [
+    "three",
+    "potree",
+    "3d",
+    "webgl"
+   ],
+   "metrics": {
+    "weekly": 30370,
+    "version": "2.0.17"
+   },
+   "pushedAt": "2026-10-26",
+   "score": 89.2,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-react-fusioncharts",
+   "source": "npm",
+   "title": "react-fusioncharts",
+   "url": "https://www.npmjs.com/package/react-fusioncharts",
+   "repo": "https://github.com/fusioncharts/react-fusioncharts-component",
+   "homepage": "https://github.com/fusioncharts/react-fusioncharts-component",
+   "author": "meherhowji",
+   "license": "MIT",
+   "category": "code",
+   "summary": "Simple and Lightweight React component for FusionCharts JavaScript Charting Library",
+   "topics": [
+    "react",
+    "react-component",
+    "component",
+    "fusioncharts",
+    "javascript-charts",
+    "interactive-charts",
+    "charts",
+    "graphs"
+   ],
+   "metrics": {
+    "weekly": 29920,
+    "version": "4.2.0"
+   },
+   "pushedAt": "2025-09-05",
+   "score": 89.2,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-diffusion-studio-ffmpeg-js",
+   "source": "npm",
+   "title": "@diffusion-studio/ffmpeg-js",
+   "url": "https://www.npmjs.com/package/@diffusion-studio/ffmpeg-js",
+   "repo": "https://github.com/diffusion-studio/ffmpeg-js",
+   "homepage": "https://github.com/diffusion-studio/ffmpeg-js#readme",
+   "author": "kpaulus",
+   "license": "MIT",
+   "category": "video",
+   "summary": "FFmpeg.js - Use FFmpeg in the browser powered by WebAssembly",
+   "topics": [
+    "ffmpeg",
+    "webassembly",
+    "emscripten",
+    "audio",
+    "browser",
+    "video",
+    "video processing",
+    "audio processing"
+   ],
+   "metrics": {
+    "weekly": 30431,
+    "version": "0.2.3"
+   },
+   "pushedAt": "2023-08-13",
+   "score": 89.2,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-homebridge-camera-ffmpeg",
+   "source": "npm",
+   "title": "homebridge-camera-ffmpeg",
+   "url": "https://www.npmjs.com/package/homebridge-camera-ffmpeg",
+   "repo": "https://github.com/sunoo/homebridge-camera-ffmpeg",
+   "homepage": "https://github.com/Sunoo/homebridge-camera-ffmpeg#readme",
+   "author": "sunookitsune",
+   "license": "ISC",
+   "category": "video",
+   "summary": "Homebridge Plugin Providing FFmpeg-based Camera Support",
+   "topics": [
+    "homebridge-plugin",
+    "camera",
+    "ffmpeg",
+    "homebridge"
+   ],
+   "metrics": {
+    "weekly": 30231,
+    "version": "3.1.4"
+   },
+   "pushedAt": "2021-12-28",
+   "score": 89.2,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "npm-normals",
+   "source": "npm",
+   "title": "normals",
+   "url": "https://www.npmjs.com/package/normals",
+   "repo": "https://github.com/mikolalysenko/normals",
+   "homepage": "https://github.com/mikolalysenko/normals#readme",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "textures",
+   "summary": "Estimates normals for meshes",
+   "topics": [
+    "normal",
+    "mesh",
+    "normals",
+    "estimate",
+    "3d",
+    "geometry"
+   ],
+   "metrics": {
+    "weekly": 30229,
+    "version": "1.1.0"
+   },
+   "pushedAt": "2016-05-20",
+   "score": 89.2,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-extract-frustum-planes",
+   "source": "npm",
+   "title": "extract-frustum-planes",
+   "url": "https://www.npmjs.com/package/extract-frustum-planes",
+   "repo": "https://github.com/mikolalysenko/extract-frustum-planes",
+   "homepage": "https://github.com/mikolalysenko/extract-frustum-planes",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Extracts the planes for a WebGL viewing frustum",
+   "topics": [
+    "view",
+    "frustum",
+    "plane",
+    "extract",
+    "webgl",
+    "3d"
+   ],
+   "metrics": {
+    "weekly": 29996,
+    "version": "1.0.0"
+   },
+   "pushedAt": "2014-06-19",
+   "score": 89.2,
    "firstSeen": "2026-12-20"
   },
   {
@@ -27084,417 +27489,6 @@
    },
    "pushedAt": "2026-05-27",
    "score": 88.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-modern-palette",
-   "source": "npm",
-   "title": "modern-palette",
-   "url": "https://www.npmjs.com/package/modern-palette",
-   "repo": "https://github.com/qq15725/modern-palette",
-   "homepage": "https://github.com/qq15725/modern-palette",
-   "author": "wengxiangmin",
-   "license": "MIT",
-   "category": "color",
-   "summary": "Generate and use color palette through images or color data, consistent with ffmpeg.",
-   "topics": [
-    "modern-palette",
-    "palette",
-    "color-quantization",
-    "color-dithering",
-    "ffmpeg",
-    "palettegen",
-    "paletteuse"
-   ],
-   "metrics": {
-    "weekly": 26311,
-    "version": "2.0.0"
-   },
-   "pushedAt": "2024-01-10",
-   "score": 88.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-rfs",
-   "source": "npm",
-   "title": "rfs",
-   "url": "https://www.npmjs.com/package/rfs",
-   "repo": "https://github.com/twbs/rfs",
-   "homepage": "https://github.com/twbs/rfs#readme",
-   "author": "xhmikosr",
-   "license": "MIT",
-   "category": "fonts",
-   "summary": "Powerful & easy-to-use responsive resizing engine.",
-   "topics": [
-    "rfs",
-    "fluid",
-    "responsive",
-    "font-size",
-    "typography",
-    "mixin",
-    "scss",
-    "sass"
-   ],
-   "metrics": {
-    "weekly": 25488,
-    "version": "10.0.0"
-   },
-   "pushedAt": "2023-03-23",
-   "score": 88.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-essentia-js",
-   "source": "npm",
-   "title": "essentia.js",
-   "url": "https://www.npmjs.com/package/essentia.js",
-   "repo": "https://github.com/mtg/essentia.js",
-   "homepage": "https://mtg.github.io/essentia.js/",
-   "author": "albincorreya",
-   "license": "AGPL-3.0",
-   "category": "audio",
-   "summary": "JavaScript library for music/audio analysis and processing, powered by Essentia WebAssembly",
-   "topics": [
-    "audio-signal-processing",
-    "music-information-retrieval",
-    "machine-learning",
-    "webaudio",
-    "music",
-    "webassembly",
-    "emscripten",
-    "essentia"
-   ],
-   "metrics": {
-    "weekly": 25714,
-    "version": "0.1.3"
-   },
-   "pushedAt": "2021-06-24",
-   "score": 88.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-roamwright",
-   "source": "npm",
-   "title": "roamwright",
-   "url": "https://www.npmjs.com/package/roamwright",
-   "repo": "https://github.com/enestaylan/roamwright",
-   "homepage": "https://github.com/enestaylan/roamwright",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "A procedural worldbuilding engine built on top of Three.js. Generate landscapes with rivers and changing weather, animate crowds, and explore on foot or in flight.",
-   "topics": [
-    "threejs",
-    "three",
-    "procedural",
-    "procedural-generation",
-    "worldbuilding",
-    "world-generation",
-    "terrain",
-    "landscape"
-   ],
-   "metrics": {
-    "weekly": 24347,
-    "version": "0.297.0"
-   },
-   "pushedAt": "2026-12-19",
-   "score": 88.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-tonaljs-rhythm-pattern",
-   "source": "npm",
-   "title": "@tonaljs/rhythm-pattern",
-   "url": "https://www.npmjs.com/package/@tonaljs/rhythm-pattern",
-   "repo": "",
-   "homepage": "",
-   "author": "danigb",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Generate and manipulate rhythmic patterns",
-   "topics": [
-    "rhythm",
-    "pattern",
-    "music",
-    "theory"
-   ],
-   "metrics": {
-    "weekly": 23897,
-    "version": "1.1.1"
-   },
-   "pushedAt": "2026-11-29",
-   "score": 88.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-image-to-pixel",
-   "source": "npm",
-   "title": "image-to-pixel",
-   "url": "https://www.npmjs.com/package/image-to-pixel",
-   "repo": "https://github.com/tezumie/image-to-pixel",
-   "homepage": "https://tezumie.github.io/Image-to-Pixel/",
-   "author": "tezumie",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Turn images and video into pixel art: dithering, palettes, batch and video. A WebGL engine (via ShaderMate) with a CPU fallback, plus a full editor.",
-   "topics": [
-    "pixel-art",
-    "dithering",
-    "palette",
-    "quantization",
-    "floyd-steinberg",
-    "bayer",
-    "webgl",
-    "glsl"
-   ],
-   "metrics": {
-    "weekly": 24397,
-    "version": "3.2.0"
-   },
-   "pushedAt": "2026-10-17",
-   "score": 88.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-shadermate",
-   "source": "npm",
-   "title": "shadermate",
-   "url": "https://www.npmjs.com/package/shadermate",
-   "repo": "https://github.com/tezumie/shadermate",
-   "homepage": "https://github.com/Tezumie/ShaderMate#readme",
-   "author": "tezumie",
-   "license": "MIT",
-   "category": "code",
-   "summary": "Drop a GLSL shader on any canvas. Multi-pass, ShaderToy-compatible, zero dependencies.",
-   "topics": [
-    "webgl",
-    "webgl2",
-    "glsl",
-    "shader",
-    "shadertoy",
-    "multipass",
-    "creative-coding",
-    "hero"
-   ],
-   "metrics": {
-    "weekly": 24936,
-    "version": "2.0.1"
-   },
-   "pushedAt": "2026-10-17",
-   "score": 88.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-dygraphs",
-   "source": "npm",
-   "title": "dygraphs",
-   "url": "https://www.npmjs.com/package/dygraphs",
-   "repo": "https://github.com/danvk/dygraphs",
-   "homepage": "https://dygraphs.com/",
-   "author": "mirabilos",
-   "license": "MIT",
-   "category": "code",
-   "summary": "dygraphs is a fast, flexible open source JavaScript charting library.",
-   "topics": [
-    "canvas",
-    "chart",
-    "graph",
-    "javascript",
-    "timeseries",
-    "visualisation",
-    "visualization",
-    "dygraphs"
-   ],
-   "metrics": {
-    "weekly": 24793,
-    "version": "2.2.2"
-   },
-   "pushedAt": "2026-07-27",
-   "score": 88.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-posthtml-widows",
-   "source": "npm",
-   "title": "posthtml-widows",
-   "url": "https://www.npmjs.com/package/posthtml-widows",
-   "repo": "https://github.com/posthtml/posthtml-widows",
-   "homepage": "https://github.com/posthtml/posthtml-widows",
-   "author": "cossssmin",
-   "license": "MIT",
-   "category": "fonts",
-   "summary": "PostHTML plugin for preventing widow words in strings.",
-   "topics": [
-    "widows",
-    "string",
-    "typography",
-    "paragraph",
-    "html",
-    "text",
-    "email",
-    "copywriting"
-   ],
-   "metrics": {
-    "weekly": 24491,
-    "version": "1.0.2"
-   },
-   "pushedAt": "2025-06-24",
-   "score": 88.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-react-three-csg",
-   "source": "npm",
-   "title": "@react-three/csg",
-   "url": "https://www.npmjs.com/package/@react-three/csg",
-   "repo": "https://github.com/pmndrs/react-three-csg",
-   "homepage": "https://github.com/pmndrs/react-three-csg#readme",
-   "author": "isaacmason",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Constructive solid geometry for React",
-   "topics": [
-    "csg",
-    "threejs",
-    "3d"
-   ],
-   "metrics": {
-    "weekly": 24118,
-    "version": "4.0.0"
-   },
-   "pushedAt": "2025-03-02",
-   "score": 88.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-candygraph",
-   "source": "npm",
-   "title": "candygraph",
-   "url": "https://www.npmjs.com/package/candygraph",
-   "repo": "https://github.com/wwwtyro/candygraph",
-   "homepage": "https://github.com/wwwtyro/candygraph#readme",
-   "author": "wwwtyro",
-   "license": "Unlicense",
-   "category": "code",
-   "summary": "Fast by default, flexible 2D plotting library.",
-   "topics": [
-    "2d",
-    "plot",
-    "graph",
-    "chart",
-    "webgl",
-    "regl"
-   ],
-   "metrics": {
-    "weekly": 24079,
-    "version": "0.10.0"
-   },
-   "pushedAt": "2023-06-20",
-   "score": 88.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-material-dynamic-colors",
-   "source": "npm",
-   "title": "material-dynamic-colors",
-   "url": "https://www.npmjs.com/package/material-dynamic-colors",
-   "repo": "https://github.com/leonardorafael/material-dynamic-colors",
-   "homepage": "https://github.com/leonardorafael/material-dynamic-colors",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "color",
-   "summary": "This project is based on https://material-foundation.github.io/material-theme-builder and uses official color utilities from Material Design.",
-   "topics": [
-    "material-design",
-    "dynamic-colors",
-    "palette",
-    "theme"
-   ],
-   "metrics": {
-    "weekly": 23657,
-    "version": "1.2.0"
-   },
-   "pushedAt": "2026-10-30",
-   "score": 88.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-d3fc-d3fc-chart",
-   "source": "npm",
-   "title": "@d3fc/d3fc-chart",
-   "url": "https://www.npmjs.com/package/@d3fc/d3fc-chart",
-   "repo": "https://github.com/d3fc/d3fc",
-   "homepage": "https://github.com/d3fc/d3fc",
-   "author": "chrisprice",
-   "license": "MIT",
-   "category": "code",
-   "summary": "A simple Cartesian chart component that renders to canvas or SVG.",
-   "topics": [
-    "d3",
-    "d3fc",
-    "chart",
-    "cartesian"
-   ],
-   "metrics": {
-    "weekly": 22725,
-    "version": "5.1.9"
-   },
-   "pushedAt": "2024-07-30",
-   "score": 88.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-antv-l7plot",
-   "source": "npm",
-   "title": "@antv/l7plot",
-   "url": "https://www.npmjs.com/package/@antv/l7plot",
-   "repo": "https://github.com/antvis/l7plot",
-   "homepage": "https://github.com/antvis/L7Plot#readme",
-   "author": "lvisei",
-   "license": "MIT",
-   "category": "code",
-   "summary": "Geospatial Visualization Chart Library",
-   "topics": [
-    "antv",
-    "chart",
-    "l7",
-    "plot"
-   ],
-   "metrics": {
-    "weekly": 23189,
-    "version": "0.5.11"
-   },
-   "pushedAt": "2024-07-15",
-   "score": 88.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-three-orbit-controls",
-   "source": "npm",
-   "title": "three-orbit-controls",
-   "url": "https://www.npmjs.com/package/three-orbit-controls",
-   "repo": "https://github.com/mattdesl/three-orbit-controls",
-   "homepage": "https://github.com/mattdesl/three-orbit-controls",
-   "author": "mattdesl",
-   "license": "MIT",
-   "category": "design",
-   "summary": "orbit controls for ThreeJS",
-   "topics": [
-    "orbit",
-    "controls",
-    "threejs",
-    "three",
-    "js",
-    "orbiter",
-    "camera",
-    "controller"
-   ],
-   "metrics": {
-    "weekly": 22665,
-    "version": "82.1.0"
-   },
-   "pushedAt": "2016-11-25",
-   "score": 88.7,
    "firstSeen": "2026-12-20"
   }
  ]
