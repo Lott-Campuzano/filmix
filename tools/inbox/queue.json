@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "target": 1000,
  "note": "Candidatos pendientes de revisión del owner. Este archivo no publica nada en el catálogo.",
  "pending": [
@@ -5417,6 +5417,33 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "npm-atlaskit-motion",
+   "source": "npm",
+   "title": "@atlaskit/motion",
+   "url": "https://www.npmjs.com/package/@atlaskit/motion",
+   "repo": "",
+   "homepage": "https://atlassian.design/components/motion/",
+   "author": "GitHub Actions",
+   "license": "Apache-2.0",
+   "category": "code",
+   "summary": "A set of utilities to apply motion in your application.",
+   "topics": [
+    "atlaskit",
+    "css",
+    "animation",
+    "motion",
+    "react",
+    "ui"
+   ],
+   "metrics": {
+    "weekly": 400777,
+    "version": "10.0.6"
+   },
+   "pushedAt": "2026-12-14",
+   "score": 94,
+   "firstSeen": "2026-12-22"
+  },
+  {
    "id": "npm-react-native-gifted-charts",
    "source": "npm",
    "title": "react-native-gifted-charts",
@@ -6933,6 +6960,31 @@
    "pushedAt": "2026-11-29",
    "score": 92.4,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-deck-gl-community-editable-layers",
+   "source": "npm",
+   "title": "@deck.gl-community/editable-layers",
+   "url": "https://www.npmjs.com/package/@deck.gl-community/editable-layers",
+   "repo": "https://github.com/visgl/deck.gl-community",
+   "homepage": "https://github.com/visgl/deck.gl-community#readme",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "design",
+   "summary": "A suite of 3D-enabled data editing overlays, suitable for deck.gl",
+   "topics": [
+    "webgl",
+    "visualization",
+    "overlay",
+    "layer"
+   ],
+   "metrics": {
+    "weekly": 169501,
+    "version": "9.4.10"
+   },
+   "pushedAt": "2026-11-02",
+   "score": 92.4,
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "npm-hamburger-react",
@@ -8708,6 +8760,35 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "npm-browser-id3-writer",
+   "source": "npm",
+   "title": "browser-id3-writer",
+   "url": "https://www.npmjs.com/package/browser-id3-writer",
+   "repo": "https://github.com/egoroof/browser-id3-writer",
+   "homepage": "https://github.com/egoroof/browser-id3-writer#readme",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "JavaScript library for writing ID3 tag to MP3 files in browsers and Node.js",
+   "topics": [
+    "audio",
+    "browser",
+    "id3",
+    "library",
+    "mp3",
+    "nodejs",
+    "tag",
+    "writer"
+   ],
+   "metrics": {
+    "weekly": 74681,
+    "version": "6.4.0"
+   },
+   "pushedAt": "2026-07-30",
+   "score": 90.9,
+   "firstSeen": "2026-12-22"
+  },
+  {
    "id": "npm-react-gauge-component",
    "source": "npm",
    "title": "react-gauge-component",
@@ -8758,6 +8839,35 @@
    "pushedAt": "2026-01-15",
    "score": 90.9,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-videojs-record",
+   "source": "npm",
+   "title": "videojs-record",
+   "url": "https://www.npmjs.com/package/videojs-record",
+   "repo": "https://github.com/collab-project/videojs-record",
+   "homepage": "https://github.com/collab-project/videojs-record",
+   "author": "collab",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "A video.js plugin for recording audio/video/image files.",
+   "topics": [
+    "waveform",
+    "audio",
+    "video",
+    "wavesurfer",
+    "videojs",
+    "videojs-plugin",
+    "player",
+    "record"
+   ],
+   "metrics": {
+    "weekly": 73299,
+    "version": "4.8.0"
+   },
+   "pushedAt": "2024-04-05",
+   "score": 90.9,
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "npm-xpd-tailwind-3dtransforms",
@@ -9065,6 +9175,60 @@
    "pushedAt": "2026-12-19",
    "score": 90.6,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-capacitor-voice-recorder",
+   "source": "npm",
+   "title": "capacitor-voice-recorder",
+   "url": "https://www.npmjs.com/package/capacitor-voice-recorder",
+   "repo": "https://github.com/tchvu3/capacitor-voice-recorder",
+   "homepage": "https://github.com/tchvu3/capacitor-voice-recorder#readme",
+   "author": "tchvu3",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "Capacitor plugin for voice recording",
+   "topics": [
+    "capacitor",
+    "plugin",
+    "native",
+    "voice",
+    "audio",
+    "record",
+    "recorder",
+    "ios"
+   ],
+   "metrics": {
+    "weekly": 65808,
+    "version": "7.0.6"
+   },
+   "pushedAt": "2025-06-05",
+   "score": 90.6,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "npm-smplr",
+   "source": "npm",
+   "title": "smplr",
+   "url": "https://www.npmjs.com/package/smplr",
+   "repo": "https://github.com/danigb/smplr",
+   "homepage": "https://github.com/danigb/smplr#readme",
+   "author": "danigb",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "A Sampled collection of instruments",
+   "topics": [
+    "sampler",
+    "web",
+    "audio",
+    "instrument"
+   ],
+   "metrics": {
+    "weekly": 61880,
+    "version": "1.3.0"
+   },
+   "pushedAt": "2026-11-30",
+   "score": 90.5,
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "npm-melloware-coloris",
@@ -9390,6 +9554,35 @@
    "pushedAt": "2024-01-04",
    "score": 90.3,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-react-icons-kit",
+   "source": "npm",
+   "title": "react-icons-kit",
+   "url": "https://www.npmjs.com/package/react-icons-kit",
+   "repo": "https://github.com/wmira/react-icons-kit",
+   "homepage": "https://github.com/wmira/react-icons-kit#readme",
+   "author": "wmira",
+   "license": "MIT",
+   "category": "design",
+   "summary": "React Icons Kit using various Svg Icon set",
+   "topics": [
+    "react",
+    "react icons",
+    "react svg icons",
+    "fontawesome",
+    "material design icons",
+    "icons",
+    "icons react",
+    "react-icons"
+   ],
+   "metrics": {
+    "weekly": 54202,
+    "version": "2.0.0"
+   },
+   "pushedAt": "2021-07-29",
+   "score": 90.3,
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "npm-tonaljs-chord-detect",
@@ -9921,6 +10114,35 @@
    "pushedAt": "2021-08-04",
    "score": 90.1,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-retouche-dev",
+   "source": "npm",
+   "title": "retouche-dev",
+   "url": "https://www.npmjs.com/package/retouche-dev",
+   "repo": "https://github.com/damien-schneider/retouche",
+   "homepage": "https://retouche.dev",
+   "author": "damien-schneider",
+   "license": "MIT",
+   "category": "fonts",
+   "summary": "Dots on every element whose call site overrides your design system's typography.",
+   "topics": [
+    "bun",
+    "design-system",
+    "devtools",
+    "nextjs",
+    "overlay",
+    "react",
+    "typography",
+    "vite"
+   ],
+   "metrics": {
+    "weekly": 46164,
+    "version": "0.1.5"
+   },
+   "pushedAt": "2026-12-06",
+   "score": 90,
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "npm-react-native-livechart",
@@ -10728,229 +10950,6 @@
    },
    "pushedAt": "2025-04-03",
    "score": 89.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-3d-view",
-   "source": "npm",
-   "title": "3d-view",
-   "url": "https://www.npmjs.com/package/3d-view",
-   "repo": "https://github.com/mikolalysenko/3d-view",
-   "homepage": "https://github.com/mikolalysenko/3d-view",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "design",
-   "summary": "3D camera view controller",
-   "topics": [
-    "3d",
-    "view",
-    "camera",
-    "controller"
-   ],
-   "metrics": {
-    "weekly": 33459,
-    "version": "2.0.1"
-   },
-   "pushedAt": "2021-09-03",
-   "score": 89.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-funnel-graph-js",
-   "source": "npm",
-   "title": "funnel-graph-js",
-   "url": "https://www.npmjs.com/package/funnel-graph-js",
-   "repo": "https://github.com/greghub/funnel-graph-js",
-   "homepage": "https://github.com/greghub/funnel-graph-js#readme",
-   "author": "greghvns",
-   "license": "MIT",
-   "category": "code",
-   "summary": "SVG Funnel Graph Javascript Library",
-   "topics": [
-    "funnel",
-    "chart",
-    "graph",
-    "funnel-chart",
-    "funnel-graph",
-    "svg-funnel-chart",
-    "svg-funnel-graph"
-   ],
-   "metrics": {
-    "weekly": 33499,
-    "version": "1.4.2"
-   },
-   "pushedAt": "2020-02-22",
-   "score": 89.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-gl-fbo",
-   "source": "npm",
-   "title": "gl-fbo",
-   "url": "https://www.npmjs.com/package/gl-fbo",
-   "repo": "https://github.com/stackgl/gl-fbo",
-   "homepage": "https://github.com/stackgl/gl-fbo",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "Frame buffer object wrapper for WebGL",
-   "topics": [
-    "fbo",
-    "frame",
-    "buffer",
-    "framebuffer",
-    "object",
-    "webgl",
-    "gl",
-    "offscreen"
-   ],
-   "metrics": {
-    "weekly": 33784,
-    "version": "2.0.5"
-   },
-   "pushedAt": "2015-06-10",
-   "score": 89.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-split-polygon",
-   "source": "npm",
-   "title": "split-polygon",
-   "url": "https://www.npmjs.com/package/split-polygon",
-   "repo": "https://github.com/mikolalysenko/split-polygon",
-   "homepage": "https://github.com/mikolalysenko/split-polygon",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Splits a convex polygon by a plane",
-   "topics": [
-    "split",
-    "polygon",
-    "clip",
-    "sutherland-hodgman",
-    "3d",
-    "2d",
-    "graphics"
-   ],
-   "metrics": {
-    "weekly": 33342,
-    "version": "1.0.0"
-   },
-   "pushedAt": "2014-06-19",
-   "score": 89.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-mongodb-js-charts-embed-dom",
-   "source": "npm",
-   "title": "@mongodb-js/charts-embed-dom",
-   "url": "https://www.npmjs.com/package/@mongodb-js/charts-embed-dom",
-   "repo": "https://github.com/mongodb-js/charts-embed-sdk",
-   "homepage": "https://www.mongodb.com/products/charts",
-   "author": "mongo-j",
-   "license": "Apache-2.0",
-   "category": "code",
-   "summary": "JavaScript library for embedding MongoDB Charts",
-   "topics": [
-    "mongodb",
-    "charts",
-    "chart",
-    "data",
-    "visualization",
-    "dataviz",
-    "dashboard",
-    "embed"
-   ],
-   "metrics": {
-    "weekly": 32128,
-    "version": "3.3.1"
-   },
-   "pushedAt": "2024-07-12",
-   "score": 89.3,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-spotify-web-api-node",
-   "source": "npm",
-   "title": "spotify-web-api-node",
-   "url": "https://www.npmjs.com/package/spotify-web-api-node",
-   "repo": "https://github.com/thelinmichael/spotify-web-api-node",
-   "homepage": "https://github.com/thelinmichael/spotify-web-api-node",
-   "author": "thelinmichael",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "A Node.js wrapper for Spotify's Web API",
-   "topics": [
-    "spotify",
-    "echonest",
-    "music",
-    "api",
-    "wrapper",
-    "client",
-    "web api"
-   ],
-   "metrics": {
-    "weekly": 31593,
-    "version": "5.0.2"
-   },
-   "pushedAt": "2021-01-24",
-   "score": 89.3,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-3d-force-graph-vr",
-   "source": "npm",
-   "title": "3d-force-graph-vr",
-   "url": "https://www.npmjs.com/package/3d-force-graph-vr",
-   "repo": "https://github.com/vasturiano/3d-force-graph-vr",
-   "homepage": "https://github.com/vasturiano/3d-force-graph-vr",
-   "author": "vasturiano",
-   "license": "MIT",
-   "category": "design",
-   "summary": "UI component for a 3D force-directed graph in VR",
-   "topics": [
-    "3d",
-    "force",
-    "graph",
-    "vr",
-    "aframe",
-    "d3"
-   ],
-   "metrics": {
-    "weekly": 30003,
-    "version": "3.2.0"
-   },
-   "pushedAt": "2026-12-17",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-aframe-forcegraph-component",
-   "source": "npm",
-   "title": "aframe-forcegraph-component",
-   "url": "https://www.npmjs.com/package/aframe-forcegraph-component",
-   "repo": "https://github.com/vasturiano/aframe-forcegraph-component",
-   "homepage": "https://github.com/vasturiano/aframe-forcegraph-component#readme",
-   "author": "vasturiano",
-   "license": "MIT",
-   "category": "design",
-   "summary": "A 3D Force-Directed Graph component for A-Frame.",
-   "topics": [
-    "aframe",
-    "aframe-component",
-    "aframe-vr",
-    "vr",
-    "mozvr",
-    "webvr",
-    "3d",
-    "force"
-   ],
-   "metrics": {
-    "weekly": 29858,
-    "version": "3.4.1"
-   },
-   "pushedAt": "2026-12-17",
-   "score": 89.2,
    "firstSeen": "2026-12-20"
   },
   {
@@ -21281,6 +21280,32 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "ovsx-prisma-risk-cg-lang",
+   "source": "openvsx",
+   "title": "cg-lang (CalcGraph)",
+   "url": "https://open-vsx.org/extension/prisma-risk/cg-lang",
+   "repo": "https://github.com/prisma-risk/cg-editors",
+   "homepage": "https://github.com/prisma-risk/cg-editors#readme",
+   "author": "prisma-risk",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "CalcGraph editing, graph exploration, tests and local runtime tools.",
+   "topics": [
+    "CalcGraph",
+    "cg",
+    "cg-lang",
+    "keybindings",
+    "snippet"
+   ],
+   "metrics": {
+    "downloads": 62541,
+    "version": "103.0.0"
+   },
+   "pushedAt": "2026-10-27",
+   "score": 67.6,
+   "firstSeen": "2026-12-22"
+  },
+  {
    "id": "gh-koide3-glim",
    "source": "github",
    "title": "glim",
@@ -21308,6 +21333,60 @@
    "pushedAt": "2026-10-08",
    "score": 67.6,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "ovsx-mblode-pretty-formatter",
+   "source": "openvsx",
+   "title": "Pretty Formatter",
+   "url": "https://open-vsx.org/extension/mblode/pretty-formatter",
+   "repo": "https://github.com/mblode/vscode-pretty-formatter",
+   "homepage": "https://github.com/mblode/vscode-pretty-formatter",
+   "author": "mblode",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "Safe Twig and HTML formatting, with bundled Prettier for JavaScript, TypeScript, CSS, JSON, XML and Liquid.",
+   "topics": [
+    "aspx",
+    "beautify",
+    "css",
+    "eex",
+    "ejs",
+    "erb"
+   ],
+   "metrics": {
+    "downloads": 63322,
+    "version": "0.3.1"
+   },
+   "pushedAt": "2026-09-08",
+   "score": 67.6,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "ovsx-trunk-io",
+   "source": "openvsx",
+   "title": "Trunk Code Quality",
+   "url": "https://open-vsx.org/extension/trunk/io",
+   "repo": "https://trunk.io",
+   "homepage": "https://trunk.io",
+   "author": "trunk",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "Automated Code Quality for Teams: universal formatting, linting, static analysis, and security",
+   "topics": [
+    "actionlint",
+    "angular",
+    "ansible",
+    "ansible-lint",
+    "autopep8",
+    "bandit"
+   ],
+   "metrics": {
+    "downloads": 63609,
+    "version": "3.21.2"
+   },
+   "pushedAt": "2026-06-05",
+   "score": 67.6,
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "gh-alexlenail-nn-svg",
@@ -26015,6 +26094,31 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "gh-intellism-vscode-comment-translate",
+   "source": "github",
+   "title": "vscode-comment-translate",
+   "url": "https://github.com/intellism/vscode-comment-translate",
+   "repo": "https://github.com/intellism/vscode-comment-translate",
+   "homepage": "https://marketplace.visualstudio.com/items?itemName=intellsmi.comment-translate",
+   "author": "intellism",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "This extension helps developers translate comments, strings, code hints, error messages, and variable names in their code. 注释翻译插件, 不干扰正常代码，方便快速阅读源码。",
+   "topics": [
+    "translate",
+    "translate-comments",
+    "vscode",
+    "vscode-extension"
+   ],
+   "metrics": {
+    "stars": 897,
+    "forks": 120
+   },
+   "pushedAt": "2026-12-22",
+   "score": 63,
+   "firstSeen": "2026-12-22"
+  },
+  {
    "id": "gh-swiftlang-vscode-swift",
    "source": "github",
    "title": "vscode-swift",
@@ -26750,35 +26854,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-dominikscholz-walzer",
-   "source": "github",
-   "title": "walzer",
-   "url": "https://github.com/DominikScholz/walzer",
-   "repo": "https://github.com/DominikScholz/walzer",
-   "homepage": "https://dominikscholz.github.io/walzer/",
-   "author": "DominikScholz",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-   "topics": [
-    "ai",
-    "audio",
-    "game-audio",
-    "live-coding",
-    "music",
-    "rust",
-    "typescript",
-    "wasm"
-   ],
-   "metrics": {
-    "stars": 987,
-    "forks": 83
-   },
-   "pushedAt": "2026-12-11",
-   "score": 62.5,
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ovsx-wayou-vscode-todo-highlight",
    "source": "openvsx",
    "title": "TODO Highlight",
@@ -27037,6 +27112,229 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "npm-3d-view",
+   "source": "npm",
+   "title": "3d-view",
+   "url": "https://www.npmjs.com/package/3d-view",
+   "repo": "https://github.com/mikolalysenko/3d-view",
+   "homepage": "https://github.com/mikolalysenko/3d-view",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "design",
+   "summary": "3D camera view controller",
+   "topics": [
+    "3d",
+    "view",
+    "camera",
+    "controller"
+   ],
+   "metrics": {
+    "weekly": 33459,
+    "version": "2.0.1"
+   },
+   "pushedAt": "2021-09-03",
+   "score": 89.4,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-funnel-graph-js",
+   "source": "npm",
+   "title": "funnel-graph-js",
+   "url": "https://www.npmjs.com/package/funnel-graph-js",
+   "repo": "https://github.com/greghub/funnel-graph-js",
+   "homepage": "https://github.com/greghub/funnel-graph-js#readme",
+   "author": "greghvns",
+   "license": "MIT",
+   "category": "code",
+   "summary": "SVG Funnel Graph Javascript Library",
+   "topics": [
+    "funnel",
+    "chart",
+    "graph",
+    "funnel-chart",
+    "funnel-graph",
+    "svg-funnel-chart",
+    "svg-funnel-graph"
+   ],
+   "metrics": {
+    "weekly": 33499,
+    "version": "1.4.2"
+   },
+   "pushedAt": "2020-02-22",
+   "score": 89.4,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-gl-fbo",
+   "source": "npm",
+   "title": "gl-fbo",
+   "url": "https://www.npmjs.com/package/gl-fbo",
+   "repo": "https://github.com/stackgl/gl-fbo",
+   "homepage": "https://github.com/stackgl/gl-fbo",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "textures",
+   "summary": "Frame buffer object wrapper for WebGL",
+   "topics": [
+    "fbo",
+    "frame",
+    "buffer",
+    "framebuffer",
+    "object",
+    "webgl",
+    "gl",
+    "offscreen"
+   ],
+   "metrics": {
+    "weekly": 33784,
+    "version": "2.0.5"
+   },
+   "pushedAt": "2015-06-10",
+   "score": 89.4,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-split-polygon",
+   "source": "npm",
+   "title": "split-polygon",
+   "url": "https://www.npmjs.com/package/split-polygon",
+   "repo": "https://github.com/mikolalysenko/split-polygon",
+   "homepage": "https://github.com/mikolalysenko/split-polygon",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Splits a convex polygon by a plane",
+   "topics": [
+    "split",
+    "polygon",
+    "clip",
+    "sutherland-hodgman",
+    "3d",
+    "2d",
+    "graphics"
+   ],
+   "metrics": {
+    "weekly": 33342,
+    "version": "1.0.0"
+   },
+   "pushedAt": "2014-06-19",
+   "score": 89.4,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-mongodb-js-charts-embed-dom",
+   "source": "npm",
+   "title": "@mongodb-js/charts-embed-dom",
+   "url": "https://www.npmjs.com/package/@mongodb-js/charts-embed-dom",
+   "repo": "https://github.com/mongodb-js/charts-embed-sdk",
+   "homepage": "https://www.mongodb.com/products/charts",
+   "author": "mongo-j",
+   "license": "Apache-2.0",
+   "category": "code",
+   "summary": "JavaScript library for embedding MongoDB Charts",
+   "topics": [
+    "mongodb",
+    "charts",
+    "chart",
+    "data",
+    "visualization",
+    "dataviz",
+    "dashboard",
+    "embed"
+   ],
+   "metrics": {
+    "weekly": 32128,
+    "version": "3.3.1"
+   },
+   "pushedAt": "2024-07-12",
+   "score": 89.3,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-spotify-web-api-node",
+   "source": "npm",
+   "title": "spotify-web-api-node",
+   "url": "https://www.npmjs.com/package/spotify-web-api-node",
+   "repo": "https://github.com/thelinmichael/spotify-web-api-node",
+   "homepage": "https://github.com/thelinmichael/spotify-web-api-node",
+   "author": "thelinmichael",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "A Node.js wrapper for Spotify's Web API",
+   "topics": [
+    "spotify",
+    "echonest",
+    "music",
+    "api",
+    "wrapper",
+    "client",
+    "web api"
+   ],
+   "metrics": {
+    "weekly": 31593,
+    "version": "5.0.2"
+   },
+   "pushedAt": "2021-01-24",
+   "score": 89.3,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-3d-force-graph-vr",
+   "source": "npm",
+   "title": "3d-force-graph-vr",
+   "url": "https://www.npmjs.com/package/3d-force-graph-vr",
+   "repo": "https://github.com/vasturiano/3d-force-graph-vr",
+   "homepage": "https://github.com/vasturiano/3d-force-graph-vr",
+   "author": "vasturiano",
+   "license": "MIT",
+   "category": "design",
+   "summary": "UI component for a 3D force-directed graph in VR",
+   "topics": [
+    "3d",
+    "force",
+    "graph",
+    "vr",
+    "aframe",
+    "d3"
+   ],
+   "metrics": {
+    "weekly": 30003,
+    "version": "3.2.0"
+   },
+   "pushedAt": "2026-12-17",
+   "score": 89.2,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-aframe-forcegraph-component",
+   "source": "npm",
+   "title": "aframe-forcegraph-component",
+   "url": "https://www.npmjs.com/package/aframe-forcegraph-component",
+   "repo": "https://github.com/vasturiano/aframe-forcegraph-component",
+   "homepage": "https://github.com/vasturiano/aframe-forcegraph-component#readme",
+   "author": "vasturiano",
+   "license": "MIT",
+   "category": "design",
+   "summary": "A 3D Force-Directed Graph component for A-Frame.",
+   "topics": [
+    "aframe",
+    "aframe-component",
+    "aframe-vr",
+    "vr",
+    "mozvr",
+    "webvr",
+    "3d",
+    "force"
+   ],
+   "metrics": {
+    "weekly": 29858,
+    "version": "3.4.1"
+   },
+   "pushedAt": "2026-12-17",
+   "score": 89.2,
+   "firstSeen": "2026-12-20"
+  },
+  {
    "id": "npm-potree-core",
    "source": "npm",
    "title": "potree-core",
@@ -27170,318 +27468,6 @@
    "pushedAt": "2016-05-20",
    "score": 89.2,
    "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-extract-frustum-planes",
-   "source": "npm",
-   "title": "extract-frustum-planes",
-   "url": "https://www.npmjs.com/package/extract-frustum-planes",
-   "repo": "https://github.com/mikolalysenko/extract-frustum-planes",
-   "homepage": "https://github.com/mikolalysenko/extract-frustum-planes",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Extracts the planes for a WebGL viewing frustum",
-   "topics": [
-    "view",
-    "frustum",
-    "plane",
-    "extract",
-    "webgl",
-    "3d"
-   ],
-   "metrics": {
-    "weekly": 29996,
-    "version": "1.0.0"
-   },
-   "pushedAt": "2014-06-19",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-3d-force-graph-ar",
-   "source": "npm",
-   "title": "3d-force-graph-ar",
-   "url": "https://www.npmjs.com/package/3d-force-graph-ar",
-   "repo": "https://github.com/vasturiano/3d-force-graph-ar",
-   "homepage": "https://github.com/vasturiano/3d-force-graph-ar",
-   "author": "vasturiano",
-   "license": "MIT",
-   "category": "design",
-   "summary": "UI component for a 3D force-directed graph in AR",
-   "topics": [
-    "augmented-reality",
-    "3d",
-    "force",
-    "graph",
-    "ar.js",
-    "aframe"
-   ],
-   "metrics": {
-    "weekly": 28478,
-    "version": "1.11.0"
-   },
-   "pushedAt": "2026-12-17",
-   "score": 89.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-chartjs-plugin-autocolors",
-   "source": "npm",
-   "title": "chartjs-plugin-autocolors",
-   "url": "https://www.npmjs.com/package/chartjs-plugin-autocolors",
-   "repo": "https://github.com/kurkle/chartjs-plugin-autocolors",
-   "homepage": "https://github.com/kurkle/chartjs-plugin-autocolors#readme",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "color",
-   "summary": "Automatic color generation for Chart.js",
-   "topics": [
-    "chart.js",
-    "plugin",
-    "color",
-    "palette",
-    "generator",
-    "auto"
-   ],
-   "metrics": {
-    "weekly": 28415,
-    "version": "0.5.2"
-   },
-   "pushedAt": "2026-11-19",
-   "score": 89.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-react-three-flex",
-   "source": "npm",
-   "title": "@react-three/flex",
-   "url": "https://www.npmjs.com/package/@react-three/flex",
-   "repo": "https://github.com/pmndrs/react-three-flex",
-   "homepage": "https://github.com/pmndrs/react-three-flex#readme",
-   "author": "giulioz",
-   "license": "MIT",
-   "category": "design",
-   "summary": "`<Flex />` component for the 3D World.",
-   "topics": [
-    "react",
-    "three",
-    "r3f",
-    "react-three-fiber",
-    "3d",
-    "flex",
-    "flexbox",
-    "yoga"
-   ],
-   "metrics": {
-    "weekly": 28766,
-    "version": "1.0.1"
-   },
-   "pushedAt": "2022-12-03",
-   "score": 89.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-dc",
-   "source": "npm",
-   "title": "dc",
-   "url": "https://www.npmjs.com/package/dc",
-   "repo": "https://github.com/dc-js/dc.js",
-   "homepage": "https://dc-js.github.io/dc.js/",
-   "author": "gordonwoodhull",
-   "license": "Apache-2.0",
-   "category": "code",
-   "summary": "A multi-dimensional charting library built to work natively with crossfilter and rendered using d3.js",
-   "topics": [
-    "visualization",
-    "svg",
-    "animation",
-    "canvas",
-    "chart",
-    "dimensional",
-    "crossfilter",
-    "d3"
-   ],
-   "metrics": {
-    "weekly": 28461,
-    "version": "4.2.7"
-   },
-   "pushedAt": "2021-04-08",
-   "score": 89.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-jquery-mapael",
-   "source": "npm",
-   "title": "jquery-mapael",
-   "url": "https://www.npmjs.com/package/jquery-mapael",
-   "repo": "https://github.com/neveldo/jquery-mapael",
-   "homepage": "https://www.vincentbroute.fr/mapael/",
-   "author": "neveldo",
-   "license": "MIT",
-   "category": "design",
-   "summary": "jQuery Mapael is a jQuery plugin based on raphael.js that allows you to display dynamic vector maps.",
-   "topics": [
-    "jquery",
-    "map",
-    "vector",
-    "svg",
-    "dataviz",
-    "dynamic",
-    "jquery-plugin",
-    "browser"
-   ],
-   "metrics": {
-    "weekly": 28064,
-    "version": "2.2.0"
-   },
-   "pushedAt": "2018-03-08",
-   "score": 89.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-string-apostrophes",
-   "source": "npm",
-   "title": "string-apostrophes",
-   "url": "https://www.npmjs.com/package/string-apostrophes",
-   "repo": "https://github.com/codsen/codsen",
-   "homepage": "https://codsen.com/os/string-apostrophes",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "fonts",
-   "summary": "Comprehensive, HTML-entities-aware tool to typographically-correct the apostrophes and single/double quotes",
-   "topics": [
-    "apostrophe",
-    "apostrophes",
-    "convert",
-    "correct",
-    "fix",
-    "string",
-    "typographical",
-    "typographically"
-   ],
-   "metrics": {
-    "weekly": 26830,
-    "version": "4.2.7"
-   },
-   "pushedAt": "2026-09-21",
-   "score": 89,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-reaviz",
-   "source": "npm",
-   "title": "reaviz",
-   "url": "https://www.npmjs.com/package/reaviz",
-   "repo": "https://github.com/reaviz/reaviz",
-   "homepage": "https://github.com/reaviz/reaviz#readme",
-   "author": "amcdnl",
-   "license": "Apache-2.0",
-   "category": "code",
-   "summary": "Data Visualization using React",
-   "topics": [
-    "react",
-    "reactjs",
-    "d3.js",
-    "d3",
-    "dataviz",
-    "charts",
-    "charting",
-    "svg"
-   ],
-   "metrics": {
-    "weekly": 27035,
-    "version": "16.2.2"
-   },
-   "pushedAt": "2026-08-10",
-   "score": 89,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-modern-palette",
-   "source": "npm",
-   "title": "modern-palette",
-   "url": "https://www.npmjs.com/package/modern-palette",
-   "repo": "https://github.com/qq15725/modern-palette",
-   "homepage": "https://github.com/qq15725/modern-palette",
-   "author": "wengxiangmin",
-   "license": "MIT",
-   "category": "color",
-   "summary": "Generate and use color palette through images or color data, consistent with ffmpeg.",
-   "topics": [
-    "modern-palette",
-    "palette",
-    "color-quantization",
-    "color-dithering",
-    "ffmpeg",
-    "palettegen",
-    "paletteuse"
-   ],
-   "metrics": {
-    "weekly": 27545,
-    "version": "2.0.0"
-   },
-   "pushedAt": "2024-01-10",
-   "score": 89,
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "npm-react-native-circular-progress-indicator",
-   "source": "npm",
-   "title": "react-native-circular-progress-indicator",
-   "url": "https://www.npmjs.com/package/react-native-circular-progress-indicator",
-   "repo": "https://github.com/nithinpp69/react-native-circular-progress-indicator",
-   "homepage": "https://github.com/nithinpp69/react-native-circular-progress-indicator.git",
-   "author": "nithinpp69",
-   "license": "MIT",
-   "category": "code",
-   "summary": "React Native customizable circular progress indicator",
-   "topics": [
-    "react-native",
-    "react",
-    "native",
-    "animated",
-    "reanimated",
-    "chart",
-    "ui",
-    "animated-chart"
-   ],
-   "metrics": {
-    "weekly": 27450,
-    "version": "4.4.2"
-   },
-   "pushedAt": "2022-12-06",
-   "score": 89,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-roamwright",
-   "source": "npm",
-   "title": "roamwright",
-   "url": "https://www.npmjs.com/package/roamwright",
-   "repo": "https://github.com/enestaylan/roamwright",
-   "homepage": "https://github.com/enestaylan/roamwright",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "A procedural worldbuilding engine built on top of Three.js. Generate landscapes with rivers and changing weather, animate crowds, and explore on foot or in flight.",
-   "topics": [
-    "threejs",
-    "three",
-    "procedural",
-    "procedural-generation",
-    "worldbuilding",
-    "world-generation",
-    "terrain",
-    "landscape"
-   ],
-   "metrics": {
-    "weekly": 26397,
-    "version": "0.322.0"
-   },
-   "pushedAt": "2026-12-21",
-   "score": 88.9,
-   "firstSeen": "2026-12-21"
   }
  ]
 }
