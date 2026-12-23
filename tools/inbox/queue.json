@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "target": 1000,
  "note": "Candidatos pendientes de revisión del owner. Este archivo no publica nada en el catálogo.",
  "pending": [
@@ -8760,6 +8760,30 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "npm-jetbrains-icons",
+   "source": "npm",
+   "title": "@jetbrains/icons",
+   "url": "https://www.npmjs.com/package/@jetbrains/icons",
+   "repo": "https://github.com/jetbrains/icons",
+   "homepage": "https://github.com/JetBrains/icons#readme",
+   "author": "jetbrains-buildserver",
+   "license": "Apache-2.0",
+   "category": "design",
+   "summary": "Jetbrains Web UI Icons Library",
+   "topics": [
+    "icons",
+    "svg",
+    "jetbrains"
+   ],
+   "metrics": {
+    "weekly": 73863,
+    "version": "5.26.0"
+   },
+   "pushedAt": "2026-12-08",
+   "score": 90.9,
+   "firstSeen": "2026-12-23"
+  },
+  {
    "id": "npm-browser-id3-writer",
    "source": "npm",
    "title": "browser-id3-writer",
@@ -8897,6 +8921,30 @@
    "pushedAt": "2023-05-06",
    "score": 90.9,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-material-file-icons",
+   "source": "npm",
+   "title": "material-file-icons",
+   "url": "https://www.npmjs.com/package/material-file-icons",
+   "repo": "https://github.com/simonnilsson/material-file-icons",
+   "homepage": "https://github.com/simonnilsson/material-file-icons#readme",
+   "author": "simonnilsson",
+   "license": "MIT",
+   "category": "textures",
+   "summary": "Beautiful material style file type icons in a simple react component.",
+   "topics": [
+    "file",
+    "icons",
+    "material"
+   ],
+   "metrics": {
+    "weekly": 74655,
+    "version": "2.4.0"
+   },
+   "pushedAt": "2022-10-08",
+   "score": 90.9,
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "npm-spessasynth-core",
@@ -9175,6 +9223,35 @@
    "pushedAt": "2026-12-19",
    "score": 90.6,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-youtube-dl-exec",
+   "source": "npm",
+   "title": "youtube-dl-exec",
+   "url": "https://www.npmjs.com/package/youtube-dl-exec",
+   "repo": "https://github.com/microlinkhq/youtube-dl-exec",
+   "homepage": "https://github.com/microlinkhq/youtube-dl-exec",
+   "author": "kikobeats",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "Promise-friendly Node.js wrapper around youtube-dl / yt-dlp for downloading media.",
+   "topics": [
+    "audio",
+    "binary",
+    "download",
+    "exec",
+    "media",
+    "stream",
+    "video",
+    "wrapper"
+   ],
+   "metrics": {
+    "weekly": 64973,
+    "version": "3.1.20"
+   },
+   "pushedAt": "2026-11-24",
+   "score": 90.6,
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "npm-capacitor-voice-recorder",
@@ -10871,85 +10948,6 @@
    },
    "pushedAt": "2016-11-21",
    "score": 89.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-distinct-colors",
-   "source": "npm",
-   "title": "distinct-colors",
-   "url": "https://www.npmjs.com/package/distinct-colors",
-   "repo": "https://github.com/internalfx/distinct-colors",
-   "homepage": "https://github.com/internalfx/distinct-colors#readme",
-   "author": "internalfx",
-   "license": "ISC",
-   "category": "color",
-   "summary": "Generate a palette of visually distinct colors. It's great for charts.",
-   "topics": [
-    "palette",
-    "colors",
-    "charts",
-    "graphs"
-   ],
-   "metrics": {
-    "weekly": 36311,
-    "version": "3.0.0"
-   },
-   "pushedAt": "2020-04-29",
-   "score": 89.5,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-typograf",
-   "source": "npm",
-   "title": "typograf",
-   "url": "https://www.npmjs.com/package/typograf",
-   "repo": "https://github.com/typograf/typograf",
-   "homepage": "https://github.com/typograf",
-   "author": "hcodes",
-   "license": "MIT",
-   "category": "fonts",
-   "summary": "The client and server typography",
-   "topics": [
-    "typo",
-    "text",
-    "typograf",
-    "typographer",
-    "typography"
-   ],
-   "metrics": {
-    "weekly": 34192,
-    "version": "7.9.1"
-   },
-   "pushedAt": "2026-11-06",
-   "score": 89.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-node-id3",
-   "source": "npm",
-   "title": "node-id3",
-   "url": "https://www.npmjs.com/package/node-id3",
-   "repo": "https://github.com/zazama/node-id3",
-   "homepage": "https://github.com/Zazama/node-id3#readme",
-   "author": "zazama",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Pure JavaScript ID3v2 Tag writer and reader",
-   "topics": [
-    "ID3",
-    "ID3v2",
-    "metadata",
-    "tags",
-    "mp3",
-    "audio",
-    "music"
-   ],
-   "metrics": {
-    "weekly": 33387,
-    "version": "0.2.9"
-   },
-   "pushedAt": "2025-04-03",
-   "score": 89.4,
    "firstSeen": "2026-12-20"
   },
   {
@@ -15806,6 +15804,35 @@
    "pushedAt": "2026-12-19",
    "score": 72.4,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "gh-leaferjs-leafer-ui",
+   "source": "github",
+   "title": "leafer-ui",
+   "url": "https://github.com/leaferjs/leafer-ui",
+   "repo": "https://github.com/leaferjs/leafer-ui",
+   "homepage": "https://www.leaferjs.com",
+   "author": "leaferjs",
+   "license": "MIT",
+   "category": "design",
+   "summary": "An easy-to-use Canvas engine for building interactive and editable graphics applications — an infinite canvas engine for the AI era.",
+   "topics": [
+    "ai-canvas",
+    "ai-design",
+    "ai-video",
+    "canvas",
+    "canvas-editor",
+    "canvas-engine",
+    "canvas-framework",
+    "canvas-library"
+   ],
+   "metrics": {
+    "stars": 4537,
+    "forks": 202
+   },
+   "pushedAt": "2026-12-23",
+   "score": 72.3,
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "gh-metabrainz-picard",
@@ -21418,6 +21445,33 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "ovsx-agi-is-going-to-arrive-antigravity-context-monitor",
+   "source": "openvsx",
+   "title": "Antigravity Context Window Monitor",
+   "url": "https://open-vsx.org/extension/AGI-is-going-to-arrive/antigravity-context-monitor",
+   "repo": "https://github.com/agi-is-going-to-arrive/antigravity-context-window-monitor",
+   "homepage": "https://github.com/AGI-is-going-to-arrive/Antigravity-Context-Window-Monitor#readme",
+   "author": "AGI-is-going-to-arrive",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "Real-time context window usage monitor for Antigravity (实时显示 Antigravity 当前会话的上下文窗口使用量和剩余量)",
+   "topics": [
+    "ai",
+    "antigravity",
+    "claude",
+    "context-window",
+    "gemini",
+    "keybindings"
+   ],
+   "metrics": {
+    "downloads": 62452,
+    "version": "2.0.5"
+   },
+   "pushedAt": "2026-12-23",
+   "score": 67.5,
+   "firstSeen": "2026-12-23"
+  },
+  {
    "id": "gh-markusschanta-awesome-jupyter",
    "source": "github",
    "title": "awesome-jupyter",
@@ -26688,6 +26742,64 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "gh-dominikscholz-walzer",
+   "source": "github",
+   "title": "walzer",
+   "url": "https://github.com/DominikScholz/walzer",
+   "repo": "https://github.com/DominikScholz/walzer",
+   "homepage": "https://dominikscholz.github.io/walzer/",
+   "author": "DominikScholz",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+   "topics": [
+    "ai",
+    "audio",
+    "game-audio",
+    "live-coding",
+    "music",
+    "rust",
+    "typescript",
+    "wasm"
+   ],
+   "metrics": {
+    "stars": 1005,
+    "forks": 84
+   },
+   "pushedAt": "2026-12-11",
+   "score": 62.6,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "gh-qymis-tech-qymcad",
+   "source": "github",
+   "title": "QymCAD",
+   "url": "https://github.com/QymIs-Tech/QymCAD",
+   "repo": "https://github.com/QymIs-Tech/QymCAD",
+   "homepage": "https://cad.qymis.tech",
+   "author": "QymIs-Tech",
+   "license": "AGPL-3.0",
+   "category": "tools",
+   "summary": "Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)",
+   "topics": [
+    "3d-modeling",
+    "3d-printing",
+    "brep",
+    "cad",
+    "cross-platform",
+    "desktop-app",
+    "opencascade",
+    "parametric-cad"
+   ],
+   "metrics": {
+    "stars": 991,
+    "forks": 75
+   },
+   "pushedAt": "2026-12-11",
+   "score": 62.6,
+   "firstSeen": "2026-12-23"
+  },
+  {
    "id": "gh-tpaviot-pythonocc-core",
    "source": "github",
    "title": "pythonocc-core",
@@ -26746,60 +26858,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-shader-park-shader-park-core",
-   "source": "github",
-   "title": "shader-park-core",
-   "url": "https://github.com/shader-park/shader-park-core",
-   "repo": "https://github.com/shader-park/shader-park-core",
-   "homepage": "https://shaderpark.com/",
-   "author": "shader-park",
-   "license": "MIT",
-   "category": "code",
-   "summary": "A JavaScript library for creating real-time 2D and 3D shaders. JS -> Shader. https://shaderpark.com/ https://twitter.com/shaderpark",
-   "topics": [
-    "computer-graphics",
-    "creative-coding",
-    "glsl",
-    "gpu",
-    "graphics-programming",
-    "live-coding",
-    "p5js",
-    "processing"
-   ],
-   "metrics": {
-    "stars": 833,
-    "forks": 30
-   },
-   "pushedAt": "2026-10-05",
-   "score": 62.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-sivan-heti",
-   "source": "github",
-   "title": "heti",
-   "url": "https://github.com/sivan/heti",
-   "repo": "https://github.com/sivan/heti",
-   "homepage": "https://sivan.github.io/heti/",
-   "author": "sivan",
-   "license": "MIT",
-   "category": "fonts",
-   "summary": "赫蹏（hètí）是专为中文内容展示设计的排版样式增强。它基于通行的中文排版规范而来，可以为网站的读者带来更好的文章阅读体验。",
-   "topics": [
-    "clreq",
-    "css",
-    "scss",
-    "typography"
-   ],
-   "metrics": {
-    "stars": 6768,
-    "forks": 283
-   },
-   "pushedAt": "2025-08-31",
-   "score": 62.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "ovsx-matt-rudge-auto-open-preview-panel",
    "source": "openvsx",
    "title": "Auto Open Preview Panel",
@@ -26822,35 +26880,6 @@
    },
    "pushedAt": "2021-07-27",
    "score": 62.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-olaproeis-ferrite",
-   "source": "github",
-   "title": "Ferrite",
-   "url": "https://github.com/OlaProeis/Ferrite",
-   "repo": "https://github.com/OlaProeis/Ferrite",
-   "homepage": "",
-   "author": "OlaProeis",
-   "license": "MIT",
-   "category": "tools",
-   "summary": "A fast, lightweight text editor for Markdown, JSON, YAML, and TOML files. Built with Rust and egui for a native, responsive experience.",
-   "topics": [
-    "cross-platform",
-    "editor",
-    "egui",
-    "json",
-    "markdown",
-    "markdown-editor",
-    "mermaid",
-    "native-app"
-   ],
-   "metrics": {
-    "stars": 1972,
-    "forks": 115
-   },
-   "pushedAt": "2026-12-17",
-   "score": 62.5,
    "firstSeen": "2026-12-20"
   },
   {
@@ -27112,6 +27141,85 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "npm-distinct-colors",
+   "source": "npm",
+   "title": "distinct-colors",
+   "url": "https://www.npmjs.com/package/distinct-colors",
+   "repo": "https://github.com/internalfx/distinct-colors",
+   "homepage": "https://github.com/internalfx/distinct-colors#readme",
+   "author": "internalfx",
+   "license": "ISC",
+   "category": "color",
+   "summary": "Generate a palette of visually distinct colors. It's great for charts.",
+   "topics": [
+    "palette",
+    "colors",
+    "charts",
+    "graphs"
+   ],
+   "metrics": {
+    "weekly": 36311,
+    "version": "3.0.0"
+   },
+   "pushedAt": "2020-04-29",
+   "score": 89.5,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-typograf",
+   "source": "npm",
+   "title": "typograf",
+   "url": "https://www.npmjs.com/package/typograf",
+   "repo": "https://github.com/typograf/typograf",
+   "homepage": "https://github.com/typograf",
+   "author": "hcodes",
+   "license": "MIT",
+   "category": "fonts",
+   "summary": "The client and server typography",
+   "topics": [
+    "typo",
+    "text",
+    "typograf",
+    "typographer",
+    "typography"
+   ],
+   "metrics": {
+    "weekly": 34192,
+    "version": "7.9.1"
+   },
+   "pushedAt": "2026-11-06",
+   "score": 89.4,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-node-id3",
+   "source": "npm",
+   "title": "node-id3",
+   "url": "https://www.npmjs.com/package/node-id3",
+   "repo": "https://github.com/zazama/node-id3",
+   "homepage": "https://github.com/Zazama/node-id3#readme",
+   "author": "zazama",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "Pure JavaScript ID3v2 Tag writer and reader",
+   "topics": [
+    "ID3",
+    "ID3v2",
+    "metadata",
+    "tags",
+    "mp3",
+    "audio",
+    "music"
+   ],
+   "metrics": {
+    "weekly": 33387,
+    "version": "0.2.9"
+   },
+   "pushedAt": "2025-04-03",
+   "score": 89.4,
+   "firstSeen": "2026-12-20"
+  },
+  {
    "id": "npm-3d-view",
    "source": "npm",
    "title": "3d-view",
@@ -27165,6 +27273,30 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "npm-node-red-contrib-dashboard-average-bars",
+   "source": "npm",
+   "title": "node-red-contrib-dashboard-average-bars",
+   "url": "https://www.npmjs.com/package/node-red-contrib-dashboard-average-bars",
+   "repo": "https://github.com/nazcasun/node-red-contrib-dashboard-average-bars",
+   "homepage": "https://github.com/nazcasun/node-red-contrib-dashboard-average-bars",
+   "author": "nazcasun",
+   "license": "MIT",
+   "category": "code",
+   "summary": "Calculate and display the average values of msg.payload in a bar chart.",
+   "topics": [
+    "node-red",
+    "dashboard",
+    "chart"
+   ],
+   "metrics": {
+    "weekly": 34330,
+    "version": "0.0.6"
+   },
+   "pushedAt": "2018-10-14",
+   "score": 89.4,
+   "firstSeen": "2026-12-23"
+  },
+  {
    "id": "npm-gl-fbo",
    "source": "npm",
    "title": "gl-fbo",
@@ -27194,6 +27326,33 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "npm-extract-frustum-planes",
+   "source": "npm",
+   "title": "extract-frustum-planes",
+   "url": "https://www.npmjs.com/package/extract-frustum-planes",
+   "repo": "https://github.com/mikolalysenko/extract-frustum-planes",
+   "homepage": "https://github.com/mikolalysenko/extract-frustum-planes",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Extracts the planes for a WebGL viewing frustum",
+   "topics": [
+    "view",
+    "frustum",
+    "plane",
+    "extract",
+    "webgl",
+    "3d"
+   ],
+   "metrics": {
+    "weekly": 33213,
+    "version": "1.0.0"
+   },
+   "pushedAt": "2014-06-19",
+   "score": 89.4,
+   "firstSeen": "2026-12-23"
+  },
+  {
    "id": "npm-split-polygon",
    "source": "npm",
    "title": "split-polygon",
@@ -27220,6 +27379,35 @@
    "pushedAt": "2014-06-19",
    "score": 89.4,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-roamwright",
+   "source": "npm",
+   "title": "roamwright",
+   "url": "https://www.npmjs.com/package/roamwright",
+   "repo": "https://github.com/enestaylan/roamwright",
+   "homepage": "https://github.com/enestaylan/roamwright",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "textures",
+   "summary": "A procedural worldbuilding engine built on top of Three.js. Generate landscapes with rivers and changing weather, animate crowds, and explore on foot or in flight.",
+   "topics": [
+    "threejs",
+    "three",
+    "procedural",
+    "procedural-generation",
+    "worldbuilding",
+    "world-generation",
+    "terrain",
+    "landscape"
+   ],
+   "metrics": {
+    "weekly": 31169,
+    "version": "0.422.0"
+   },
+   "pushedAt": "2026-12-23",
+   "score": 89.3,
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "npm-mongodb-js-charts-embed-dom",
@@ -27276,197 +27464,6 @@
    },
    "pushedAt": "2021-01-24",
    "score": 89.3,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-3d-force-graph-vr",
-   "source": "npm",
-   "title": "3d-force-graph-vr",
-   "url": "https://www.npmjs.com/package/3d-force-graph-vr",
-   "repo": "https://github.com/vasturiano/3d-force-graph-vr",
-   "homepage": "https://github.com/vasturiano/3d-force-graph-vr",
-   "author": "vasturiano",
-   "license": "MIT",
-   "category": "design",
-   "summary": "UI component for a 3D force-directed graph in VR",
-   "topics": [
-    "3d",
-    "force",
-    "graph",
-    "vr",
-    "aframe",
-    "d3"
-   ],
-   "metrics": {
-    "weekly": 30003,
-    "version": "3.2.0"
-   },
-   "pushedAt": "2026-12-17",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-aframe-forcegraph-component",
-   "source": "npm",
-   "title": "aframe-forcegraph-component",
-   "url": "https://www.npmjs.com/package/aframe-forcegraph-component",
-   "repo": "https://github.com/vasturiano/aframe-forcegraph-component",
-   "homepage": "https://github.com/vasturiano/aframe-forcegraph-component#readme",
-   "author": "vasturiano",
-   "license": "MIT",
-   "category": "design",
-   "summary": "A 3D Force-Directed Graph component for A-Frame.",
-   "topics": [
-    "aframe",
-    "aframe-component",
-    "aframe-vr",
-    "vr",
-    "mozvr",
-    "webvr",
-    "3d",
-    "force"
-   ],
-   "metrics": {
-    "weekly": 29858,
-    "version": "3.4.1"
-   },
-   "pushedAt": "2026-12-17",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-potree-core",
-   "source": "npm",
-   "title": "potree-core",
-   "url": "https://www.npmjs.com/package/potree-core",
-   "repo": "https://github.com/tentone/potree-core",
-   "homepage": "https://github.com/tentone/potree-core#readme",
-   "author": "tentone",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Potree wrapper for three.js applications",
-   "topics": [
-    "three",
-    "potree",
-    "3d",
-    "webgl"
-   ],
-   "metrics": {
-    "weekly": 30370,
-    "version": "2.0.17"
-   },
-   "pushedAt": "2026-10-26",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-react-fusioncharts",
-   "source": "npm",
-   "title": "react-fusioncharts",
-   "url": "https://www.npmjs.com/package/react-fusioncharts",
-   "repo": "https://github.com/fusioncharts/react-fusioncharts-component",
-   "homepage": "https://github.com/fusioncharts/react-fusioncharts-component",
-   "author": "meherhowji",
-   "license": "MIT",
-   "category": "code",
-   "summary": "Simple and Lightweight React component for FusionCharts JavaScript Charting Library",
-   "topics": [
-    "react",
-    "react-component",
-    "component",
-    "fusioncharts",
-    "javascript-charts",
-    "interactive-charts",
-    "charts",
-    "graphs"
-   ],
-   "metrics": {
-    "weekly": 29920,
-    "version": "4.2.0"
-   },
-   "pushedAt": "2025-09-05",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-diffusion-studio-ffmpeg-js",
-   "source": "npm",
-   "title": "@diffusion-studio/ffmpeg-js",
-   "url": "https://www.npmjs.com/package/@diffusion-studio/ffmpeg-js",
-   "repo": "https://github.com/diffusion-studio/ffmpeg-js",
-   "homepage": "https://github.com/diffusion-studio/ffmpeg-js#readme",
-   "author": "kpaulus",
-   "license": "MIT",
-   "category": "video",
-   "summary": "FFmpeg.js - Use FFmpeg in the browser powered by WebAssembly",
-   "topics": [
-    "ffmpeg",
-    "webassembly",
-    "emscripten",
-    "audio",
-    "browser",
-    "video",
-    "video processing",
-    "audio processing"
-   ],
-   "metrics": {
-    "weekly": 30431,
-    "version": "0.2.3"
-   },
-   "pushedAt": "2023-08-13",
-   "score": 89.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-homebridge-camera-ffmpeg",
-   "source": "npm",
-   "title": "homebridge-camera-ffmpeg",
-   "url": "https://www.npmjs.com/package/homebridge-camera-ffmpeg",
-   "repo": "https://github.com/sunoo/homebridge-camera-ffmpeg",
-   "homepage": "https://github.com/Sunoo/homebridge-camera-ffmpeg#readme",
-   "author": "sunookitsune",
-   "license": "ISC",
-   "category": "video",
-   "summary": "Homebridge Plugin Providing FFmpeg-based Camera Support",
-   "topics": [
-    "homebridge-plugin",
-    "camera",
-    "ffmpeg",
-    "homebridge"
-   ],
-   "metrics": {
-    "weekly": 30231,
-    "version": "3.1.4"
-   },
-   "pushedAt": "2021-12-28",
-   "score": 89.2,
-   "firstSeen": "2026-12-21"
-  },
-  {
-   "id": "npm-normals",
-   "source": "npm",
-   "title": "normals",
-   "url": "https://www.npmjs.com/package/normals",
-   "repo": "https://github.com/mikolalysenko/normals",
-   "homepage": "https://github.com/mikolalysenko/normals#readme",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "Estimates normals for meshes",
-   "topics": [
-    "normal",
-    "mesh",
-    "normals",
-    "estimate",
-    "3d",
-    "geometry"
-   ],
-   "metrics": {
-    "weekly": 30229,
-    "version": "1.1.0"
-   },
-   "pushedAt": "2016-05-20",
-   "score": 89.2,
    "firstSeen": "2026-12-20"
   }
  ]

@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T11:47:29.351Z",
-  "runId": "2026-12-22",
+  "generatedAt": "2026-12-23T11:38:57.490Z",
+  "runId": "2026-12-23",
   "target": 1000,
-  "durationMs": 201029,
+  "durationMs": 172627,
   "catalog": {
     "assets": 1000,
     "version": "2026.12.19"
@@ -12,28 +12,28 @@
     "total": 1000,
     "bySource": {
       "github": 500,
-      "npm": 413,
-      "openvsx": 87
+      "npm": 412,
+      "openvsx": 88
     },
     "byCategory": {
       "design": 332,
-      "audio": 143,
-      "code": 138,
-      "extensions": 111,
-      "fonts": 96,
-      "video": 75,
+      "audio": 145,
+      "code": 137,
+      "extensions": 112,
+      "fonts": 95,
+      "video": 73,
       "tools": 54,
       "color": 30,
-      "textures": 21
+      "textures": 22
     },
     "byLicense": {
-      "MIT": 688,
-      "Apache-2.0": 119,
+      "MIT": 687,
+      "Apache-2.0": 120,
       "GPL-3.0": 53,
-      "AGPL-3.0": 24,
+      "AGPL-3.0": 25,
       "BSD-3-Clause": 20,
       "OFL-1.1": 20,
-      "ISC": 14,
+      "ISC": 13,
       "CC0-1.0": 10,
       "LGPL-2.1": 9,
       "BSD-2-Clause": 8,
@@ -76,23 +76,23 @@
     ]
   },
   "run": {
-    "discovered": 1279,
-    "added": 1279,
+    "discovered": 1284,
+    "added": 1284,
     "kept": 1000,
-    "addedInQueue": 12,
-    "dropped": 1279,
+    "addedInQueue": 10,
+    "dropped": 1284,
     "pruned": 0,
     "bySource": {
-      "github": 650,
-      "npm": 626,
-      "openvsx": 3
+      "github": 653,
+      "npm": 630,
+      "openvsx": 1
     },
     "queries": {
       "github": 30,
       "npm": 23,
       "openvsx": 20
     },
-    "requests": 294,
+    "requests": 293,
     "errors": []
   }
 }
