@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "target": 1000,
  "note": "Candidatos pendientes de revisión del owner. Este archivo no publica nada en el catálogo.",
  "pending": [
@@ -5136,6 +5136,33 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "npm-torph",
+   "source": "npm",
+   "title": "torph",
+   "url": "https://www.npmjs.com/package/torph",
+   "repo": "https://github.com/lochie/torph",
+   "homepage": "https://torph.dev",
+   "author": "lochieaxon",
+   "license": "MIT",
+   "category": "code",
+   "summary": "Dependency-free animated text component.",
+   "topics": [
+    "react",
+    "vue",
+    "svelte",
+    "text",
+    "animation",
+    "morph"
+   ],
+   "metrics": {
+    "weekly": 470605,
+    "version": "0.2.0"
+   },
+   "pushedAt": "2026-12-03",
+   "score": 94.3,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "npm-three-globe",
    "source": "npm",
    "title": "three-globe",
@@ -10164,6 +10191,31 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "npm-homebridge-camera-ffmpeg",
+   "source": "npm",
+   "title": "homebridge-camera-ffmpeg",
+   "url": "https://www.npmjs.com/package/homebridge-camera-ffmpeg",
+   "repo": "https://github.com/sunoo/homebridge-camera-ffmpeg",
+   "homepage": "https://github.com/Sunoo/homebridge-camera-ffmpeg#readme",
+   "author": "sunookitsune",
+   "license": "ISC",
+   "category": "video",
+   "summary": "Homebridge Plugin Providing FFmpeg-based Camera Support",
+   "topics": [
+    "homebridge-plugin",
+    "camera",
+    "ffmpeg",
+    "homebridge"
+   ],
+   "metrics": {
+    "weekly": 47715,
+    "version": "3.1.4"
+   },
+   "pushedAt": "2021-12-28",
+   "score": 90.1,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "npm-gl-shader",
    "source": "npm",
    "title": "gl-shader",
@@ -10898,55 +10950,6 @@
     "version": "2.2.0"
    },
    "pushedAt": "2023-09-19",
-   "score": 89.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-jazz-midi",
-   "source": "npm",
-   "title": "jazz-midi",
-   "url": "https://www.npmjs.com/package/jazz-midi",
-   "repo": "https://github.com/jazz-soft/jazz-midi",
-   "homepage": "https://jazz-soft.net",
-   "author": "jazz-soft",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Low-level MIDI support for Node.js",
-   "topics": [
-    "midi",
-    "music",
-    "sound"
-   ],
-   "metrics": {
-    "weekly": 39699,
-    "version": "1.7.9"
-   },
-   "pushedAt": "2023-01-07",
-   "score": 89.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-gl-texture2d",
-   "source": "npm",
-   "title": "gl-texture2d",
-   "url": "https://www.npmjs.com/package/gl-texture2d",
-   "repo": "https://github.com/stackgl/gl-texture2d",
-   "homepage": "https://github.com/stackgl/gl-texture2d#readme",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "WebGL texture wrapper",
-   "topics": [
-    "webgl",
-    "texture",
-    "wrap",
-    "ndarray"
-   ],
-   "metrics": {
-    "weekly": 40051,
-    "version": "2.1.0"
-   },
-   "pushedAt": "2016-11-21",
    "score": 89.7,
    "firstSeen": "2026-12-20"
   },
@@ -13722,6 +13725,31 @@
    "pushedAt": "2026-06-22",
    "score": 75.1,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "gh-opentalker-video-retalking",
+   "source": "github",
+   "title": "video-retalking",
+   "url": "https://github.com/OpenTalker/video-retalking",
+   "repo": "https://github.com/OpenTalker/video-retalking",
+   "homepage": "https://opentalker.github.io/video-retalking/",
+   "author": "OpenTalker",
+   "license": "Apache-2.0",
+   "category": "video",
+   "summary": "[SIGGRAPH Asia 2022] VideoReTalking: Audio-based Lip Synchronization for Talking Head Video Editing In the Wild",
+   "topics": [
+    "lip-synchronization",
+    "siggraph-asia-2022",
+    "talking-head-videos",
+    "video-editing"
+   ],
+   "metrics": {
+    "stars": 7306,
+    "forks": 1044
+   },
+   "pushedAt": "2026-12-24",
+   "score": 75,
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "gh-datajuicer-data-juicer",
@@ -26829,35 +26857,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-ozmartian-vidcutter",
-   "source": "github",
-   "title": "vidcutter",
-   "url": "https://github.com/ozmartian/vidcutter",
-   "repo": "https://github.com/ozmartian/vidcutter",
-   "homepage": "",
-   "author": "ozmartian",
-   "license": "GPL-3.0",
-   "category": "video",
-   "summary": "A modern yet simple multi-platform video cutter and joiner.",
-   "topics": [
-    "appimage",
-    "arch-linux",
-    "cross-platform",
-    "cython",
-    "ffmpeg",
-    "linux",
-    "macos",
-    "mpv"
-   ],
-   "metrics": {
-    "stars": 2003,
-    "forks": 154
-   },
-   "pushedAt": "2026-10-23",
-   "score": 62.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "ovsx-matt-rudge-auto-open-preview-panel",
    "source": "openvsx",
    "title": "Auto Open Preview Panel",
@@ -27141,6 +27140,84 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "npm-jazz-midi",
+   "source": "npm",
+   "title": "jazz-midi",
+   "url": "https://www.npmjs.com/package/jazz-midi",
+   "repo": "https://github.com/jazz-soft/jazz-midi",
+   "homepage": "https://jazz-soft.net",
+   "author": "jazz-soft",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "Low-level MIDI support for Node.js",
+   "topics": [
+    "midi",
+    "music",
+    "sound"
+   ],
+   "metrics": {
+    "weekly": 39699,
+    "version": "1.7.9"
+   },
+   "pushedAt": "2023-01-07",
+   "score": 89.7,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-gl-texture2d",
+   "source": "npm",
+   "title": "gl-texture2d",
+   "url": "https://www.npmjs.com/package/gl-texture2d",
+   "repo": "https://github.com/stackgl/gl-texture2d",
+   "homepage": "https://github.com/stackgl/gl-texture2d#readme",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "textures",
+   "summary": "WebGL texture wrapper",
+   "topics": [
+    "webgl",
+    "texture",
+    "wrap",
+    "ndarray"
+   ],
+   "metrics": {
+    "weekly": 40051,
+    "version": "2.1.0"
+   },
+   "pushedAt": "2016-11-21",
+   "score": 89.7,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-string-apostrophes",
+   "source": "npm",
+   "title": "string-apostrophes",
+   "url": "https://www.npmjs.com/package/string-apostrophes",
+   "repo": "https://github.com/codsen/codsen",
+   "homepage": "https://codsen.com/os/string-apostrophes",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "fonts",
+   "summary": "Comprehensive, HTML-entities-aware tool to typographically-correct the apostrophes and single/double quotes",
+   "topics": [
+    "apostrophe",
+    "apostrophes",
+    "convert",
+    "correct",
+    "fix",
+    "string",
+    "typographical",
+    "typographically"
+   ],
+   "metrics": {
+    "weekly": 36684,
+    "version": "5.0.0"
+   },
+   "pushedAt": "2026-12-23",
+   "score": 89.6,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "id": "npm-distinct-colors",
    "source": "npm",
    "title": "distinct-colors",
@@ -27218,6 +27295,35 @@
    "pushedAt": "2025-04-03",
    "score": 89.4,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-solid-chartjs",
+   "source": "npm",
+   "title": "solid-chartjs",
+   "url": "https://www.npmjs.com/package/solid-chartjs",
+   "repo": "https://github.com/s0ftik3/solid-chartjs",
+   "homepage": "https://github.com/s0ftik3/solid-chartjs#readme",
+   "author": "s0ftik3",
+   "license": "MIT",
+   "category": "code",
+   "summary": "SolidJS components for Chart.js",
+   "topics": [
+    "solid",
+    "solidjs",
+    "solid-js",
+    "solid js",
+    "chart",
+    "chart-js",
+    "chart.js",
+    "solid-chartjs-2"
+   ],
+   "metrics": {
+    "weekly": 33367,
+    "version": "1.3.11"
+   },
+   "pushedAt": "2024-07-14",
+   "score": 89.4,
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "npm-3d-view",
@@ -27351,120 +27457,6 @@
    "pushedAt": "2014-06-19",
    "score": 89.4,
    "firstSeen": "2026-12-23"
-  },
-  {
-   "id": "npm-split-polygon",
-   "source": "npm",
-   "title": "split-polygon",
-   "url": "https://www.npmjs.com/package/split-polygon",
-   "repo": "https://github.com/mikolalysenko/split-polygon",
-   "homepage": "https://github.com/mikolalysenko/split-polygon",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Splits a convex polygon by a plane",
-   "topics": [
-    "split",
-    "polygon",
-    "clip",
-    "sutherland-hodgman",
-    "3d",
-    "2d",
-    "graphics"
-   ],
-   "metrics": {
-    "weekly": 33342,
-    "version": "1.0.0"
-   },
-   "pushedAt": "2014-06-19",
-   "score": 89.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-roamwright",
-   "source": "npm",
-   "title": "roamwright",
-   "url": "https://www.npmjs.com/package/roamwright",
-   "repo": "https://github.com/enestaylan/roamwright",
-   "homepage": "https://github.com/enestaylan/roamwright",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "A procedural worldbuilding engine built on top of Three.js. Generate landscapes with rivers and changing weather, animate crowds, and explore on foot or in flight.",
-   "topics": [
-    "threejs",
-    "three",
-    "procedural",
-    "procedural-generation",
-    "worldbuilding",
-    "world-generation",
-    "terrain",
-    "landscape"
-   ],
-   "metrics": {
-    "weekly": 31169,
-    "version": "0.422.0"
-   },
-   "pushedAt": "2026-12-23",
-   "score": 89.3,
-   "firstSeen": "2026-12-23"
-  },
-  {
-   "id": "npm-mongodb-js-charts-embed-dom",
-   "source": "npm",
-   "title": "@mongodb-js/charts-embed-dom",
-   "url": "https://www.npmjs.com/package/@mongodb-js/charts-embed-dom",
-   "repo": "https://github.com/mongodb-js/charts-embed-sdk",
-   "homepage": "https://www.mongodb.com/products/charts",
-   "author": "mongo-j",
-   "license": "Apache-2.0",
-   "category": "code",
-   "summary": "JavaScript library for embedding MongoDB Charts",
-   "topics": [
-    "mongodb",
-    "charts",
-    "chart",
-    "data",
-    "visualization",
-    "dataviz",
-    "dashboard",
-    "embed"
-   ],
-   "metrics": {
-    "weekly": 32128,
-    "version": "3.3.1"
-   },
-   "pushedAt": "2024-07-12",
-   "score": 89.3,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-spotify-web-api-node",
-   "source": "npm",
-   "title": "spotify-web-api-node",
-   "url": "https://www.npmjs.com/package/spotify-web-api-node",
-   "repo": "https://github.com/thelinmichael/spotify-web-api-node",
-   "homepage": "https://github.com/thelinmichael/spotify-web-api-node",
-   "author": "thelinmichael",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "A Node.js wrapper for Spotify's Web API",
-   "topics": [
-    "spotify",
-    "echonest",
-    "music",
-    "api",
-    "wrapper",
-    "client",
-    "web api"
-   ],
-   "metrics": {
-    "weekly": 31593,
-    "version": "5.0.2"
-   },
-   "pushedAt": "2021-01-24",
-   "score": 89.3,
-   "firstSeen": "2026-12-20"
   }
  ]
 }
