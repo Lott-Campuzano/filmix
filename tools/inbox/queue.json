@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "target": 1000,
  "note": "Candidatos pendientes de revisión del owner. Este archivo no publica nada en el catálogo.",
  "pending": [
@@ -9451,6 +9451,35 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "npm-roamwright",
+   "source": "npm",
+   "title": "roamwright",
+   "url": "https://www.npmjs.com/package/roamwright",
+   "repo": "https://github.com/enestaylan/roamwright",
+   "homepage": "https://enestaylan.github.io/roamwright/",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "textures",
+   "summary": "A generic procedural worldbuilding engine for Three.js, which perfects the capabilities required to create a world: land and water, towns, people and animals, weather, sound and a visitor who walks and flies.",
+   "topics": [
+    "threejs",
+    "three",
+    "procedural",
+    "procedural-generation",
+    "worldbuilding",
+    "world-generation",
+    "terrain",
+    "terrain-generation"
+   ],
+   "metrics": {
+    "weekly": 54692,
+    "version": "0.520.0"
+   },
+   "pushedAt": "2026-12-25",
+   "score": 90.3,
+   "firstSeen": "2026-12-25"
+  },
+  {
    "id": "npm-tonaljs-note",
    "source": "npm",
    "title": "@tonaljs/note",
@@ -10921,35 +10950,6 @@
     "version": "4.0.0"
    },
    "pushedAt": "2024-09-27",
-   "score": 89.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-react-audio-voice-recorder",
-   "source": "npm",
-   "title": "react-audio-voice-recorder",
-   "url": "https://www.npmjs.com/package/react-audio-voice-recorder",
-   "repo": "https://github.com/samhirtarif/react-audio-recorder",
-   "homepage": "https://github.com/samhirtarif/react-audio-recorder#readme",
-   "author": "samhirtarif",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "An audio recording helper for React. Provides a component and a hook to help with audio recording.",
-   "topics": [
-    "react",
-    "reactjs",
-    "nextjs",
-    "audio",
-    "voice",
-    "audio recording",
-    "audio recorder",
-    "voice recording"
-   ],
-   "metrics": {
-    "weekly": 39089,
-    "version": "2.2.0"
-   },
-   "pushedAt": "2023-09-19",
    "score": 89.7,
    "firstSeen": "2026-12-20"
   },
@@ -26391,6 +26391,35 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "gh-cyntler-hamburger-react",
+   "source": "github",
+   "title": "hamburger-react",
+   "url": "https://github.com/cyntler/hamburger-react",
+   "repo": "https://github.com/cyntler/hamburger-react",
+   "homepage": "https://hamburger-react.netlify.app",
+   "author": "cyntler",
+   "license": "MIT",
+   "category": "code",
+   "summary": "Animated hamburger menu icons for React, only 1.4 KB.",
+   "topics": [
+    "animation",
+    "animations",
+    "burger",
+    "burger-menu",
+    "hamburger",
+    "hamburger-menu",
+    "hooks",
+    "icon"
+   ],
+   "metrics": {
+    "stars": 1034,
+    "forks": 41
+   },
+   "pushedAt": "2026-12-25",
+   "score": 62.8,
+   "firstSeen": "2026-12-25"
+  },
+  {
    "id": "gh-libredwg-libredwg",
    "source": "github",
    "title": "libredwg",
@@ -26770,6 +26799,35 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "gh-olaproeis-ferrite",
+   "source": "github",
+   "title": "Ferrite",
+   "url": "https://github.com/OlaProeis/Ferrite",
+   "repo": "https://github.com/OlaProeis/Ferrite",
+   "homepage": "",
+   "author": "OlaProeis",
+   "license": "MIT",
+   "category": "tools",
+   "summary": "A fast, lightweight text editor for Markdown, JSON, YAML, and TOML files. Built with Rust and egui for a native, responsive experience.",
+   "topics": [
+    "cross-platform",
+    "editor",
+    "egui",
+    "json",
+    "markdown",
+    "markdown-editor",
+    "mermaid",
+    "native-app"
+   ],
+   "metrics": {
+    "stars": 1991,
+    "forks": 116
+   },
+   "pushedAt": "2026-12-17",
+   "score": 62.6,
+   "firstSeen": "2026-12-25"
+  },
+  {
    "id": "gh-dominikscholz-walzer",
    "source": "github",
    "title": "walzer",
@@ -26797,64 +26855,6 @@
    "pushedAt": "2026-12-11",
    "score": 62.6,
    "firstSeen": "2026-12-23"
-  },
-  {
-   "id": "gh-qymis-tech-qymcad",
-   "source": "github",
-   "title": "QymCAD",
-   "url": "https://github.com/QymIs-Tech/QymCAD",
-   "repo": "https://github.com/QymIs-Tech/QymCAD",
-   "homepage": "https://cad.qymis.tech",
-   "author": "QymIs-Tech",
-   "license": "AGPL-3.0",
-   "category": "tools",
-   "summary": "Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)",
-   "topics": [
-    "3d-modeling",
-    "3d-printing",
-    "brep",
-    "cad",
-    "cross-platform",
-    "desktop-app",
-    "opencascade",
-    "parametric-cad"
-   ],
-   "metrics": {
-    "stars": 991,
-    "forks": 75
-   },
-   "pushedAt": "2026-12-11",
-   "score": 62.6,
-   "firstSeen": "2026-12-23"
-  },
-  {
-   "id": "gh-tpaviot-pythonocc-core",
-   "source": "github",
-   "title": "pythonocc-core",
-   "url": "https://github.com/tpaviot/pythonocc-core",
-   "repo": "https://github.com/tpaviot/pythonocc-core",
-   "homepage": "",
-   "author": "tpaviot",
-   "license": "LGPL-3.0",
-   "category": "design",
-   "summary": "Python package for 3D geometry CAD/BIM/CAM",
-   "topics": [
-    "3d",
-    "cad",
-    "computer-aided-design",
-    "computer-aided-manufacturing",
-    "opencascade",
-    "python",
-    "pythonocc-core",
-    "webgl"
-   ],
-   "metrics": {
-    "stars": 2012,
-    "forks": 409
-   },
-   "pushedAt": "2026-12-01",
-   "score": 62.6,
-   "firstSeen": "2026-12-20"
   },
   {
    "id": "ovsx-matt-rudge-auto-open-preview-panel",
@@ -27138,6 +27138,35 @@
    "pushedAt": "2023-09-26",
    "score": 57.8,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "npm-react-audio-voice-recorder",
+   "source": "npm",
+   "title": "react-audio-voice-recorder",
+   "url": "https://www.npmjs.com/package/react-audio-voice-recorder",
+   "repo": "https://github.com/samhirtarif/react-audio-recorder",
+   "homepage": "https://github.com/samhirtarif/react-audio-recorder#readme",
+   "author": "samhirtarif",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "An audio recording helper for React. Provides a component and a hook to help with audio recording.",
+   "topics": [
+    "react",
+    "reactjs",
+    "nextjs",
+    "audio",
+    "voice",
+    "audio recording",
+    "audio recorder",
+    "voice recording"
+   ],
+   "metrics": {
+    "weekly": 39089,
+    "version": "2.2.0"
+   },
+   "pushedAt": "2023-09-19",
+   "score": 89.7,
+   "firstSeen": "2026-12-20"
   },
   {
    "id": "npm-jazz-midi",
@@ -27430,33 +27459,6 @@
    "pushedAt": "2015-06-10",
    "score": 89.4,
    "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-extract-frustum-planes",
-   "source": "npm",
-   "title": "extract-frustum-planes",
-   "url": "https://www.npmjs.com/package/extract-frustum-planes",
-   "repo": "https://github.com/mikolalysenko/extract-frustum-planes",
-   "homepage": "https://github.com/mikolalysenko/extract-frustum-planes",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Extracts the planes for a WebGL viewing frustum",
-   "topics": [
-    "view",
-    "frustum",
-    "plane",
-    "extract",
-    "webgl",
-    "3d"
-   ],
-   "metrics": {
-    "weekly": 33213,
-    "version": "1.0.0"
-   },
-   "pushedAt": "2014-06-19",
-   "score": 89.4,
-   "firstSeen": "2026-12-23"
   }
  ]
 }
