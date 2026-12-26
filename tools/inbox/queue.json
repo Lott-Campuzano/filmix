@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "target": 1000,
  "note": "Candidatos pendientes de revisión del owner. Este archivo no publica nada en el catálogo.",
  "pending": [
@@ -25143,6 +25143,35 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "gh-yuxino-mimi",
+   "source": "github",
+   "title": "Mimi",
+   "url": "https://github.com/yuxino/Mimi",
+   "repo": "https://github.com/yuxino/Mimi",
+   "homepage": "https://mimi.yuxino.cn",
+   "author": "yuxino",
+   "license": "MIT",
+   "category": "video",
+   "summary": "Live translated subtitles for videos, streams, and conversations on Windows, macOS, Linux, and Android.",
+   "topics": [
+    "android",
+    "audio-capture",
+    "desktop-app",
+    "linux",
+    "live-captions",
+    "live-translation",
+    "macos",
+    "pipewire"
+   ],
+   "metrics": {
+    "stars": 1266,
+    "forks": 77
+   },
+   "pushedAt": "2026-12-26",
+   "score": 64,
+   "firstSeen": "2026-12-26"
+  },
+  {
    "id": "gh-kaos599-maglev",
    "source": "github",
    "title": "Maglev",
@@ -26770,6 +26799,35 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "gh-qymis-tech-qymcad",
+   "source": "github",
+   "title": "QymCAD",
+   "url": "https://github.com/QymIs-Tech/QymCAD",
+   "repo": "https://github.com/QymIs-Tech/QymCAD",
+   "homepage": "https://cad.qymis.tech",
+   "author": "QymIs-Tech",
+   "license": "AGPL-3.0",
+   "category": "tools",
+   "summary": "Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)",
+   "topics": [
+    "3d-modeling",
+    "3d-printing",
+    "brep",
+    "cad",
+    "cross-platform",
+    "desktop-app",
+    "opencascade",
+    "parametric-cad"
+   ],
+   "metrics": {
+    "stars": 993,
+    "forks": 75
+   },
+   "pushedAt": "2026-12-25",
+   "score": 62.6,
+   "firstSeen": "2026-12-26"
+  },
+  {
    "id": "gh-spacetimee-fusion-jetbrainsmaplemono",
    "source": "github",
    "title": "Fusion-JetBrainsMapleMono",
@@ -26797,64 +26855,6 @@
    "pushedAt": "2026-12-20",
    "score": 62.6,
    "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-olaproeis-ferrite",
-   "source": "github",
-   "title": "Ferrite",
-   "url": "https://github.com/OlaProeis/Ferrite",
-   "repo": "https://github.com/OlaProeis/Ferrite",
-   "homepage": "",
-   "author": "OlaProeis",
-   "license": "MIT",
-   "category": "tools",
-   "summary": "A fast, lightweight text editor for Markdown, JSON, YAML, and TOML files. Built with Rust and egui for a native, responsive experience.",
-   "topics": [
-    "cross-platform",
-    "editor",
-    "egui",
-    "json",
-    "markdown",
-    "markdown-editor",
-    "mermaid",
-    "native-app"
-   ],
-   "metrics": {
-    "stars": 1991,
-    "forks": 116
-   },
-   "pushedAt": "2026-12-17",
-   "score": 62.6,
-   "firstSeen": "2026-12-25"
-  },
-  {
-   "id": "gh-dominikscholz-walzer",
-   "source": "github",
-   "title": "walzer",
-   "url": "https://github.com/DominikScholz/walzer",
-   "repo": "https://github.com/DominikScholz/walzer",
-   "homepage": "https://dominikscholz.github.io/walzer/",
-   "author": "DominikScholz",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-   "topics": [
-    "ai",
-    "audio",
-    "game-audio",
-    "live-coding",
-    "music",
-    "rust",
-    "typescript",
-    "wasm"
-   ],
-   "metrics": {
-    "stars": 1005,
-    "forks": 84
-   },
-   "pushedAt": "2026-12-11",
-   "score": 62.6,
-   "firstSeen": "2026-12-23"
   },
   {
    "id": "ovsx-matt-rudge-auto-open-preview-panel",
