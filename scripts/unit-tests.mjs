@@ -157,8 +157,8 @@ await test("catálogo válido según tools/validate.mjs", () => {
   return `${validation.stats.assets} recursos, ${validation.stats.files} archivos`;
 });
 
-await test("exactamente 1000 recursos y 10 categorías", () => {
-  assert(catalog.assets.length === 1000, `hay ${catalog.assets.length} recursos`);
+await test("al menos 1000 recursos (base íntegra) y 10 categorías", () => {
+  assert(catalog.assets.length >= 1000, `hay ${catalog.assets.length} recursos (mínimo 1000)`);
   const ids = catalog.categories.map((category) => category.id);
   assert(
     ids.length === 10 && CATEGORY_IDS.every((id) => ids.includes(id)),
@@ -312,9 +312,9 @@ await test("font-sources.json: 5 grupos y 99 sitios sin OnlineWebFonts", () => {
 
 await test("registro de permisos y cola diaria coherentes", () => {
   assert(Array.isArray(grants.grants), "grants debe ser un array");
-  assert(queue.target === 1000, `queue.target = ${queue.target}`);
+  assert(queue.target >= 1000 && queue.target <= 2000, `queue.target = ${queue.target}`);
   assert(Array.isArray(queue.pending), "queue.pending debe ser un array");
-  assert(queue.pending.length === 1000, `pending = ${queue.pending.length}`);
+  assert(queue.pending.length <= queue.target, `pending = ${queue.pending.length} > target ${queue.target}`);
   const ids = new Set();
   for (const item of queue.pending) {
     assert(item.id && item.url && item.title && item.summary, `candidato incompleto: ${item.id}`);
@@ -420,6 +420,7 @@ await test("Inter y JetBrains Mono son las únicas fuentes autoalojadas", () => 
 await test("scripts npm de la compuerta declarados", () => {
   const pkg = readJson("package.json");
   for (const name of [
+    "curate:auto",
     "test",
     "test:unit",
     "check:types",
@@ -433,6 +434,40 @@ await test("scripts npm de la compuerta declarados", () => {
     assert(typeof pkg.scripts[name] === "string" && pkg.scripts[name].trim(), `falta script npm: ${name}`);
   }
   return "scripts completos";
+});
+
+await test("curación autónoma bloquea malware, acortadores, XSS, BiDi y licencias cerradas", async () => {
+  const mod = await import("../tools/auto-curate-publish.mjs");
+  const badUrls = [
+    "http://github.com/org/repo",
+    "https://127.0.0.1/tool",
+    "https://192.168.1.10/tool",
+    "https://localhost/tool",
+    "https://xn--pple-43d.com/app",
+    "https://bit.ly/3abcxyz",
+    "https://pastebin.com/raw/abc123",
+    "https://example.org/downloads/setup.exe",
+    "https://example.org/payload.png.ps1",
+    "https://user:pass@example.org/repo",
+  ];
+  for (const url of badUrls) {
+    assert(!mod.validateSafeUrl(url).ok, `debió rechazar URL insegura: ${url}`);
+  }
+  for (const okUrl of [
+    "https://github.com/Genymobile/scrcpy",
+    "https://www.npmjs.com/package/fontkit",
+    "https://open-vsx.org/extension/dbaeumer/vscode-eslint",
+  ]) {
+    assert(mod.validateSafeUrl(okUrl).ok, `debió aceptar URL válida: ${okUrl}`);
+  }
+  assert(!mod.inspectTextSecurity("<script>alert(1)</script>").ok, "debió bloquear XSS");
+  assert(!mod.inspectTextSecurity("texto\u202Eoculto").ok, "debió bloquear spoofing BiDi");
+  assert(!mod.inspectTextSecurity("texto\u0000nulo").ok, "debió bloquear null byte");
+  assert(mod.inspectTextSecurity("Motor 3D libre para gráficos web.").ok, "debió aceptar texto limpio");
+  assert(!mod.normalizeLicenseId("MIT OR Apache-2.0", OPEN_LICENSES).ok, "debió rechazar licencia compuesta");
+  assert(!mod.normalizeLicenseId("Proprietary", OPEN_LICENSES).ok, "debió rechazar licencia propietaria");
+  assert(mod.normalizeLicenseId("Apache-2.0", OPEN_LICENSES).ok, "debió aceptar Apache-2.0");
+  return `${badUrls.length} vectores bloqueados`;
 });
 
 /* Resultado */

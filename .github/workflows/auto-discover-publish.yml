@@ -1,0 +1,137 @@
+name: auto-discover-publish
+
+# Ciclo autónomo diario de FLMX: descubrimiento -> curación segura de 6 capas ->
+# validación -> escaneo Behemoth -> pruebas unitarias -> build -> commit -> GitHub Pages.
+# Elimina aprobaciones manuales manteniendo protección anti-corrupción, anti-malware
+# y métricas verificables en cada ejecución.
+on:
+  schedule:
+    # Cada día a las 04:23 UTC.
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Candidatos pendientes objetivo en la cola (máx. 2000)"
+        required: false
+        default: "1000"
+        type: string
+      max_promote:
+        description: "Máximo de recursos a autopublicar por corrida (1-100)"
+        required: false
+        default: "25"
+        type: string
+      dry_run:
+        description: "Simular sin modificar el catálogo ni desplegar (dry-run)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  discover-curate-verify:
+    name: descubrir, curar, auditar y construir
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      SITE_URL: https://lott-campuzano.github.io
+      BASE_PATH: /filmix
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configurar Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Descubrimiento diario de candidatos abiertos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FLMX_TARGET: ${{ inputs.target || '1000' }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: |
+          if [ "$DRY_RUN" = "1" ]; then
+            node tools/discover-daily.mjs --dry-run
+          else
+            node tools/discover-daily.mjs
+          fi
+
+      - name: Curación autónoma con 6 capas de seguridad y anti-malware
+        env:
+          FLMX_MAX_PROMOTE: ${{ inputs.max_promote || '25' }}
+          FLMX_DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: node tools/auto-curate-publish.mjs
+
+      - name: Validar integridad del catálogo
+        run: npm run validate
+
+      - name: Escaneo anti-malware y supply-chain (Behemoth)
+        run: npm run behemoth:scan
+
+      - name: Pruebas unitarias de negocio y seguridad
+        run: npm run test:unit
+
+      - name: Construir sitio Astro de producción
+        run: npm run build
+
+      - name: Subir métricas de seguridad y curación
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: flmx-curation-metrics
+          path: tools/inbox/curation-metrics.json
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Configurar GitHub Pages
+        if: ${{ inputs.dry_run != true }}
+        uses: actions/configure-pages@v5
+
+      - name: Subir artefacto de GitHub Pages
+        if: ${{ inputs.dry_run != true }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Confirmar y subir catálogo curado a main
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/catalog.json tools/inbox
+          if git diff --cached --quiet; then
+            echo "Sin cambios en catálogo ni inbox."
+          else
+            PROMOTED=$(node -e "const fs=require('node:fs'); const m=JSON.parse(fs.readFileSync('tools/inbox/curation-metrics.json','utf8')); console.log(m.pipeline?.promotedCount ?? 0);")
+            git commit -m "chore(catalog): curación autónoma (+${PROMOTED}) $(date -u +%F)"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi
+
+  deploy:
+    name: publicar en GitHub Pages
+    needs: discover-curate-verify
+    if: ${{ inputs.dry_run != true }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Desplegar sitio verificado en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

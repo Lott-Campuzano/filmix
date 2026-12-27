@@ -202,7 +202,8 @@ runDomain(1, "UX y presupuesto de peso", (t) => {
   const siteJs = size("dist/site.js");
   const bootJs = size("dist/theme-boot.js");
   t("index.html ≤ 120 KB", indexSize <= 120 * 1024, kb(indexSize));
-  t("catálogo ≤ 2.5 MB", catalogSize <= 2.5 * 1024 * 1024, kb(catalogSize));
+  const catalogBudget = Math.max(2.5 * 1024 * 1024, catalog.assets.length * 2800);
+  t("catálogo dentro del presupuesto por recurso", catalogSize <= catalogBudget, `${kb(catalogSize)} / máx. ${kb(catalogBudget)}`);
   t("CSS construido ≤ 120 KB", cssMax <= 120 * 1024 && cssFiles.length > 0, `${cssFiles.length} hoja(s), máx. ${kb(cssMax)}`);
   t("site.js ≤ 40 KB", siteJs <= 40 * 1024, kb(siteJs));
   t("theme-boot.js ≤ 5 KB", bootJs <= 5 * 1024, kb(bootJs));
@@ -236,6 +237,7 @@ runDomain(2, "Calidad de código", (t) => {
     path.join(ROOT, "tools", "validate.mjs"),
     path.join(ROOT, "tools", "catalog.mjs"),
     path.join(ROOT, "tools", "discover-daily.mjs"),
+    path.join(ROOT, "tools", "auto-curate-publish.mjs"),
     path.join(ROOT, "tools", "check-links.mjs"),
     path.join(ROOT, "tools", "behemoth", "bin", "run-qa.mjs"),
     path.join(ROOT, "tools", "behemoth", "bin", "scan-malware.mjs"),
@@ -322,7 +324,8 @@ runDomain(4, "Sostenibilidad y peso", (t) => {
   t("dist ≤ 45 MB", distBytes <= 45 * 1024 * 1024, `${(distBytes / 1024 / 1024).toFixed(2)} MB en ${distFiles.length} archivos`);
   t("archivo mayor ≤ 20 MB", largest <= 20 * 1024 * 1024, kb(largest));
   const publicCatalog = size("dist/catalogo.json");
-  t("catálogo público JSON ≤ 700 KB", publicCatalog <= 700 * 1024, kb(publicCatalog));
+  const publicCatalogBudget = Math.max(700 * 1024, catalog.assets.length * 800);
+  t("catálogo público JSON dentro del presupuesto", publicCatalog <= publicCatalogBudget, `${kb(publicCatalog)} / máx. ${kb(publicCatalogBudget)}`);
 
   const woff2 = walk(DIST, (file) => file.endsWith(".woff2")).map(rel);
   const allowedFonts = /(?:inter|jetbrains-mono)-latin(?:-ext)?\.woff2$/;
@@ -356,36 +359,38 @@ runDomain(4, "Sostenibilidad y peso", (t) => {
 
 /* 5. Escalabilidad */
 runDomain(5, "Escalabilidad y datos", (t) => {
-  t("catálogo con 1000 recursos", catalog.assets.length === 1000, `${catalog.assets.length} recursos`);
+  const assetCount = catalog.assets.length;
+  t("catálogo con al menos 1000 recursos", assetCount >= 1000, `${assetCount} recursos`);
   const ids = catalog.categories.map((category) => category.id);
   t("10 categorías con ids exactos", ids.length === 10 && CATEGORY_IDS.every((id) => ids.includes(id)), ids.join(", "));
 
   const missingPages = catalog.assets.filter((asset) => !fs.existsSync(path.join(DIST, "recurso", asset.id, "index.html")));
-  t("cada recurso tiene ficha estática en dist", missingPages.length === 0, missingPages.length ? `${missingPages.length} faltan (${missingPages[0].id})` : "1000/1000 fichas");
+  t("cada recurso tiene ficha estática en dist", missingPages.length === 0, missingPages.length ? `${missingPages.length} faltan (${missingPages[0].id})` : `${assetCount}/${assetCount} fichas`);
 
   const publicJson = JSON.parse(read("dist/catalogo.json"));
   const publicIds = new Set((publicJson.assets || []).map((asset) => asset.id));
   const missingJson = catalog.assets.filter((asset) => !publicIds.has(asset.id));
-  t("dist/catalogo.json contiene los 1000 recursos", (publicJson.assets || []).length === 1000 && missingJson.length === 0, `${(publicJson.assets || []).length} entradas`);
+  t("dist/catalogo.json contiene todos los recursos", (publicJson.assets || []).length === assetCount && missingJson.length === 0, `${(publicJson.assets || []).length} entradas`);
 
   const cards = (htmlFiles().find((page) => page.rel === "dist/catalogo/index.html").html.match(/data-asset-card(?:\s|>)/g) || []).length;
-  t("catálogo renderiza 1000 tarjetas", cards === 1000, `${cards} tarjetas`);
+  t("catálogo renderiza todas las tarjetas", cards === assetCount, `${cards} tarjetas`);
 
   const sitemap = read("dist/sitemap.xml");
   const locs = new Set([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]));
   const sample = catalog.assets.filter((asset) => !locs.has(`https://lott-campuzano.github.io/filmix/recurso/${asset.id}/`));
-  t("sitemap incluye las 1000 fichas", sample.length === 0 && locs.size === 1008, `${locs.size} URLs, ${sample.length} fichas ausentes`);
+  t("sitemap incluye todas las fichas", sample.length === 0 && locs.size === assetCount + 8, `${locs.size} URLs, ${sample.length} fichas ausentes`);
 
   const queueIssues = [];
-  if (!Array.isArray(queue.pending) || queue.pending.length !== 1000) queueIssues.push(`pending=${queue.pending?.length}`);
+  const queueTarget = Number(queue.target) || 1000;
+  if (!Array.isArray(queue.pending) || queue.pending.length > queueTarget) queueIssues.push(`pending=${queue.pending?.length}`);
   for (const item of queue.pending || []) {
     if (!OPEN_LICENSES.has(item.license)) queueIssues.push(`${item.id}: licencia ${item.license}`);
     if (!isSafeHttpsUrl(item.url)) queueIssues.push(`${item.id}: url ${item.url}`);
   }
-  t("cola con 1000 candidatos abiertos y URLs seguras", queueIssues.length === 0, queueIssues.length ? queueIssues.slice(0, 3).join(" | ") : "1000 candidatos");
+  t("cola con candidatos abiertos y URLs seguras", queueIssues.length === 0, queueIssues.length ? queueIssues.slice(0, 3).join(" | ") : `${queue.pending.length} candidatos`);
   t(
     "latest.json coherente con catálogo y cola",
-    latest.queue?.total === queue.pending.length && latest.catalog?.assets === catalog.assets.length && latest.catalog?.version === catalog.version,
+    latest.queue?.total === queue.pending.length && latest.catalog?.assets === assetCount && latest.catalog?.version === catalog.version,
     `cola ${latest.queue?.total} · catálogo ${latest.catalog?.assets} v${latest.catalog?.version}`,
   );
 });
@@ -748,7 +753,8 @@ runDomain(13, "Caída, respaldo y restauración", (t) => {
   const architecture = read("docs/ARCHITECTURE.md");
   t("fuente única versionada en git", /fuente única/i.test(architecture) && exists("src/data/catalog.json"), "src/data/catalog.json");
 
-  const queueOk = Array.isArray(queue.pending) && queue.pending.length === 1000 && latest.queue?.total === 1000;
+  const queueTarget = Number(queue.target) || 1000;
+  const queueOk = Array.isArray(queue.pending) && queue.pending.length <= queueTarget && latest.queue?.total === queue.pending.length;
   const grantsOk = Array.isArray(grants.grants) && typeof grants.updated === "string";
   t("cola, latest y permisos íntegros", queueOk && grantsOk, `cola ${queue.pending?.length} · permisos ${grants.grants?.length}`);
 

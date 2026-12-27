@@ -1,9 +1,9 @@
 name: discover-daily
 
+# Modo manual solo-cola (sin autopublicación).
+# El ciclo autónomo diario (04:23 UTC) vive en .github/workflows/auto-discover-publish.yml
+# para evitar ejecuciones duplicadas o conflictos sobre tools/inbox/.
 on:
-  schedule:
-    # Cada día a las 04:23 UTC.
-    - cron: "23 4 * * *"
   workflow_dispatch:
     inputs:
       target:
