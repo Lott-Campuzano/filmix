@@ -1,0 +1,628 @@
+{
+  "version": 1,
+  "timestamp": "2026-12-27T00:17:21.812Z",
+  "dryRun": true,
+  "networkVerified": false,
+  "config": {
+    "maxPromote": 25,
+    "minScore": 80,
+    "httpTimeoutMs": 8000,
+    "maxRedirects": 4
+  },
+  "integrity": {
+    "baselineCount": 1000,
+    "finalCount": 1000,
+    "delta": 0,
+    "catalogSha256Before": "512de4da39e9c93cca441dd4e183a9d30b0d16f4083dad23d9760e8462eacf62",
+    "catalogSha256After": "512de4da39e9c93cca441dd4e183a9d30b0d16f4083dad23d9760e8462eacf62",
+    "validationPassed": true,
+    "validationErrors": 0,
+    "validationWarnings": 0,
+    "rolledBack": false
+  },
+  "pipeline": {
+    "inboxScanned": 1000,
+    "passedLayerA_schema": 994,
+    "passedLayerB_license": 994,
+    "passedLayerC_staticSecurity": 992,
+    "passedLayerD_qualityThreshold": 746,
+    "liveHttpChecked": 0,
+    "liveHttpPassed": 0,
+    "promotedCount": 25,
+    "deferredByCapCount": 721,
+    "rejectedTotal": 254,
+    "quarantinedSecurityCount": 8,
+    "averagePromotedScore": 98.5,
+    "averageScannedScore": 85
+  },
+  "rejectedByLayer": {
+    "layerA_schema_corruption": 4,
+    "layerB_license_gate": 0,
+    "layerC_malware_url_defense": 4,
+    "layerD_quality_score": 246
+  },
+  "rejectedBreakdown": {
+    "quality_below_threshold": 246,
+    "security_xss_or_injection_payload": 2,
+    "schema_duplicate_title": 4,
+    "security_url_shortener": 1,
+    "security_paste_or_drop_host": 1
+  },
+  "promoted": [
+    {
+      "candidateId": "gh-google-material-design-icons",
+      "catalogId": "design-material-design-icons",
+      "title": "material-design-icons",
+      "category": "design",
+      "license": "Apache-2.0",
+      "source": "github",
+      "url": "https://github.com/google/material-design-icons",
+      "curationScore": 100,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-google-filament",
+      "catalogId": "design-filament",
+      "title": "filament",
+      "category": "design",
+      "license": "Apache-2.0",
+      "source": "github",
+      "url": "https://github.com/google/filament",
+      "curationScore": 100,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-ionic-team-ionicons",
+      "catalogId": "design-ionicons",
+      "title": "ionicons",
+      "category": "design",
+      "license": "MIT",
+      "source": "github",
+      "url": "https://github.com/ionic-team/ionicons",
+      "curationScore": 100,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-frappe-charts",
+      "catalogId": "design-charts",
+      "title": "charts",
+      "category": "design",
+      "license": "MIT",
+      "source": "github",
+      "url": "https://github.com/frappe/charts",
+      "curationScore": 100,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-lipis-flag-icons",
+      "catalogId": "design-flag-icons",
+      "title": "flag-icons",
+      "category": "design",
+      "license": "MIT",
+      "source": "github",
+      "url": "https://github.com/lipis/flag-icons",
+      "curationScore": 100,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-devicons-devicon",
+      "catalogId": "design-devicon",
+      "title": "devicon",
+      "category": "design",
+      "license": "MIT",
+      "source": "github",
+      "url": "https://github.com/devicons/devicon",
+      "curationScore": 100,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-antvis-g2",
+      "catalogId": "design-g2",
+      "title": "G2",
+      "category": "design",
+      "license": "MIT",
+      "source": "github",
+      "url": "https://github.com/antvis/G2",
+      "curationScore": 100,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-jacomyal-sigma-js",
+      "catalogId": "code-sigma-js",
+      "title": "sigma.js",
+      "category": "code",
+      "license": "MIT",
+      "source": "github",
+      "url": "https://github.com/jacomyal/sigma.js",
+      "curationScore": 100,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-microsoft-fluentui-system-icons",
+      "catalogId": "design-fluentui-system-icons",
+      "title": "fluentui-system-icons",
+      "category": "design",
+      "license": "MIT",
+      "source": "github",
+      "url": "https://github.com/microsoft/fluentui-system-icons",
+      "curationScore": 100,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-carguo-gsyvideoplayer",
+      "catalogId": "video-gsyvideoplayer",
+      "title": "GSYVideoPlayer",
+      "category": "video",
+      "license": "Apache-2.0",
+      "source": "github",
+      "url": "https://github.com/CarGuo/GSYVideoPlayer",
+      "curationScore": 100,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "npm-react-konva",
+      "catalogId": "design-react-konva",
+      "title": "react-konva",
+      "category": "design",
+      "license": "MIT",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/react-konva",
+      "curationScore": 99,
+      "scoreBreakdown": {
+        "origin": 14,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "npm-hugeicons-react",
+      "catalogId": "design-hugeicons-react",
+      "title": "@hugeicons/react",
+      "category": "design",
+      "license": "MIT",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/@hugeicons/react",
+      "curationScore": 99,
+      "scoreBreakdown": {
+        "origin": 14,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "npm-tw-animate-css",
+      "catalogId": "code-tw-animate-css",
+      "title": "tw-animate-css",
+      "category": "code",
+      "license": "MIT",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/tw-animate-css",
+      "curationScore": 98,
+      "scoreBreakdown": {
+        "origin": 14,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 14,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "npm-slate-react",
+      "catalogId": "tools-slate-react",
+      "title": "slate-react",
+      "category": "tools",
+      "license": "MIT",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/slate-react",
+      "curationScore": 98,
+      "scoreBreakdown": {
+        "origin": 14,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 14,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-genymobile-scrcpy",
+      "catalogId": "video-scrcpy",
+      "title": "scrcpy",
+      "category": "video",
+      "license": "Apache-2.0",
+      "source": "github",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "curationScore": 98,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 13,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-mingrammer-diagrams",
+      "catalogId": "tools-diagrams",
+      "title": "diagrams",
+      "category": "tools",
+      "license": "MIT",
+      "source": "github",
+      "url": "https://github.com/mingrammer/diagrams",
+      "curationScore": 98,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 8,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-subframe7536-maple-font",
+      "catalogId": "font-maple-font",
+      "title": "maple-font",
+      "category": "fonts",
+      "license": "OFL-1.1",
+      "source": "github",
+      "url": "https://github.com/subframe7536/maple-font",
+      "curationScore": 98,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 8,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-be5invis-iosevka",
+      "catalogId": "font-iosevka",
+      "title": "Iosevka",
+      "category": "fonts",
+      "license": "OFL-1.1",
+      "source": "github",
+      "url": "https://github.com/be5invis/Iosevka",
+      "curationScore": 98,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 13,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "gh-alexxit-go2rtc",
+      "catalogId": "video-go2rtc",
+      "title": "go2rtc",
+      "category": "video",
+      "license": "MIT",
+      "source": "github",
+      "url": "https://github.com/AlexxIT/go2rtc",
+      "curationScore": 98,
+      "scoreBreakdown": {
+        "origin": 15,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 8,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "npm-fontkit",
+      "catalogId": "font-fontkit",
+      "title": "fontkit",
+      "category": "fonts",
+      "license": "MIT",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/fontkit",
+      "curationScore": 97,
+      "scoreBreakdown": {
+        "origin": 14,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 13,
+        "relevance": 10,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "npm-bezier-easing",
+      "catalogId": "code-bezier-easing",
+      "title": "bezier-easing",
+      "category": "code",
+      "license": "MIT",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/bezier-easing",
+      "curationScore": 97,
+      "scoreBreakdown": {
+        "origin": 14,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 8,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "npm-chenglou-pretext",
+      "catalogId": "design-chenglou-pretext",
+      "title": "@chenglou/pretext",
+      "category": "design",
+      "license": "MIT",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/@chenglou/pretext",
+      "curationScore": 97,
+      "scoreBreakdown": {
+        "origin": 14,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 15,
+        "relevance": 8,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "npm-railroad-diagrams",
+      "catalogId": "design-railroad-diagrams",
+      "title": "railroad-diagrams",
+      "category": "design",
+      "license": "MIT",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/railroad-diagrams",
+      "curationScore": 96,
+      "scoreBreakdown": {
+        "origin": 14,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 14,
+        "relevance": 8,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "npm-music-metadata",
+      "catalogId": "audio-music-metadata",
+      "title": "music-metadata",
+      "category": "audio",
+      "license": "MIT",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/music-metadata",
+      "curationScore": 96,
+      "scoreBreakdown": {
+        "origin": 14,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 14,
+        "relevance": 8,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    },
+    {
+      "candidateId": "npm-loaders-gl-loader-utils",
+      "catalogId": "design-loaders-gl-loader-utils",
+      "title": "@loaders.gl/loader-utils",
+      "category": "design",
+      "license": "MIT",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/@loaders.gl/loader-utils",
+      "curationScore": 96,
+      "scoreBreakdown": {
+        "origin": 14,
+        "traction": 25,
+        "freshness": 15,
+        "license": 10,
+        "metadata": 14,
+        "relevance": 8,
+        "network": 10
+      },
+      "httpStatus": null,
+      "networkVerified": false
+    }
+  ],
+  "quarantinedSample": [
+    {
+      "candidateId": "npm-ngx-echarts",
+      "title": "ngx-echarts",
+      "layer": "layerC_malware_url_defense",
+      "reason": "security_xss_or_injection_payload"
+    },
+    {
+      "candidateId": "npm-ng-icons-core",
+      "title": "@ng-icons/core",
+      "layer": "layerC_malware_url_defense",
+      "reason": "security_xss_or_injection_payload"
+    },
+    {
+      "candidateId": "ovsx-dbaeumer-vscode-eslint",
+      "title": "ESLint",
+      "layer": "layerA_schema_corruption",
+      "reason": "schema_duplicate_title"
+    },
+    {
+      "candidateId": "ovsx-bradlc-vscode-tailwindcss",
+      "title": "Tailwind CSS IntelliSense",
+      "layer": "layerA_schema_corruption",
+      "reason": "schema_duplicate_title"
+    },
+    {
+      "candidateId": "gh-markedit-app-markedit",
+      "title": "MarkEdit",
+      "layer": "layerC_malware_url_defense",
+      "reason": "security_url_shortener"
+    },
+    {
+      "candidateId": "gh-idreesinc-monocraft",
+      "title": "Monocraft",
+      "layer": "layerC_malware_url_defense",
+      "reason": "security_paste_or_drop_host"
+    },
+    {
+      "candidateId": "ovsx-arcticicestudio-nord-visual-studio-code",
+      "title": "Nord",
+      "layer": "layerA_schema_corruption",
+      "reason": "schema_duplicate_title"
+    },
+    {
+      "candidateId": "ovsx-laurenttreguier-vscode-simple-icons",
+      "title": "Simple icons",
+      "layer": "layerA_schema_corruption",
+      "reason": "schema_duplicate_title"
+    }
+  ]
+}
