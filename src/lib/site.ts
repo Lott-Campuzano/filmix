@@ -10,7 +10,7 @@ export const site = {
   repo: "Lott-Campuzano/filmix",
   branch: "main",
   author: "Lott-Campuzano",
-  contactEmail: import.meta.env.PUBLIC_FLMX_EMAIL ?? "",
+  contactEmail: import.meta.env.PUBLIC_FLMX_EMAIL ?? "lott-campuzano@proton.me",
   requests: {
     uploads: true,
     licenses: true,
@@ -24,6 +24,7 @@ export const navigation = [
   { href: "/como-funciona", label: "Cómo funciona" },
   { href: "/gracias", label: "Gracias" },
   { href: "/pedir", label: "Pedir" },
+  { href: "/ayuda", label: "Ayuda" },
 ] as const;
 
 export const footerNav = [
@@ -46,6 +47,7 @@ export const footerNav = [
       { href: "/gracias", label: "Agradecimientos" },
       { href: "/legal", label: "Licencias y normas" },
       { href: "/pedir", label: "Pedir un recurso" },
+      { href: "/ayuda", label: "Ayuda" },
     ],
   },
   {

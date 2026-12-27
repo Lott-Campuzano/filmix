@@ -1,0 +1,176 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { asset, href } from "../lib/paths";
+
+const issues = [
+  {
+    q: "npm run test:unit falla por una palabra de marca no permitida",
+    a: "FLMX aplica una regla estricta de identidad: usa siempre FLMX en textos, datos y documentación (la ruta del repositorio en GitHub puede aparecer en minúsculas).",
+  },
+  {
+    q: "La curación autónoma rechaza una URL o candidato",
+    a: "El validador de seguridad (tools/auto-curate-publish.mjs) bloquea HTTP sin TLS, acortadores, IPs privadas, punycode/IDN, caracteres BiDi, extensiones ejecutables y licencias no abiertas. Reemplaza el enlace por la fuente oficial HTTPS.",
+  },
+  {
+    q: "El build falla por fuentes no permitidas en public/assets/fonts/",
+    a: "Solo se permiten las 4 variantes autoalojadas de Inter y JetBrains Mono (inter-latin, inter-latin-ext, jetbrains-mono-latin, jetbrains-mono-latin-ext en woff2). No añadas fuentes externas ni Google Fonts.",
+  },
+  {
+    q: "qa-suite.mjs reporta error de CSP o script inline",
+    a: "La política CSP usa script-src 'self'. Mueve cualquier lógica cliente a un archivo .js bajo public/scripts/ y cárgalo con defer, sin atributos onclick/oninput inline.",
+  },
+  {
+    q: "El catálogo o la consola /owner no muestran cambios recientes",
+    a: "Verifica que tools/inbox/queue.json y src/data/catalog.json pasen node tools/validate.mjs, y limpia la caché local del navegador si ves datos previos.",
+  },
+  {
+    q: "Mi kit guardado o tema claro/oscuro no persiste",
+    a: "FLMX no usa cookies ni trackers; todo se guarda en localStorage. Comprueba que el navegador no esté en modo privado ni bloquee almacenamiento del sitio.",
+  },
+  {
+    q: "¿Cómo corrijo un crédito o licencia equivocada?",
+    a: "Las correcciones de atribución tienen prioridad. Abre un Issue en GitHub o escribe al correo oficial indicando el id de la ficha y la fuente verificada.",
+  },
+  {
+    q: "La compuerta local npm run behemoth:verify devuelve fallo",
+    a: "Revisa primero node scripts/unit-tests.mjs y node tools/validate.mjs para localizar el dominio exacto (URLs inseguras, archivos faltantes en public/ o README.md ausente en la carpeta del recurso).",
+  },
+];
+---
+
+<BaseLayout
+  title="Ayuda y solución de problemas"
+  description="Centro de ayuda de FLMX: Getting Started, curación autónoma, pruebas de seguridad, preguntas frecuentes y canales oficiales de contacto."
+>
+  <header class="page-head">
+    <div class="shell page-head-inner">
+      <div>
+        <p class="kicker">Autoservicio · FLMX</p>
+        <h1 class="title-xl mt-4">Ayuda y solución de problemas.</h1>
+      </div>
+      <p class="lede">
+        Guía completa para ejecutar FLMX en local, usar el flujo de curación autónoma y resolver fallos de validación, seguridad o licencias sin necesidad de soporte.
+      </p>
+    </div>
+  </header>
+
+  <section class="shell section" id="primeros-pasos">
+    <div class="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
+      <div>
+        <p class="kicker">Getting Started</p>
+        <h2 class="title-lg mt-3">Arranque rápido</h2>
+        <p class="mt-4 text-sm leading-relaxed text-muted">
+          Todo el catálogo, las fuentes y los permisos viven en JSON versionado dentro del repositorio. Consulta también el manual extendido en GitHub.
+        </p>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <a class="btn btn-primary" href="https://github.com/Lott-Campuzano/filmix/blob/main/docs/DOCUMENTACION.md" target="_blank" rel="noopener noreferrer">
+            Manual completo ↗
+          </a>
+          <a class="btn btn-ghost" href={href("/como-funciona")}>
+            Cómo funciona
+          </a>
+        </div>
+      </div>
+      <div class="card p-5 overflow-x-auto">
+        <pre class="font-mono text-xs leading-relaxed"><code>git clone https://github.com/Lott-Campuzano/filmix.git
+cd filmix
+npm install
+node tools/validate.mjs
+npm run test:unit
+npm run behemoth:verify
+npm run dev</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-y border-line bg-panel">
+    <div class="shell section" id="problemas">
+      <div class="section-head">
+        <div>
+          <p class="kicker">Diagnóstico</p>
+          <h2 class="title-lg mt-3">Problemas comunes y soluciones</h2>
+        </div>
+        <p class="max-w-md text-sm leading-relaxed text-muted">
+          Filtra por síntoma, archivo o comando y despliega cada entrada para resolverlo paso a paso.
+        </p>
+      </div>
+
+      <div class="mt-6 flex flex-wrap items-center gap-3">
+        <label class="sr-only" for="help-filter">Filtrar problemas de FLMX</label>
+        <input
+          id="help-filter"
+          type="search"
+          placeholder="Filtrar: CSP, fuentes, URL, licencia, kit, build, atribución…"
+          autocomplete="off"
+          class="flex-1 min-w-[240px] rounded-md border border-line bg-bg px-3 py-2 text-sm text-fg"
+        />
+        <button id="help-clear" type="button" class="btn btn-ghost">Limpiar</button>
+        <p id="help-count" class="font-mono text-xs text-muted" aria-live="polite">{issues.length} soluciones disponibles</p>
+      </div>
+
+      <div class="mt-6 grid gap-3">
+        {issues.map((item, idx) => (
+          <details class="card p-4" data-help-item open={idx === 0}>
+            <summary class="cursor-pointer font-semibold text-sm text-fg">{item.q}</summary>
+            <p class="mt-3 border-t border-line pt-3 text-sm leading-relaxed text-muted">{item.a}</p>
+          </details>
+        ))}
+      </div>
+      <p id="help-empty" class="mt-4 text-sm text-muted" hidden>
+        No hay coincidencias con ese filtro. Prueba otro término o abre un Issue en GitHub.
+      </p>
+    </div>
+  </section>
+
+  <section class="shell section" id="autodiagnostico">
+    <p class="kicker">Checklist</p>
+    <h2 class="title-lg mt-3">Autodiagnóstico en 5 pasos</h2>
+    <ol class="mt-5 grid gap-3 max-w-3xl text-sm leading-relaxed text-muted list-decimal pl-5">
+      <li>Ejecuta <code>node tools/validate.mjs</code> para validar JSON y rutas en <code>public/</code>.</li>
+      <li>Corre <code>npm run test:unit</code> y confirma que todas las pruebas unitarias aprueban.</li>
+      <li>Ejecuta <code>npm run behemoth:verify</code> si modificaste scripts, datos o archivos públicos.</li>
+      <li>Verifica que <code>public/assets/fonts/</code> conserve únicamente los 4 archivos de Inter y JetBrains Mono.</li>
+      <li>Antes de subir un cambio, ejecuta <code>npm run build</code> y revisa que no haya scripts inline nuevos.</li>
+    </ol>
+  </section>
+
+  <section class="shell section" id="contacto">
+    <div class="section-head">
+      <div>
+        <p class="kicker">Contacto oficial</p>
+        <h2 class="title-lg mt-3">Únicos medios de contacto</h2>
+      </div>
+      <p class="max-w-md text-sm leading-relaxed text-muted">
+        Si el problema continúa tras revisar el checklist, usa únicamente GitHub Issues o correo electrónico.
+      </p>
+    </div>
+
+    <div class="mt-6 grid gap-4 md:grid-cols-2">
+      <article class="card p-6 grid gap-4 content-start">
+        <h3 class="text-lg font-semibold text-fg">Abrir un Issue en GitHub</h3>
+        <p class="text-sm leading-relaxed text-muted">
+          Para fallos reproducibles, correcciones de atribución/licencia o propuestas de recursos abiertos.
+        </p>
+        <div>
+          <a class="btn btn-primary" href="https://github.com/Lott-Campuzano/filmix/issues/new" target="_blank" rel="noopener noreferrer">
+            Abrir Issue en GitHub ↗
+          </a>
+        </div>
+      </article>
+
+      <article class="card p-6 grid gap-4 content-start">
+        <h3 class="text-lg font-semibold text-fg">Escribir por correo</h3>
+        <p class="text-sm leading-relaxed text-muted">
+          Para consultas directas, avisos de seguridad o reportes privados relacionados con FLMX.
+        </p>
+        <div>
+          <a class="btn btn-ghost" href="mailto:lott-campuzano@proton.me?subject=%5BFLMX%5D%20Ayuda">
+            lott-campuzano@proton.me
+          </a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <script defer src={asset("/scripts/help-filter.js")}></script>
+</BaseLayout>
