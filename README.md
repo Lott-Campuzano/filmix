@@ -239,6 +239,14 @@ FLMX is the project's sole name. Cited trademarks and resources belong to their 
 
 <a id="español"></a>
 
+### Documentation & Help
+
+- **Full manual (Getting Started → Troubleshooting):** [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md)
+- **Interactive Help page:** <https://lott-campuzano.github.io/filmix/ayuda>
+- **Contact (only official channels):**
+  - Open a GitHub Issue: <https://github.com/Lott-Campuzano/filmix/issues/new>
+  - Email: <mailto:lott-campuzano@proton.me> (`lott-campuzano@proton.me`)
+
 ## Español
 
 **Archivo abierto de recursos para creativos e ingenieros.**
@@ -465,3 +473,11 @@ Checklist detallada en [`docs/PUBLISHING.md`](docs/PUBLISHING.md).
 ### Marcas
 
 FLMX es el único nombre del proyecto. Las marcas y recursos citados pertenecen a sus titulares; se usan con fines de atribución y enlace. FLMX no está afiliado a ellos.
+
+### Documentación y Ayuda
+
+- **Manual completo (Getting Started → Problemas y soluciones):** [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md)
+- **Página de ayuda interactiva:** <https://lott-campuzano.github.io/filmix/ayuda>
+- **Contacto (únicos medios oficiales):**
+  - Abrir un Issue en GitHub: <https://github.com/Lott-Campuzano/filmix/issues/new>
+  - Correo electrónico: <mailto:lott-campuzano@proton.me> (`lott-campuzano@proton.me`)
