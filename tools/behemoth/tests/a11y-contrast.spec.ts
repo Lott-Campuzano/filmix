@@ -85,11 +85,11 @@ test.describe("Accesibilidad, Contraste Dual WCAG/APCA y Responsividad", () => {
     await expect(page.getByRole("status").filter({ hasText: /Pigmento|contraste|seguridad/i }).first()).toBeVisible();
   });
 
-  test("skip-link, Escape y ausencia de desbordamiento horizontal en el viewport actual", async ({ page }) => {
+  test("sin skip-link, Escape y ausencia de desbordamiento horizontal en el viewport actual", async ({ page }) => {
     await page.goto("/");
 
-    const skipLink = page.locator('a[href="#contenido"]');
-    await expect(skipLink).toHaveCount(1);
+    const skipLink = page.locator('.skip-link');
+    await expect(skipLink).toHaveCount(0);
 
     const overflow = await page.evaluate(() => ({
       scrollWidth: document.documentElement.scrollWidth,

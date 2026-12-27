@@ -1,6 +1,6 @@
 ---
 import { navigation, site } from "../lib/site";
-import { href, stripBase } from "../lib/paths";
+import { asset, href, stripBase } from "../lib/paths";
 
 const pathname = stripBase(Astro.url.pathname);
 const isActive = (target: string) =>
@@ -13,7 +13,8 @@ const isActive = (target: string) =>
 
   <div class="shell site-header-inner">
     <a href={href("/")} class="brand" aria-label={`${site.name}, inicio`}>
-      FLMX<span class="brand-dot" aria-hidden="true"></span>
+      <img src={asset("/favicon.svg")} alt="" width="28" height="28" class="brand-icon" />
+      <span>FLMX</span><span class="brand-dot" aria-hidden="true"></span>
     </a>
 
     <nav class="nav" aria-label="Navegación principal">
