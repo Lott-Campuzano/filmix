@@ -579,8 +579,8 @@ runDomain(9, "Accesibilidad estática", (t) => {
   const h1Bad = pages.filter((page) => (page.html.match(/<h1\b/g) || []).length !== 1).map((page) => page.rel);
   t("exactamente un h1 por página", h1Bad.length === 0, h1Bad.length ? `${h1Bad.length} páginas` : `${pages.length} páginas`);
 
-  const mainBad = pages.filter((page) => !/<main\b[^>]*id="contenido"/.test(page.html) || !/class="skip-link" href="#contenido"/.test(page.html)).map((page) => page.rel);
-  t("main#contenido y skip-link en todas las páginas", mainBad.length === 0, mainBad.length ? `${mainBad.length} páginas` : `${pages.length} páginas`);
+  const mainBad = pages.filter((page) => !/<main\b[^>]*id="contenido"/.test(page.html)).map((page) => page.rel);
+  t("main#contenido en todas las páginas", mainBad.length === 0, mainBad.length ? `${mainBad.length} páginas` : `${pages.length} páginas`);
 
   const imgNoAlt = pages.filter((page) => (page.html.match(/<img\b[^>]*>/g) || []).some((tag) => !/\balt=/.test(tag))).map((page) => page.rel);
   t("toda imagen tiene atributo alt", imgNoAlt.length === 0, imgNoAlt.length ? `${imgNoAlt.length} páginas` : "todas");

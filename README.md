@@ -1,3 +1,5 @@
+<p align="center"><img src="public/favicon.svg" width="84" height="84" alt="FLMX" /></p>
+
 # FLMX
 
 [English](#english) · [Español](#español) · [Live Site](https://lott-campuzano.github.io/filmix/)

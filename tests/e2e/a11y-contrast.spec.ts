@@ -137,17 +137,9 @@ test.describe("accesibilidad y contraste", () => {
     }
   });
 
-  test("skip-link recibe el primer Tab y salta a #contenido", async ({ page }) => {
+  test("sin skip-link: el contenido principal existe y no hay enlace de salto", async ({ page }) => {
     await page.goto("./");
-    await page.keyboard.press("Tab");
-    const focused = await page.evaluate(() => ({
-      className: document.activeElement?.className || "",
-      text: (document.activeElement?.textContent || "").trim(),
-    }));
-    expect(focused.className).toContain("skip-link");
-    expect(focused.text).toContain("Saltar al contenido");
-    await page.keyboard.press("Enter");
-    await expect(page).toHaveURL(/#contenido$/);
+    await expect(page.locator(".skip-link")).toHaveCount(0);
     await expect(page.locator("main#contenido")).toBeVisible();
   });
 
