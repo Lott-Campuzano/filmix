@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "timestamp": "2026-12-27T00:17:21.812Z",
-  "dryRun": true,
-  "networkVerified": false,
+  "timestamp": "2026-12-27T11:20:04.891Z",
+  "dryRun": false,
+  "networkVerified": true,
   "config": {
     "maxPromote": 25,
     "minScore": 80,
@@ -11,10 +11,10 @@
   },
   "integrity": {
     "baselineCount": 1000,
-    "finalCount": 1000,
-    "delta": 0,
-    "catalogSha256Before": "512de4da39e9c93cca441dd4e183a9d30b0d16f4083dad23d9760e8462eacf62",
-    "catalogSha256After": "512de4da39e9c93cca441dd4e183a9d30b0d16f4083dad23d9760e8462eacf62",
+    "finalCount": 1025,
+    "delta": 25,
+    "catalogSha256Before": "5b22f00be96eede4a1be03c506fefabe2509d581fdb552d78b238f3ef8f0e875",
+    "catalogSha256After": "0f920587f7fd810854c6edd5695a4c58ffd9098b69ebc318511cec35b5427a29",
     "validationPassed": true,
     "validationErrors": 0,
     "validationWarnings": 0,
@@ -25,24 +25,24 @@
     "passedLayerA_schema": 994,
     "passedLayerB_license": 994,
     "passedLayerC_staticSecurity": 992,
-    "passedLayerD_qualityThreshold": 746,
-    "liveHttpChecked": 0,
-    "liveHttpPassed": 0,
+    "passedLayerD_qualityThreshold": 748,
+    "liveHttpChecked": 25,
+    "liveHttpPassed": 25,
     "promotedCount": 25,
-    "deferredByCapCount": 721,
-    "rejectedTotal": 254,
+    "deferredByCapCount": 723,
+    "rejectedTotal": 252,
     "quarantinedSecurityCount": 8,
     "averagePromotedScore": 98.5,
-    "averageScannedScore": 85
+    "averageScannedScore": 85.1
   },
   "rejectedByLayer": {
     "layerA_schema_corruption": 4,
     "layerB_license_gate": 0,
     "layerC_malware_url_defense": 4,
-    "layerD_quality_score": 246
+    "layerD_quality_score": 244
   },
   "rejectedBreakdown": {
-    "quality_below_threshold": 246,
+    "quality_below_threshold": 244,
     "security_xss_or_injection_payload": 2,
     "schema_duplicate_title": 4,
     "security_url_shortener": 1,
@@ -67,8 +67,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-google-filament",
@@ -88,8 +88,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-ionic-team-ionicons",
@@ -109,8 +109,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-frappe-charts",
@@ -130,8 +130,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-lipis-flag-icons",
@@ -151,8 +151,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-devicons-devicon",
@@ -172,8 +172,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-antvis-g2",
@@ -193,8 +193,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-jacomyal-sigma-js",
@@ -214,8 +214,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-microsoft-fluentui-system-icons",
@@ -235,8 +235,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-carguo-gsyvideoplayer",
@@ -256,8 +256,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "npm-react-konva",
@@ -277,8 +277,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "npm-hugeicons-react",
@@ -298,8 +298,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "npm-tw-animate-css",
@@ -319,8 +319,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "npm-slate-react",
@@ -340,8 +340,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-genymobile-scrcpy",
@@ -361,8 +361,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-mingrammer-diagrams",
@@ -382,8 +382,8 @@
         "relevance": 8,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-subframe7536-maple-font",
@@ -403,8 +403,8 @@
         "relevance": 8,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-be5invis-iosevka",
@@ -424,8 +424,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "gh-alexxit-go2rtc",
@@ -445,8 +445,8 @@
         "relevance": 8,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "npm-fontkit",
@@ -466,8 +466,8 @@
         "relevance": 10,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "npm-bezier-easing",
@@ -487,8 +487,8 @@
         "relevance": 8,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "npm-chenglou-pretext",
@@ -508,8 +508,8 @@
         "relevance": 8,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "npm-railroad-diagrams",
@@ -529,8 +529,8 @@
         "relevance": 8,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "npm-music-metadata",
@@ -550,8 +550,8 @@
         "relevance": 8,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     },
     {
       "candidateId": "npm-loaders-gl-loader-utils",
@@ -571,8 +571,8 @@
         "relevance": 8,
         "network": 10
       },
-      "httpStatus": null,
-      "networkVerified": false
+      "httpStatus": 200,
+      "networkVerified": true
     }
   ],
   "quarantinedSample": [

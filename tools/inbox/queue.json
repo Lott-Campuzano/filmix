@@ -1,66 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "target": 1000,
- "note": "Candidatos pendientes de revisión del owner. Este archivo no publica nada en el catálogo.",
+ "note": "Cola de descubrimiento diario gestionada por el pipeline autónomo de curación y seguridad de FLMX.",
  "pending": [
-  {
-   "id": "npm-fontkit",
-   "source": "npm",
-   "title": "fontkit",
-   "url": "https://www.npmjs.com/package/fontkit",
-   "repo": "https://github.com/foliojs/fontkit",
-   "homepage": "https://github.com/foliojs/fontkit#readme",
-   "author": "blikblum-dev",
-   "license": "MIT",
-   "category": "fonts",
-   "summary": "An advanced font engine for Node and the browser",
-   "topics": [
-    "opentype",
-    "font",
-    "typography",
-    "subset",
-    "emoji",
-    "glyph",
-    "layout"
-   ],
-   "metrics": {
-    "weekly": 32686024,
-    "version": "3.1.1"
-   },
-   "pushedAt": "2026-12-15",
-   "score": 100,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-tw-animate-css",
-   "source": "npm",
-   "title": "tw-animate-css",
-   "url": "https://www.npmjs.com/package/tw-animate-css",
-   "repo": "https://github.com/wombosvideo/tw-animate-css",
-   "homepage": "https://github.com/Wombosvideo/tw-animate-css#readme",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "code",
-   "summary": "TailwindCSS v4.0 compatible replacement for `tailwindcss-animate`.",
-   "topics": [
-    "accordion",
-    "animate",
-    "animation",
-    "bits-ui",
-    "collapsible",
-    "css",
-    "fades",
-    "opacity"
-   ],
-   "metrics": {
-    "weekly": 54509279,
-    "version": "1.5.0"
-   },
-   "pushedAt": "2026-12-15",
-   "score": 100,
-   "firstSeen": "2026-12-20"
-  },
   {
    "id": "npm-canvas",
    "source": "npm",
@@ -85,32 +28,6 @@
    "metrics": {
     "weekly": 12339570,
     "version": "3.2.5"
-   },
-   "pushedAt": "2026-12-10",
-   "score": 100,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-railroad-diagrams",
-   "source": "npm",
-   "title": "railroad-diagrams",
-   "url": "https://www.npmjs.com/package/railroad-diagrams",
-   "repo": "https://github.com/tabatkins/railroad-diagrams",
-   "homepage": "https://github.com/tabatkins/railroad-diagrams",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "design",
-   "summary": "A small JS+SVG library for drawing railroad syntax diagrams.",
-   "topics": [
-    "railroad",
-    "syntax",
-    "diagrams",
-    "grammar",
-    "svg"
-   ],
-   "metrics": {
-    "weekly": 14687293,
-    "version": "4.0.0"
    },
    "pushedAt": "2026-12-10",
    "score": 100,
@@ -1360,35 +1277,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-slate-react",
-   "source": "npm",
-   "title": "slate-react",
-   "url": "https://www.npmjs.com/package/slate-react",
-   "repo": "https://github.com/ianstormtaylor/slate",
-   "homepage": "https://github.com/ianstormtaylor/slate#readme",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "tools",
-   "summary": "Tools for building completely customizable richtext editors with React.",
-   "topics": [
-    "canvas",
-    "contenteditable",
-    "docs",
-    "document",
-    "edit",
-    "editor",
-    "editable",
-    "html"
-   ],
-   "metrics": {
-    "weekly": 4626097,
-    "version": "0.148.0"
-   },
-   "pushedAt": "2026-12-18",
-   "score": 98.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-rc-component-color-picker",
    "source": "npm",
    "title": "@rc-component/color-picker",
@@ -1776,89 +1664,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-music-metadata",
-   "source": "npm",
-   "title": "music-metadata",
-   "url": "https://www.npmjs.com/package/music-metadata",
-   "repo": "https://github.com/borewit/music-metadata",
-   "homepage": "https://github.com/Borewit/music-metadata#readme",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Read and write audio metadata in Node.js and browsers. Parse tags from a wide range of audio formats and edit tags and cover art without re-encoding audio.",
-   "topics": [
-    "music",
-    "metadata",
-    "audio-metadata",
-    "music-metadata",
-    "metadata-reader",
-    "metadata-writer",
-    "metadata-editor",
-    "tag-reader"
-   ],
-   "metrics": {
-    "weekly": 3040314,
-    "version": "13.6.2"
-   },
-   "pushedAt": "2026-12-19",
-   "score": 97.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-loaders-gl-loader-utils",
-   "source": "npm",
-   "title": "@loaders.gl/loader-utils",
-   "url": "https://www.npmjs.com/package/@loaders.gl/loader-utils",
-   "repo": "https://github.com/visgl/loaders.gl",
-   "homepage": "https://github.com/visgl/loaders.gl#readme",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Framework-independent loaders for 3D graphics formats",
-   "topics": [
-    "webgl",
-    "loader",
-    "3d",
-    "mesh",
-    "point cloud"
-   ],
-   "metrics": {
-    "weekly": 3141605,
-    "version": "4.5.5"
-   },
-   "pushedAt": "2026-11-17",
-   "score": 97.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-bezier-easing",
-   "source": "npm",
-   "title": "bezier-easing",
-   "url": "https://www.npmjs.com/package/bezier-easing",
-   "repo": "https://github.com/gre/bezier-easing",
-   "homepage": "https://github.com/gre/bezier-easing#readme",
-   "author": "gre",
-   "license": "MIT",
-   "category": "code",
-   "summary": "BezierEasing provides Cubic Bezier Curve easing which generalizes easing functions exactly like in CSS Transitions.",
-   "topics": [
-    "cubic-bezier",
-    "bezier",
-    "easing",
-    "interpolation",
-    "animation",
-    "timing",
-    "timing-function"
-   ],
-   "metrics": {
-    "weekly": 3031903,
-    "version": "3.2.0"
-   },
-   "pushedAt": "2026-10-07",
-   "score": 97.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-fortawesome-react-fontawesome",
    "source": "npm",
    "title": "@fortawesome/react-fontawesome",
@@ -2028,35 +1833,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-react-konva",
-   "source": "npm",
-   "title": "react-konva",
-   "url": "https://www.npmjs.com/package/react-konva",
-   "repo": "https://github.com/konvajs/react-konva",
-   "homepage": "https://konvajs.org/docs/react/index.html",
-   "author": "lavrton",
-   "license": "MIT",
-   "category": "design",
-   "summary": "React components for the Konva 2d canvas library. Build interactive graphics, design editors, and whiteboards with JSX.",
-   "topics": [
-    "react",
-    "canvas",
-    "jsx",
-    "konva",
-    "graphics",
-    "design-editor",
-    "canvas-editor",
-    "whiteboard"
-   ],
-   "metrics": {
-    "weekly": 2743508,
-    "version": "19.3.2"
-   },
-   "pushedAt": "2026-10-15",
-   "score": 97.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-vega-lite",
    "source": "npm",
    "title": "vega-lite",
@@ -2134,35 +1910,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-hugeicons-react",
-   "source": "npm",
-   "title": "@hugeicons/react",
-   "url": "https://www.npmjs.com/package/@hugeicons/react",
-   "repo": "https://github.com/hugeicons/hugeicons",
-   "homepage": "https://hugeicons.com",
-   "author": "hugeicons",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Hugeicons React Component Library https://hugeicons.com",
-   "topics": [
-    "hugeicons",
-    "react",
-    "icons",
-    "react-icons",
-    "svg-icons",
-    "svg",
-    "vector-icons",
-    "icon-library"
-   ],
-   "metrics": {
-    "weekly": 2656792,
-    "version": "1.1.11"
-   },
-   "pushedAt": "2026-12-10",
-   "score": 97.5,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-lottie-react-native",
    "source": "npm",
    "title": "lottie-react-native",
@@ -2214,34 +1961,6 @@
     "version": "3.1.0"
    },
    "pushedAt": "2026-11-17",
-   "score": 97.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-chenglou-pretext",
-   "source": "npm",
-   "title": "@chenglou/pretext",
-   "url": "https://www.npmjs.com/package/@chenglou/pretext",
-   "repo": "https://github.com/chenglou/pretext",
-   "homepage": "https://github.com/chenglou/pretext#readme",
-   "author": "chenglou",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Fast, accurate & comprehensive text measurement & layout",
-   "topics": [
-    "text-layout",
-    "text-measurement",
-    "line-breaking",
-    "typography",
-    "canvas",
-    "svg",
-    "unicode"
-   ],
-   "metrics": {
-    "weekly": 2437506,
-    "version": "1.0.0"
-   },
-   "pushedAt": "2026-10-14",
    "score": 97.4,
    "firstSeen": "2026-12-20"
   },
@@ -5500,31 +5219,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-ngx-echarts",
-   "source": "npm",
-   "title": "ngx-echarts",
-   "url": "https://www.npmjs.com/package/ngx-echarts",
-   "repo": "https://github.com/xieziyu/ngx-echarts",
-   "homepage": "https://xieziyu.github.io/ngx-echarts",
-   "author": "xieziyu",
-   "license": "MIT",
-   "category": "code",
-   "summary": "<div align=\"center\"> <a href=\"https://xieziyu.github.io/ngx-echarts\"> <img src=\"./src/assets/img/logo.svg\" alt=\"Logo\" width=\"80\"> </a> <h3 align=\"center\">NGX-ECHARTS</h3> <p align=\"center\"> Angular directive for <a href=\"https://github.com",
-   "topics": [
-    "angular",
-    "ng",
-    "echarts",
-    "chart"
-   ],
-   "metrics": {
-    "weekly": 408031,
-    "version": "22.0.0"
-   },
-   "pushedAt": "2026-06-11",
-   "score": 94,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-expo-gl",
    "source": "npm",
    "title": "expo-gl",
@@ -5798,30 +5492,6 @@
     "version": "0.5.5"
    },
    "pushedAt": "2026-12-15",
-   "score": 93.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-ng-icons-core",
-   "source": "npm",
-   "title": "@ng-icons/core",
-   "url": "https://www.npmjs.com/package/@ng-icons/core",
-   "repo": "https://github.com/ng-icons/ng-icons",
-   "homepage": "https://ng-icons.github.io/ng-icons/",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "design",
-   "summary": "<img width=\"600\" alt=\"logo\" src=\"https://github.com/ng-icons/ng-icons/assets/20795331/8781b0a9-2c8a-4a7f-9afd-13e47d14cffe\">",
-   "topics": [
-    "angular",
-    "icons",
-    "ng-icons"
-   ],
-   "metrics": {
-    "weekly": 313213,
-    "version": "36.2.0"
-   },
-   "pushedAt": "2026-12-01",
    "score": 93.6,
    "firstSeen": "2026-12-20"
   },
@@ -7126,33 +6796,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "ovsx-dbaeumer-vscode-eslint",
-   "source": "openvsx",
-   "title": "ESLint",
-   "url": "https://open-vsx.org/extension/dbaeumer/vscode-eslint",
-   "repo": "https://github.com/microsoft/vscode-eslint",
-   "homepage": "https://github.com/Microsoft/vscode-eslint#readme",
-   "author": "dbaeumer",
-   "license": "MIT",
-   "category": "extensions",
-   "summary": "Integrates ESLint JavaScript into VS Code.",
-   "topics": [
-    "ignore",
-    "javascript",
-    "json",
-    "jsonc",
-    "linters",
-    "multi-root ready"
-   ],
-   "metrics": {
-    "downloads": 6938248,
-    "version": "3.0.34"
-   },
-   "pushedAt": "2026-07-17",
-   "score": 92.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-react-native-svg-charts",
    "source": "npm",
    "title": "react-native-svg-charts",
@@ -7235,6 +6878,32 @@
    "pushedAt": "2026-11-22",
    "score": 92,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-pierre-icons",
+   "source": "npm",
+   "title": "@pierre/icons",
+   "url": "https://www.npmjs.com/package/@pierre/icons",
+   "repo": "https://github.com/pierrecomputer/icons",
+   "homepage": "https://github.com/pierrecomputer/icons#readme",
+   "author": "mdo",
+   "license": "Apache-2.0",
+   "category": "design",
+   "summary": "The Pierre Computer Company Icon Library",
+   "topics": [
+    "icons",
+    "react",
+    "svg",
+    "components",
+    "pierre"
+   ],
+   "metrics": {
+    "weekly": 138744,
+    "version": "0.9.0"
+   },
+   "pushedAt": "2026-09-17",
+   "score": 92,
+   "firstSeen": "2026-12-27"
   },
   {
    "id": "npm-expo-material-symbols",
@@ -10925,144 +10594,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-nice-color-palettes",
-   "source": "npm",
-   "title": "nice-color-palettes",
-   "url": "https://www.npmjs.com/package/nice-color-palettes",
-   "repo": "https://github.com/jam3/nice-color-palettes",
-   "homepage": "https://github.com/Jam3/nice-color-palettes",
-   "author": "mattdesl",
-   "license": "MIT",
-   "category": "color",
-   "summary": "nice colour palettes as JSON",
-   "topics": [
-    "json",
-    "color",
-    "palette",
-    "palettes",
-    "nice",
-    "colors",
-    "tmp",
-    "asset"
-   ],
-   "metrics": {
-    "weekly": 39181,
-    "version": "4.0.0"
-   },
-   "pushedAt": "2024-09-27",
-   "score": 89.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-genymobile-scrcpy",
-   "source": "github",
-   "title": "scrcpy",
-   "url": "https://github.com/Genymobile/scrcpy",
-   "repo": "https://github.com/Genymobile/scrcpy",
-   "homepage": "",
-   "author": "Genymobile",
-   "license": "Apache-2.0",
-   "category": "video",
-   "summary": "Display and control your Android device",
-   "topics": [
-    "android",
-    "c",
-    "camera",
-    "ffmpeg",
-    "libav",
-    "mirroring",
-    "recording",
-    "screen"
-   ],
-   "metrics": {
-    "stars": 158614,
-    "forks": 14501
-   },
-   "pushedAt": "2026-12-18",
-   "score": 87.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "ovsx-bradlc-vscode-tailwindcss",
-   "source": "openvsx",
-   "title": "Tailwind CSS IntelliSense",
-   "url": "https://open-vsx.org/extension/bradlc/vscode-tailwindcss",
-   "repo": "https://github.com/tailwindlabs/tailwindcss-intellisense",
-   "homepage": "https://github.com/tailwindlabs/tailwindcss-intellisense",
-   "author": "bradlc",
-   "license": "MIT",
-   "category": "extensions",
-   "summary": "Intelligent Tailwind CSS tooling for VS Code",
-   "topics": [
-    "autocomplete",
-    "css",
-    "intellisense",
-    "tailwind",
-    "tailwindcss",
-    "vscode"
-   ],
-   "metrics": {
-    "downloads": 2744858,
-    "version": "0.16.0"
-   },
-   "pushedAt": "2026-07-20",
-   "score": 87.3,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-google-material-design-icons",
-   "source": "github",
-   "title": "material-design-icons",
-   "url": "https://github.com/google/material-design-icons",
-   "repo": "https://github.com/google/material-design-icons",
-   "homepage": "https://google.github.io/material-design-icons/",
-   "author": "google",
-   "license": "Apache-2.0",
-   "category": "design",
-   "summary": "Material Design icons by Google (Material Symbols)",
-   "topics": [
-    "android",
-    "icons",
-    "ios",
-    "material",
-    "material-design",
-    "sprites",
-    "web"
-   ],
-   "metrics": {
-    "stars": 54533,
-    "forks": 9741
-   },
-   "pushedAt": "2026-10-23",
-   "score": 85.5,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-mingrammer-diagrams",
-   "source": "github",
-   "title": "diagrams",
-   "url": "https://github.com/mingrammer/diagrams",
-   "repo": "https://github.com/mingrammer/diagrams",
-   "homepage": "https://diagrams.mingrammer.com",
-   "author": "mingrammer",
-   "license": "MIT",
-   "category": "tools",
-   "summary": ":art: Diagram as Code for prototyping cloud system architectures",
-   "topics": [
-    "architecture",
-    "diagram",
-    "diagram-as-code",
-    "graphviz"
-   ],
-   "metrics": {
-    "stars": 42862,
-    "forks": 2739
-   },
-   "pushedAt": "2026-12-20",
-   "score": 84.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-phaserjs-phaser",
    "source": "github",
    "title": "phaser",
@@ -11140,35 +10671,6 @@
    },
    "pushedAt": "2026-12-08",
    "score": 82.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-subframe7536-maple-font",
-   "source": "github",
-   "title": "maple-font",
-   "url": "https://github.com/subframe7536/maple-font",
-   "repo": "https://github.com/subframe7536/maple-font",
-   "homepage": "https://font.subf.dev",
-   "author": "subframe7536",
-   "license": "OFL-1.1",
-   "category": "fonts",
-   "summary": "Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项",
-   "topics": [
-    "coding-font",
-    "font",
-    "ligatures",
-    "monospace",
-    "monospace-font",
-    "opentype",
-    "programming-font",
-    "programming-ligatures"
-   ],
-   "metrics": {
-    "stars": 30373,
-    "forks": 1251
-   },
-   "pushedAt": "2026-12-20",
-   "score": 82.2,
    "firstSeen": "2026-12-20"
   },
   {
@@ -11341,35 +10843,6 @@
    },
    "pushedAt": "2026-12-19",
    "score": 80.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-be5invis-iosevka",
-   "source": "github",
-   "title": "Iosevka",
-   "url": "https://github.com/be5invis/Iosevka",
-   "repo": "https://github.com/be5invis/Iosevka",
-   "homepage": "https://be5invis.github.io/Iosevka",
-   "author": "be5invis",
-   "license": "OFL-1.1",
-   "category": "fonts",
-   "summary": "Versatile typeface for code, from code.",
-   "topics": [
-    "font",
-    "iosevka",
-    "ligatures",
-    "monospace-font",
-    "opentype-features",
-    "programming-font",
-    "programming-ligatures",
-    "typeface"
-   ],
-   "metrics": {
-    "stars": 23558,
-    "forks": 714
-   },
-   "pushedAt": "2026-12-18",
-   "score": 80.7,
    "firstSeen": "2026-12-20"
   },
   {
@@ -11547,35 +11020,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-google-filament",
-   "source": "github",
-   "title": "filament",
-   "url": "https://github.com/google/filament",
-   "repo": "https://github.com/google/filament",
-   "homepage": "https://google.github.io/filament/",
-   "author": "google",
-   "license": "Apache-2.0",
-   "category": "design",
-   "summary": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
-   "topics": [
-    "3d-graphics",
-    "android",
-    "gltf",
-    "gltf-viewer",
-    "graphics",
-    "metal",
-    "opengl",
-    "opengl-es"
-   ],
-   "metrics": {
-    "stars": 20919,
-    "forks": 2335
-   },
-   "pushedAt": "2026-12-18",
-   "score": 80,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-vert-sh-vert",
    "source": "github",
    "title": "VERT",
@@ -11662,34 +11106,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-ionic-team-ionicons",
-   "source": "github",
-   "title": "ionicons",
-   "url": "https://github.com/ionic-team/ionicons",
-   "repo": "https://github.com/ionic-team/ionicons",
-   "homepage": "https://ionicons.com",
-   "author": "ionic-team",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Premium hand-crafted icons built by Ionic, for Ionic apps and web apps everywhere 🌎",
-   "topics": [
-    "icon-pack",
-    "icons",
-    "iconset",
-    "ionic",
-    "ionicons",
-    "stenciljs",
-    "webcomponents"
-   ],
-   "metrics": {
-    "stars": 18301,
-    "forks": 2044
-   },
-   "pushedAt": "2026-11-19",
-   "score": 79.3,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-zulko-moviepy",
    "source": "github",
    "title": "moviepy",
@@ -11715,63 +11131,6 @@
    },
    "pushedAt": "2026-08-26",
    "score": 79.3,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-frappe-charts",
-   "source": "github",
-   "title": "charts",
-   "url": "https://github.com/frappe/charts",
-   "repo": "https://github.com/frappe/charts",
-   "homepage": "https://frappe.io/charts",
-   "author": "frappe",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Simple, responsive, modern SVG Charts with zero dependencies",
-   "topics": [
-    "chart",
-    "graph",
-    "hacktoberfest",
-    "javascript",
-    "svg",
-    "svg-chart",
-    "zero-dependency"
-   ],
-   "metrics": {
-    "stars": 15119,
-    "forks": 757
-   },
-   "pushedAt": "2026-11-23",
-   "score": 79.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-alexxit-go2rtc",
-   "source": "github",
-   "title": "go2rtc",
-   "url": "https://github.com/AlexxIT/go2rtc",
-   "repo": "https://github.com/AlexxIT/go2rtc",
-   "homepage": "https://go2rtc.org",
-   "author": "AlexxIT",
-   "license": "MIT",
-   "category": "video",
-   "summary": "Ultimate camera streaming application and universal low-latency media gateway",
-   "topics": [
-    "camera",
-    "ffmpeg",
-    "golang",
-    "hls",
-    "home-assistant",
-    "homekit",
-    "ip-camera",
-    "low-latency"
-   ],
-   "metrics": {
-    "stars": 14963,
-    "forks": 1601
-   },
-   "pushedAt": "2026-12-17",
-   "score": 79.1,
    "firstSeen": "2026-12-20"
   },
   {
@@ -12053,32 +11412,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-lipis-flag-icons",
-   "source": "github",
-   "title": "flag-icons",
-   "url": "https://github.com/lipis/flag-icons",
-   "repo": "https://github.com/lipis/flag-icons",
-   "homepage": "https://flagicons.lipis.dev",
-   "author": "lipis",
-   "license": "MIT",
-   "category": "design",
-   "summary": ":flags: A curated collection of all country flags in SVG — plus the CSS for easier integration",
-   "topics": [
-    "country",
-    "country-flags",
-    "css",
-    "icon-css",
-    "svg"
-   ],
-   "metrics": {
-    "stars": 12604,
-    "forks": 1947
-   },
-   "pushedAt": "2026-12-18",
-   "score": 78.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-keplergl-kepler-gl",
    "source": "github",
    "title": "kepler.gl",
@@ -12160,35 +11493,6 @@
    },
    "pushedAt": "2026-12-17",
    "score": 77.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-devicons-devicon",
-   "source": "github",
-   "title": "devicon",
-   "url": "https://github.com/devicons/devicon",
-   "repo": "https://github.com/devicons/devicon",
-   "homepage": "https://devicon.dev",
-   "author": "devicons",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Set of icons representing programming languages, designing & development tools",
-   "topics": [
-    "brands",
-    "devicon",
-    "font",
-    "hacktoberfest",
-    "icons",
-    "logos",
-    "stylesheet",
-    "svg"
-   ],
-   "metrics": {
-    "stars": 11894,
-    "forks": 2454
-   },
-   "pushedAt": "2026-12-19",
-   "score": 77.8,
    "firstSeen": "2026-12-20"
   },
   {
@@ -12471,35 +11775,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-antvis-g2",
-   "source": "github",
-   "title": "G2",
-   "url": "https://github.com/antvis/G2",
-   "repo": "https://github.com/antvis/G2",
-   "homepage": "https://g2.antv.antgroup.com",
-   "author": "antvis",
-   "license": "MIT",
-   "category": "design",
-   "summary": "📊 The concise and progressive visualization grammar.",
-   "topics": [
-    "animation",
-    "canvas",
-    "chart",
-    "grammar",
-    "graphics",
-    "hacktoberfest",
-    "interaction",
-    "svg"
-   ],
-   "metrics": {
-    "stars": 12690,
-    "forks": 1674
-   },
-   "pushedAt": "2026-12-17",
-   "score": 77.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-antvis-g6",
    "source": "github",
    "title": "G6",
@@ -12581,34 +11856,6 @@
     "forks": 1332
    },
    "pushedAt": "2026-12-18",
-   "score": 77,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-jacomyal-sigma-js",
-   "source": "github",
-   "title": "sigma.js",
-   "url": "https://github.com/jacomyal/sigma.js",
-   "repo": "https://github.com/jacomyal/sigma.js",
-   "homepage": "https://www.sigmajs.org/",
-   "author": "jacomyal",
-   "license": "MIT",
-   "category": "code",
-   "summary": "A JavaScript library aimed at visualizing graphs of hundreds of thousands of nodes and edges",
-   "topics": [
-    "data-visualization",
-    "graph",
-    "graph-drawing",
-    "graph-drawing-framework",
-    "graphs",
-    "javascript",
-    "webgl"
-   ],
-   "metrics": {
-    "stars": 12288,
-    "forks": 1621
-   },
-   "pushedAt": "2026-12-17",
    "score": 77,
    "firstSeen": "2026-12-20"
   },
@@ -12867,34 +12114,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-microsoft-fluentui-system-icons",
-   "source": "github",
-   "title": "fluentui-system-icons",
-   "url": "https://github.com/microsoft/fluentui-system-icons",
-   "repo": "https://github.com/microsoft/fluentui-system-icons",
-   "homepage": "https://aka.ms/fluentui-system-icons",
-   "author": "microsoft",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Fluent System Icons are a collection of familiar, friendly and modern icons from Microsoft.",
-   "topics": [
-    "android",
-    "design",
-    "fluent",
-    "flutter",
-    "icons",
-    "ios",
-    "react"
-   ],
-   "metrics": {
-    "stars": 11067,
-    "forks": 821
-   },
-   "pushedAt": "2026-12-18",
-   "score": 76.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-lightningpixel-modly",
    "source": "github",
    "title": "modly",
@@ -12973,35 +12192,6 @@
     "forks": 2423
    },
    "pushedAt": "2026-12-19",
-   "score": 76.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-carguo-gsyvideoplayer",
-   "source": "github",
-   "title": "GSYVideoPlayer",
-   "url": "https://github.com/CarGuo/GSYVideoPlayer",
-   "repo": "https://github.com/CarGuo/GSYVideoPlayer",
-   "homepage": "",
-   "author": "CarGuo",
-   "license": "Apache-2.0",
-   "category": "video",
-   "summary": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-",
-   "topics": [
-    "16k",
-    "android",
-    "exoplayer",
-    "ffmpeg",
-    "gsy",
-    "ijkplayer",
-    "player",
-    "ssl"
-   ],
-   "metrics": {
-    "stars": 21529,
-    "forks": 4310
-   },
-   "pushedAt": "2026-12-16",
    "score": 76.2,
    "firstSeen": "2026-12-20"
   },
@@ -14470,35 +13660,6 @@
    },
    "pushedAt": "2026-02-03",
    "score": 74.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-markedit-app-markedit",
-   "source": "github",
-   "title": "MarkEdit",
-   "url": "https://github.com/MarkEdit-app/MarkEdit",
-   "repo": "https://github.com/MarkEdit-app/MarkEdit",
-   "homepage": "https://tiny.cc/markedit",
-   "author": "MarkEdit-app",
-   "license": "MIT",
-   "category": "tools",
-   "summary": "Just like TextEdit on Mac but dedicated to Markdown.",
-   "topics": [
-    "codemirror",
-    "codemirror6",
-    "editor",
-    "mac",
-    "macos",
-    "markdown",
-    "markdown-editor",
-    "swift"
-   ],
-   "metrics": {
-    "stars": 6133,
-    "forks": 267
-   },
-   "pushedAt": "2026-12-20",
-   "score": 74,
    "firstSeen": "2026-12-20"
   },
   {
@@ -17753,33 +16914,6 @@
     "forks": 215
    },
    "pushedAt": "2026-10-15",
-   "score": 70.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-idreesinc-monocraft",
-   "source": "github",
-   "title": "Monocraft",
-   "url": "https://github.com/IdreesInc/Monocraft",
-   "repo": "https://github.com/IdreesInc/Monocraft",
-   "homepage": "https://discord.gg/6yxE9prcNc",
-   "author": "IdreesInc",
-   "license": "OFL-1.1",
-   "category": "fonts",
-   "summary": "A monospaced programming font inspired by the Minecraft typeface",
-   "topics": [
-    "font",
-    "fonts",
-    "homebrew",
-    "ligatures",
-    "minecraft",
-    "typeface"
-   ],
-   "metrics": {
-    "stars": 11648,
-    "forks": 166
-   },
-   "pushedAt": "2026-05-27",
    "score": 70.7,
    "firstSeen": "2026-12-20"
   },
@@ -21172,6 +20306,33 @@
    "pushedAt": "2026-12-18",
    "score": 67.8,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "ovsx-nullm0nk-xlsx-csv-viewer",
+   "source": "openvsx",
+   "title": "XLSX & CSV Viewer",
+   "url": "https://open-vsx.org/extension/nullm0nk/xlsx-csv-viewer",
+   "repo": "https://github.com/nullm0nk/vscode-excel-viewer",
+   "homepage": "https://github.com/nullm0nk/vscode-excel-viewer#readme",
+   "author": "nullm0nk",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "View Excel workbooks (.xlsx), CSV and TSV offline. Find rows, inspect stored values and copy selections as TSV or JSON. Free and read-only.",
+   "topics": [
+    "csv",
+    "csv preview",
+    "csv viewer",
+    "excel",
+    "excel viewer",
+    "offline"
+   ],
+   "metrics": {
+    "downloads": 64985,
+    "version": "1.0.0"
+   },
+   "pushedAt": "2026-12-14",
+   "score": 67.8,
+   "firstSeen": "2026-12-27"
   },
   {
    "id": "gh-microsoft-maker-js",
@@ -26527,6 +25688,35 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "gh-dominikscholz-walzer",
+   "source": "github",
+   "title": "walzer",
+   "url": "https://github.com/DominikScholz/walzer",
+   "repo": "https://github.com/DominikScholz/walzer",
+   "homepage": "https://dominikscholz.github.io/walzer/",
+   "author": "DominikScholz",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+   "topics": [
+    "ai",
+    "audio",
+    "game-audio",
+    "live-coding",
+    "music",
+    "rust",
+    "typescript",
+    "wasm"
+   ],
+   "metrics": {
+    "stars": 1033,
+    "forks": 88
+   },
+   "pushedAt": "2026-12-11",
+   "score": 62.8,
+   "firstSeen": "2026-12-27"
+  },
+  {
    "id": "gh-jfeliu007-goplantuml",
    "source": "github",
    "title": "goplantuml",
@@ -26828,35 +26018,6 @@
    "firstSeen": "2026-12-26"
   },
   {
-   "id": "gh-spacetimee-fusion-jetbrainsmaplemono",
-   "source": "github",
-   "title": "Fusion-JetBrainsMapleMono",
-   "url": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono",
-   "repo": "https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono",
-   "homepage": "",
-   "author": "SpaceTimee",
-   "license": "OFL-1.1",
-   "category": "fonts",
-   "summary": "JetBrains Maple Mono: The free and open-source font fused with JetBrains Mono & Maple Mono",
-   "topics": [
-    "font",
-    "fusion",
-    "github-actions",
-    "github-workflows",
-    "jetbrains-mono",
-    "jetbrainsmaplemono",
-    "maple-font",
-    "maple-mono"
-   ],
-   "metrics": {
-    "stars": 2389,
-    "forks": 55
-   },
-   "pushedAt": "2026-12-20",
-   "score": 62.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "ovsx-matt-rudge-auto-open-preview-panel",
    "source": "openvsx",
    "title": "Auto Open Preview Panel",
@@ -27034,33 +26195,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "ovsx-arcticicestudio-nord-visual-studio-code",
-   "source": "openvsx",
-   "title": "Nord",
-   "url": "https://open-vsx.org/extension/arcticicestudio/nord-visual-studio-code",
-   "repo": "https://github.com/arcticicestudio/nord-visual-studio-code",
-   "homepage": "https://github.com/arcticicestudio/nord-visual-studio-code",
-   "author": "arcticicestudio",
-   "license": "MIT",
-   "category": "extensions",
-   "summary": "An arctic, north-bluish clean and elegant Visual Studio Code theme.",
-   "topics": [
-    "arctic",
-    "bluish",
-    "clean",
-    "color-theme",
-    "elegant",
-    "north"
-   ],
-   "metrics": {
-    "downloads": 77727,
-    "version": "0.19.0"
-   },
-   "pushedAt": "2022-02-14",
-   "score": 58.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "ovsx-csstools-postcss",
    "source": "openvsx",
    "title": "PostCSS Language Support",
@@ -27088,32 +26222,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "ovsx-laurenttreguier-vscode-simple-icons",
-   "source": "openvsx",
-   "title": "Simple icons",
-   "url": "https://open-vsx.org/extension/LaurentTreguier/vscode-simple-icons",
-   "repo": "https://github.com/laurenttreguier/vscode-simple-icons",
-   "homepage": "",
-   "author": "LaurentTreguier",
-   "license": "MIT",
-   "category": "extensions",
-   "summary": "An icon theme that tries to be simple",
-   "topics": [
-    "icon",
-    "icon-theme",
-    "icons",
-    "simple",
-    "theme"
-   ],
-   "metrics": {
-    "downloads": 68891,
-    "version": "1.16.0"
-   },
-   "pushedAt": "2021-09-05",
-   "score": 58.1,
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "ovsx-littlefoxteam-vscode-python-test-adapter",
    "source": "openvsx",
    "title": "Python Test Explorer for Visual Studio Code",
@@ -27138,6 +26246,35 @@
    "pushedAt": "2023-09-26",
    "score": 57.8,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "npm-nice-color-palettes",
+   "source": "npm",
+   "title": "nice-color-palettes",
+   "url": "https://www.npmjs.com/package/nice-color-palettes",
+   "repo": "https://github.com/jam3/nice-color-palettes",
+   "homepage": "https://github.com/Jam3/nice-color-palettes",
+   "author": "mattdesl",
+   "license": "MIT",
+   "category": "color",
+   "summary": "nice colour palettes as JSON",
+   "topics": [
+    "json",
+    "color",
+    "palette",
+    "palettes",
+    "nice",
+    "colors",
+    "tmp",
+    "asset"
+   ],
+   "metrics": {
+    "weekly": 39181,
+    "version": "4.0.0"
+   },
+   "pushedAt": "2024-09-27",
+   "score": 89.7,
+   "firstSeen": "2026-12-20"
   },
   {
    "id": "npm-react-audio-voice-recorder",
@@ -27404,59 +26541,6 @@
     "version": "1.4.2"
    },
    "pushedAt": "2020-02-22",
-   "score": 89.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-node-red-contrib-dashboard-average-bars",
-   "source": "npm",
-   "title": "node-red-contrib-dashboard-average-bars",
-   "url": "https://www.npmjs.com/package/node-red-contrib-dashboard-average-bars",
-   "repo": "https://github.com/nazcasun/node-red-contrib-dashboard-average-bars",
-   "homepage": "https://github.com/nazcasun/node-red-contrib-dashboard-average-bars",
-   "author": "nazcasun",
-   "license": "MIT",
-   "category": "code",
-   "summary": "Calculate and display the average values of msg.payload in a bar chart.",
-   "topics": [
-    "node-red",
-    "dashboard",
-    "chart"
-   ],
-   "metrics": {
-    "weekly": 34330,
-    "version": "0.0.6"
-   },
-   "pushedAt": "2018-10-14",
-   "score": 89.4,
-   "firstSeen": "2026-12-23"
-  },
-  {
-   "id": "npm-gl-fbo",
-   "source": "npm",
-   "title": "gl-fbo",
-   "url": "https://www.npmjs.com/package/gl-fbo",
-   "repo": "https://github.com/stackgl/gl-fbo",
-   "homepage": "https://github.com/stackgl/gl-fbo",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "Frame buffer object wrapper for WebGL",
-   "topics": [
-    "fbo",
-    "frame",
-    "buffer",
-    "framebuffer",
-    "object",
-    "webgl",
-    "gl",
-    "offscreen"
-   ],
-   "metrics": {
-    "weekly": 33784,
-    "version": "2.0.5"
-   },
-   "pushedAt": "2015-06-10",
    "score": 89.4,
    "firstSeen": "2026-12-20"
   }
