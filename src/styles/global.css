@@ -749,6 +749,23 @@
   .footer-bottom { flex-direction: row; align-items: center; justify-content: space-between; }
 }
 
+.footer-signature {
+  padding-block: 0.9rem;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--c-muted);
+  opacity: 0.78;
+}
+
+.footer-signature a {
+  color: inherit;
+  transition: color 0.16s;
+}
+
+.footer-signature a:hover { color: var(--c-fg); }
+
 /* - Portada - */
 .hero { border-bottom: 1px solid var(--c-line); }
 
