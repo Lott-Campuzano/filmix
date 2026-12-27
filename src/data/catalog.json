@@ -49503,8 +49503,14 @@
       "repo": "https://github.com/Lott-Campuzano/mini-cloud",
       "cost": "none",
       "account": "none",
-      "verified": "2026-12-19",
-      "updated": "2026-12-19"
+      "verified": "2026-12-27",
+      "updated": "2026-12-27",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://lott-campuzano.github.io/mini-cloud/"
+        }
+      ]
     },
     {
       "id": "repo-prometeo",
@@ -49562,17 +49568,17 @@
       "updated": "2026-12-19"
     },
     {
-      "id": "repo-time-machine",
-      "title": "time-machine",
-      "category": "tools",
+      "id": "repo-hiperfoco",
+      "title": "hiperfoco",
+      "category": "design",
       "origin": "external",
-      "summary": "Scripts de respaldo para recuperar datos del servidor y restaurar instantáneas.",
-      "description": "time-machine es un proyecto de código abierto de Lott-Campuzano publicado bajo licencia MIT. Archivos respaldados para recuperar los datos en el servidor.",
+      "summary": "Galería comunitaria de fotografía independiente por invitación con panel de curaduría conectado a Supabase.",
+      "description": "hiperfoco es un proyecto de código abierto de Lott-Campuzano publicado bajo licencia MIT. Galería comunitaria de fotografía independiente por invitación con colecciones, mapa de creadores y panel de curaduría conectado a Supabase. Demo: https://openfoto.vercel.app/",
       "tags": [
-        "backup",
-        "shell",
-        "servidor",
-        "automatizacion",
+        "fotografia",
+        "galeria",
+        "comunidad",
+        "supabase",
         "github",
         "codigo-abierto"
       ],
@@ -49584,13 +49590,13 @@
       "author": "Lott-Campuzano",
       "source": {
         "site": "GitHub",
-        "url": "https://github.com/Lott-Campuzano/time-machine",
+        "url": "https://github.com/Lott-Campuzano/hiperfoco",
         "editor": "Lott-Campuzano",
-        "thanks": "Gracias a Lott-Campuzano por publicar time-machine como código abierto bajo MIT."
+        "thanks": "Gracias a Lott-Campuzano por publicar hiperfoco como código abierto bajo MIT."
       },
       "preview": {
         "kind": "code",
-        "label": "TI",
+        "label": "HF",
         "palette": [
           "#0b0b0a",
           "#f4f1e9",
@@ -49598,19 +49604,23 @@
         ]
       },
       "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
+        "Web"
       ],
       "compatibility": [
         "Git",
         "Código abierto"
       ],
-      "repo": "https://github.com/Lott-Campuzano/time-machine",
+      "repo": "https://github.com/Lott-Campuzano/hiperfoco",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://openfoto.vercel.app/"
+        }
+      ],
       "cost": "none",
       "account": "none",
-      "verified": "2026-12-19",
-      "updated": "2026-12-19"
+      "verified": "2026-12-27",
+      "updated": "2026-12-27"
     },
     {
       "id": "repo-anaconda-quest-y2k",
@@ -49658,8 +49668,14 @@
       "repo": "https://github.com/Lott-Campuzano/anaconda-quest-y2k",
       "cost": "none",
       "account": "none",
-      "verified": "2026-12-19",
-      "updated": "2026-12-19"
+      "verified": "2026-12-27",
+      "updated": "2026-12-27",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://lott-campuzano.github.io/anaconda-quest-y2k/"
+        }
+      ]
     },
     {
       "id": "repo-conception-reboot",
@@ -49711,19 +49727,18 @@
       "updated": "2026-12-19"
     },
     {
-      "id": "repo-galeria-campuzano",
-      "title": "galeria-campuzano",
+      "id": "repo-mooral",
+      "title": "mooral",
       "category": "design",
       "origin": "external",
-      "summary": "Galería de arte estática de Lott Campuzano en HTML, CSS y JavaScript sin frameworks.",
-      "description": "galeria-campuzano es un proyecto de código abierto de Lott-Campuzano publicado bajo licencia MIT. Galeria de arte estatica de Lott Campuzano: HTML, CSS y JavaScript sin frameworks.. Demo: https://galeria-campuzano.vercel.app",
+      "summary": "Galería comunitaria de arte y diseño por invitación con curaduría en vivo y archivo sin frameworks.",
+      "description": "mooral es un proyecto de código abierto de Lott-Campuzano publicado bajo licencia MIT. Galería comunitaria de arte y diseño por invitación (antes Galería Campuzano) con archivo interactivo, color ambiental y panel de curaduría en Supabase. Demo: https://galeria-campuzano.vercel.app/",
       "tags": [
         "galeria",
         "arte",
-        "estatico",
-        "javascript",
-        "css",
-        "google-drive",
+        "diseno",
+        "comunidad",
+        "supabase",
         "github",
         "codigo-abierto"
       ],
@@ -49735,13 +49750,13 @@
       "author": "Lott-Campuzano",
       "source": {
         "site": "GitHub",
-        "url": "https://github.com/Lott-Campuzano/galeria-campuzano",
+        "url": "https://github.com/Lott-Campuzano/mooral",
         "editor": "Lott-Campuzano",
-        "thanks": "Gracias a Lott-Campuzano por publicar galeria-campuzano como código abierto bajo MIT."
+        "thanks": "Gracias a Lott-Campuzano por publicar mooral como código abierto bajo MIT."
       },
       "preview": {
         "kind": "code",
-        "label": "GA",
+        "label": "MO",
         "palette": [
           "#0b0b0a",
           "#f4f1e9",
@@ -49755,30 +49770,30 @@
         "Git",
         "Código abierto"
       ],
-      "repo": "https://github.com/Lott-Campuzano/galeria-campuzano",
+      "repo": "https://github.com/Lott-Campuzano/mooral",
       "links": [
         {
           "label": "Demo",
-          "url": "https://galeria-campuzano.vercel.app"
+          "url": "https://galeria-campuzano.vercel.app/"
         }
       ],
       "cost": "none",
       "account": "none",
-      "verified": "2026-12-19",
-      "updated": "2026-12-19"
+      "verified": "2026-12-27",
+      "updated": "2026-12-27"
     },
     {
-      "id": "repo-oc1-studio-landing",
-      "title": "oc1-studio-landing",
-      "category": "design",
+      "id": "repo-webasis",
+      "title": "webasis",
+      "category": "code",
       "origin": "external",
-      "summary": "Landing de OC-1 STUDIO en HTML, CSS y JavaScript puros, con temas claro y oscuro.",
-      "description": "oc1-studio-landing es un proyecto de código abierto de Lott-Campuzano publicado bajo licencia MIT. Landing de OC-1 STUDIO — HTML/CSS/JS puro, temas claro/oscuro que siguen al sistema, estética Teenage Engineering. Demo: https://oc1-studio.vercel.app/",
+      "summary": "Sitio de aprendizaje y sandbox minimalista para fundamentos web en HTML, CSS y JavaScript.",
+      "description": "webasis es un proyecto de código abierto de Lott-Campuzano publicado bajo licencia MIT. Espacio minimalista de recursos, documentación y personalización en vivo para aprender desarrollo web moderno. Demo: https://webasis.vercel.app/",
       "tags": [
-        "landing",
         "html",
         "css",
-        "tema-oscuro",
+        "javascript",
+        "aprendizaje",
         "github",
         "codigo-abierto"
       ],
@@ -49790,13 +49805,13 @@
       "author": "Lott-Campuzano",
       "source": {
         "site": "GitHub",
-        "url": "https://github.com/Lott-Campuzano/oc1-studio-landing",
+        "url": "https://github.com/Lott-Campuzano/webasis",
         "editor": "Lott-Campuzano",
-        "thanks": "Gracias a Lott-Campuzano por publicar oc1-studio-landing como código abierto bajo MIT."
+        "thanks": "Gracias a Lott-Campuzano por publicar webasis como código abierto bajo MIT."
       },
       "preview": {
         "kind": "code",
-        "label": "OC",
+        "label": "WB",
         "palette": [
           "#0b0b0a",
           "#f4f1e9",
@@ -49810,17 +49825,17 @@
         "Git",
         "Código abierto"
       ],
-      "repo": "https://github.com/Lott-Campuzano/oc1-studio-landing",
+      "repo": "https://github.com/Lott-Campuzano/webasis",
       "links": [
         {
           "label": "Demo",
-          "url": "https://oc1-studio.vercel.app/"
+          "url": "https://webasis.vercel.app/"
         }
       ],
       "cost": "none",
       "account": "none",
-      "verified": "2026-12-19",
-      "updated": "2026-12-19"
+      "verified": "2026-12-27",
+      "updated": "2026-12-27"
     },
     {
       "id": "repo-oc1-studio",
@@ -49872,8 +49887,14 @@
       "repo": "https://github.com/Lott-Campuzano/oc1-studio",
       "cost": "none",
       "account": "none",
-      "verified": "2026-12-19",
-      "updated": "2026-12-19"
+      "verified": "2026-12-27",
+      "updated": "2026-12-27",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://lott-campuzano.github.io/oc1-studio/"
+        }
+      ]
     },
     {
       "id": "repo-html-components",
