@@ -555,22 +555,6 @@
 
   .table-flmx td:first-child { color: var(--c-fg); }
 
-  .skip-link {
-    position: fixed;
-    top: 0.75rem;
-    left: 0.75rem;
-    z-index: 100;
-    transform: translateY(-160%);
-    border: 1px solid var(--c-fg);
-    background: var(--c-fg);
-    padding: 0.5rem 0.8rem;
-    font-size: 0.8rem;
-    color: var(--c-bg);
-    transition: transform 0.16s;
-  }
-
-  .skip-link:focus { transform: none; }
-
   .visually-hidden {
     position: absolute;
     width: 1px;
