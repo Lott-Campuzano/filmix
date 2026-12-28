@@ -50,9 +50,9 @@ test.describe("catálogo y filtros", () => {
         count: document.querySelector("#catalog-count")?.textContent?.trim() || "",
       };
     });
-    expect(state.total).toBe(1000);
+    expect(state.total).toBeGreaterThanOrEqual(1000);
     expect(state.visible).toBeGreaterThan(0);
-    expect(state.visible).toBeLessThan(1000);
+    expect(state.visible).toBeLessThan(state.total);
     expect(state.categories).toEqual(["fonts"]);
     expect(state.count).toBe(`${state.visible} recursos`);
 
@@ -75,6 +75,8 @@ test.describe("catálogo y filtros", () => {
     const search = page.locator("#catalog-search");
     const visibleCount = () =>
       page.evaluate(() => [...document.querySelectorAll<HTMLElement>("[data-asset-card]")].filter((card) => !card.hidden).length);
+    const initialTotal = await visibleCount();
+    expect(initialTotal).toBeGreaterThanOrEqual(1000);
 
     await search.fill("inter");
     await expect.poll(visibleCount).toBeGreaterThan(0);
@@ -87,7 +89,7 @@ test.describe("catálogo y filtros", () => {
         label: document.querySelector("#catalog-count")?.textContent?.trim() || "",
       };
     });
-    expect(searchState.count).toBeLessThan(1000);
+    expect(searchState.count).toBeLessThan(initialTotal);
     expect(searchState.allMatch).toBe(true);
     expect(searchState.label).toBe(`${searchState.count} recursos`);
 
@@ -98,7 +100,7 @@ test.describe("catálogo y filtros", () => {
     await expect(page.locator("#catalog-count")).toHaveText("0 recursos");
 
     await page.locator("#catalog-reset-empty").click();
-    await expect.poll(visibleCount).toBe(1000);
+    await expect.poll(visibleCount).toBe(initialTotal);
     await expect(page.locator("#catalog-empty")).not.toBeVisible();
     await expect(page.locator("#catalog-reset")).not.toBeVisible();
     await expect(page).not.toHaveURL(/\?/);
