@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.27",
-  "updated": "2026-12-27",
+  "version": "2026.12.28",
+  "updated": "2026-12-28",
   "categories": [
     {
       "id": "fonts",
@@ -52380,6 +52380,1374 @@
       "repo": "https://github.com/visgl/loaders.gl",
       "media": {
         "poster": "https://opengraph.githubassets.com/1/visgl/loaders.gl"
+      }
+    },
+    {
+      "id": "design-piskel",
+      "title": "piskel",
+      "category": "design",
+      "origin": "external",
+      "author": "piskelapp",
+      "summary": "A simple web-based tool for Spriting and Pixel art.",
+      "description": "A simple web-based tool for Spriting and Pixel art. Proyecto de código abierto mantenido por piskelapp bajo licencia Apache-2.0 (13,082 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "canvas",
+        "gif",
+        "javascript",
+        "pixel-art",
+        "spritesheet"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "piskel",
+        "url": "https://github.com/piskelapp/piskel",
+        "editor": "piskelapp",
+        "thanks": "Gracias a piskelapp por publicar piskel con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "PI",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/piskelapp/piskel",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/piskelapp/piskel"
+      }
+    },
+    {
+      "id": "ext-pretty-ts-errors",
+      "title": "pretty-ts-errors",
+      "category": "extensions",
+      "origin": "external",
+      "author": "yoavbls",
+      "summary": "🔵 Make TypeScript errors prettier and human-readable in VSCode 🎀.",
+      "description": "🔵 Make TypeScript errors prettier and human-readable in VSCode 🎀. Proyecto de código abierto mantenido por yoavbls bajo licencia MIT (14,095 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "astro",
+        "deno",
+        "errors",
+        "svelte",
+        "typescript",
+        "vscode"
+      ],
+      "formats": [
+        "VSIX",
+        "Open VSX"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "VS Code",
+        "VSCodium"
+      ],
+      "compatibility": [
+        "Editor de código",
+        "Open VSX"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "pretty-ts-errors",
+        "url": "https://github.com/yoavbls/pretty-ts-errors",
+        "editor": "yoavbls",
+        "thanks": "Gracias a yoavbls por publicar pretty-ts-errors con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "icons",
+        "label": "PT",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/yoavbls/pretty-ts-errors",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/yoavbls/pretty-ts-errors"
+      }
+    },
+    {
+      "id": "font-lxgwwenkai",
+      "title": "LxgwWenKai",
+      "category": "fonts",
+      "origin": "external",
+      "author": "lxgw",
+      "summary": "An open-source Chinese font derived from Fontworks' Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。.",
+      "description": "An open-source Chinese font derived from Fontworks' Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。. Proyecto de código abierto mantenido por lxgw bajo licencia OFL-1.1 (27,596 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "cjk",
+        "font",
+        "typeface"
+      ],
+      "formats": [
+        "OTF",
+        "TTF",
+        "WOFF2"
+      ],
+      "license": "OFL-1.1",
+      "licenseNote": "SIL Open Font License 1.1: fuente libre para uso comercial y derivación abierta.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "CSS",
+        "Escritorio",
+        "Web"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "LxgwWenKai",
+        "url": "https://github.com/lxgw/LxgwWenKai",
+        "editor": "lxgw",
+        "thanks": "Gracias a lxgw por publicar LxgwWenKai con una licencia abierta (OFL-1.1)."
+      },
+      "preview": {
+        "kind": "type",
+        "label": "Aa",
+        "family": "sans",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/lxgw/LxgwWenKai",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/lxgw/LxgwWenKai"
+      }
+    },
+    {
+      "id": "video-ytdownloader",
+      "title": "ytDownloader",
+      "category": "video",
+      "origin": "external",
+      "author": "aandrew-me",
+      "summary": "A modern, cross-platform video and audio downloader for YouTube and hundreds of other sites.",
+      "description": "A modern, cross-platform video and audio downloader for YouTube and hundreds of other sites. Proyecto de código abierto mantenido por aandrew-me bajo licencia GPL-3.0 (10,882 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "appimage",
+        "compressor",
+        "downloader",
+        "electron",
+        "ffmpeg",
+        "flatpak"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "GPL-3.0",
+      "licenseNote": "GNU GPL 3.0: software libre con copyleft fuerte.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "ytDownloader",
+        "url": "https://github.com/aandrew-me/ytDownloader",
+        "editor": "aandrew-me",
+        "thanks": "Gracias a aandrew-me por publicar ytDownloader con una licencia abierta (GPL-3.0)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "YT",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/aandrew-me/ytDownloader",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/aandrew-me/ytDownloader"
+      }
+    },
+    {
+      "id": "audio-librosa",
+      "title": "librosa",
+      "category": "audio",
+      "origin": "external",
+      "author": "librosa",
+      "summary": "Python library for audio and music analysis.",
+      "description": "Python library for audio and music analysis. Proyecto de código abierto mantenido por librosa bajo licencia ISC (10,277 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "audio",
+        "dsp",
+        "librosa",
+        "music",
+        "python",
+        "scipy"
+      ],
+      "formats": [
+        "Código fuente",
+        "Audio"
+      ],
+      "license": "ISC",
+      "licenseNote": "ISC: licencia permisiva equivalente a MIT conservando el aviso de copyright.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Audio digital",
+        "Producción sonora"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "librosa",
+        "url": "https://github.com/librosa/librosa",
+        "editor": "librosa",
+        "thanks": "Gracias a librosa por publicar librosa con una licencia abierta (ISC)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "LI",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/librosa/librosa",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/librosa/librosa"
+      }
+    },
+    {
+      "id": "tools-milkdown",
+      "title": "milkdown",
+      "category": "tools",
+      "origin": "external",
+      "author": "Milkdown",
+      "summary": "🍼 Plugin driven WYSIWYG markdown editor framework.",
+      "description": "🍼 Plugin driven WYSIWYG markdown editor framework. Proyecto de código abierto mantenido por Milkdown bajo licencia MIT (12,149 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "editor",
+        "gfm",
+        "javascript",
+        "markdown",
+        "markdown-editor",
+        "milkdown"
+      ],
+      "formats": [
+        "Standalone",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Escritorio",
+        "Flujo creativo"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "milkdown",
+        "url": "https://github.com/Milkdown/milkdown",
+        "editor": "Milkdown",
+        "thanks": "Gracias a Milkdown por publicar milkdown con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "MI",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/Milkdown/milkdown",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/Milkdown/milkdown"
+      }
+    },
+    {
+      "id": "audio-react-player",
+      "title": "react-player",
+      "category": "audio",
+      "origin": "external",
+      "author": "cookpete",
+      "summary": "A React component for playing a variety of URLs, including file paths, YouTube, Facebook, Twitch, SoundCloud, Streamable, Vimeo, Wistia and DailyMotion.",
+      "description": "A React component for playing a variety of URLs, including file paths, YouTube, Facebook, Twitch, SoundCloud, Streamable, Vimeo, Wistia and DailyMotion. Proyecto de código abierto mantenido por cookpete bajo licencia MIT (10,300 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "audio",
+        "dailymotion",
+        "dash",
+        "facebook",
+        "hls",
+        "media"
+      ],
+      "formats": [
+        "Código fuente",
+        "Audio"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Audio digital",
+        "Producción sonora"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "react-player",
+        "url": "https://github.com/cookpete/react-player",
+        "editor": "cookpete",
+        "thanks": "Gracias a cookpete por publicar react-player con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "RP",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/cookpete/react-player",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/cookpete/react-player"
+      }
+    },
+    {
+      "id": "design-nivo",
+      "title": "nivo",
+      "category": "design",
+      "origin": "external",
+      "author": "plouc",
+      "summary": "nivo provides a rich set of dataviz components, built on top of the awesome d3 and React libraries.",
+      "description": "nivo provides a rich set of dataviz components, built on top of the awesome d3 and React libraries. Proyecto de código abierto mantenido por plouc bajo licencia MIT (14,153 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "canvas",
+        "charts",
+        "components",
+        "d3js",
+        "dataviz",
+        "isomorphic"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "nivo",
+        "url": "https://github.com/plouc/nivo",
+        "editor": "plouc",
+        "thanks": "Gracias a plouc por publicar nivo con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "NI",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/plouc/nivo",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/plouc/nivo"
+      }
+    },
+    {
+      "id": "tools-drawio",
+      "title": "drawio",
+      "category": "tools",
+      "origin": "external",
+      "author": "jgraph",
+      "summary": "draw.io is a JavaScript, client-side editor for general diagramming.",
+      "description": "draw.io is a JavaScript, client-side editor for general diagramming. Proyecto de código abierto mantenido por jgraph bajo licencia Apache-2.0 (9,970 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "diagram",
+        "javascript",
+        "whiteboard"
+      ],
+      "formats": [
+        "Standalone",
+        "Código fuente"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Escritorio",
+        "Flujo creativo"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "drawio",
+        "url": "https://github.com/jgraph/drawio",
+        "editor": "jgraph",
+        "thanks": "Gracias a jgraph por publicar drawio con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "DR",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/jgraph/drawio",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/jgraph/drawio"
+      }
+    },
+    {
+      "id": "video-openscreen",
+      "title": "openscreen",
+      "category": "video",
+      "origin": "external",
+      "author": "getopenscreen",
+      "summary": "Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained.",
+      "description": "Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained. Proyecto de código abierto mantenido por getopenscreen bajo licencia MIT (9,728 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "cross-platform",
+        "electron",
+        "ffmpeg",
+        "open-source",
+        "product-demo",
+        "rust"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "openscreen",
+        "url": "https://github.com/getopenscreen/openscreen",
+        "editor": "getopenscreen",
+        "thanks": "Gracias a getopenscreen por publicar openscreen con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "OP",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/getopenscreen/openscreen",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/getopenscreen/openscreen"
+      }
+    },
+    {
+      "id": "audio-audiokit",
+      "title": "AudioKit",
+      "category": "audio",
+      "origin": "external",
+      "author": "AudioKit",
+      "summary": "Audio synthesis, processing, & analysis platform for iOS, macOS and tvOS.",
+      "description": "Audio synthesis, processing, & analysis platform for iOS, macOS and tvOS. Proyecto de código abierto mantenido por AudioKit bajo licencia MIT (11,520 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "audio",
+        "audiokit",
+        "ios",
+        "macos",
+        "midi",
+        "music"
+      ],
+      "formats": [
+        "Código fuente",
+        "Audio"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Audio digital",
+        "Producción sonora"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "AudioKit",
+        "url": "https://github.com/AudioKit/AudioKit",
+        "editor": "AudioKit",
+        "thanks": "Gracias a AudioKit por publicar AudioKit con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "AU",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/AudioKit/AudioKit",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/AudioKit/AudioKit"
+      }
+    },
+    {
+      "id": "design-rawgraphs-app",
+      "title": "rawgraphs-app",
+      "category": "design",
+      "origin": "external",
+      "author": "rawgraphs",
+      "summary": "A web interface to create custom vector-based visualizations on top of RAWGraphs core.",
+      "description": "A web interface to create custom vector-based visualizations on top of RAWGraphs core. Proyecto de código abierto mantenido por rawgraphs bajo licencia Apache-2.0 (9,068 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "d3js",
+        "data",
+        "data-visualization",
+        "ddj",
+        "design",
+        "rawgraphs"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "rawgraphs-app",
+        "url": "https://github.com/rawgraphs/rawgraphs-app",
+        "editor": "rawgraphs",
+        "thanks": "Gracias a rawgraphs por publicar rawgraphs-app con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "RA",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/rawgraphs/rawgraphs-app",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/rawgraphs/rawgraphs-app"
+      }
+    },
+    {
+      "id": "design-vue-fabric-editor",
+      "title": "vue-fabric-editor",
+      "category": "design",
+      "origin": "external",
+      "author": "ikuaitu",
+      "summary": "快图设计-基于fabric.js和Vue的开源图片编辑器，可自定义字体、素材、设计模板。fabric.js and Vue based image editor, can customize fonts, materials, design templates.",
+      "description": "快图设计-基于fabric.js和Vue的开源图片编辑器，可自定义字体、素材、设计模板。fabric.js and Vue based image editor, can customize fonts, materials, design templates. Proyecto de código abierto mantenido por ikuaitu bajo licencia MIT (8,016 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "canvas-editor",
+        "design",
+        "design-editor",
+        "editor",
+        "fabricjs",
+        "image-editor"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "vue-fabric-editor",
+        "url": "https://github.com/ikuaitu/vue-fabric-editor",
+        "editor": "ikuaitu",
+        "thanks": "Gracias a ikuaitu por publicar vue-fabric-editor con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "VF",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/ikuaitu/vue-fabric-editor",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/ikuaitu/vue-fabric-editor"
+      }
+    },
+    {
+      "id": "design-icons",
+      "title": "icons",
+      "category": "design",
+      "origin": "external",
+      "author": "twbs",
+      "summary": "Official open source SVG icon library for Bootstrap.",
+      "description": "Official open source SVG icon library for Bootstrap. Proyecto de código abierto mantenido por twbs bajo licencia MIT (8,200 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "bootstrap",
+        "font",
+        "icons",
+        "sprite",
+        "svg",
+        "woff"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "icons",
+        "url": "https://github.com/twbs/icons",
+        "editor": "twbs",
+        "thanks": "Gracias a twbs por publicar icons con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "IC",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/twbs/icons",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/twbs/icons"
+      }
+    },
+    {
+      "id": "design-svgl",
+      "title": "svgl",
+      "category": "design",
+      "origin": "external",
+      "author": "pheralb",
+      "summary": "🧩 A beautiful library with SVG logos. Built with Sveltekit & Tailwind CSS.",
+      "description": "🧩 A beautiful library with SVG logos. Built with Sveltekit & Tailwind CSS. Proyecto de código abierto mantenido por pheralb bajo licencia MIT (6,453 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "hacktoberfest",
+        "logos",
+        "open-source",
+        "optimized",
+        "svelte",
+        "sveltekit"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "svgl",
+        "url": "https://github.com/pheralb/svgl",
+        "editor": "pheralb",
+        "thanks": "Gracias a pheralb por publicar svgl con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "SV",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/pheralb/svgl",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/pheralb/svgl"
+      }
+    },
+    {
+      "id": "tools-pele",
+      "title": "pele",
+      "category": "tools",
+      "origin": "external",
+      "author": "obsidianmd",
+      "summary": "A fast, lightweight Mermaid renderer that outputs themeable SVG.",
+      "description": "A fast, lightweight Mermaid renderer that outputs themeable SVG. Proyecto de código abierto mantenido por obsidianmd bajo licencia MIT (2,984,237 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "mermaid",
+        "diagram",
+        "diagrams",
+        "flowchart",
+        "svg",
+        "renderer"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "pele",
+        "url": "https://www.npmjs.com/package/pele",
+        "editor": "obsidianmd",
+        "thanks": "Gracias a obsidianmd por publicar pele con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "PE",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/obsidianmd/pele",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/obsidianmd/pele"
+      }
+    },
+    {
+      "id": "design-three-mesh-bvh",
+      "title": "three-mesh-bvh",
+      "category": "design",
+      "origin": "external",
+      "author": "gkjohnson",
+      "summary": "A BVH implementation to speed up raycasting against three.js meshes.",
+      "description": "A BVH implementation to speed up raycasting against three.js meshes. Proyecto de código abierto mantenido por gkjohnson bajo licencia MIT (7,952,640 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "graphics",
+        "raycast",
+        "tree",
+        "bounds",
+        "threejs",
+        "three-js"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "three-mesh-bvh",
+        "url": "https://www.npmjs.com/package/three-mesh-bvh",
+        "editor": "gkjohnson",
+        "thanks": "Gracias a gkjohnson por publicar three-mesh-bvh con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "TM",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/gkjohnson/three-mesh-bvh",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/gkjohnson/three-mesh-bvh"
+      }
+    },
+    {
+      "id": "code-dialkit",
+      "title": "dialkit",
+      "category": "code",
+      "origin": "external",
+      "author": "joshpuckett",
+      "summary": "Live controls for tuning interfaces in React, Solid, Svelte, Vue, Lit, and plain JavaScript.",
+      "description": "Live controls for tuning interfaces in React, Solid, Svelte, Vue, Lit, and plain JavaScript. Proyecto de código abierto mantenido por joshpuckett bajo licencia MIT (538,617 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "react",
+        "solid",
+        "solidjs",
+        "svelte",
+        "vue",
+        "lit"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "dialkit",
+        "url": "https://www.npmjs.com/package/dialkit",
+        "editor": "joshpuckett",
+        "thanks": "Gracias a joshpuckett por publicar dialkit con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "DI",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/joshpuckett/dialkit",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/joshpuckett/dialkit"
+      }
+    },
+    {
+      "id": "ext-omni-viewer",
+      "title": "omni-viewer",
+      "category": "extensions",
+      "origin": "external",
+      "author": "battlecook",
+      "summary": "A VSCode extension for viewing audio, image, video, archive, csv, DBC, ARXML, A2L, ASC, BLF, MF4, Avro, ROS bag, PCAP, PCAPNG, STEP, DB3, ReqIF, excel, word, powerpoint, parquet, Shapefile, GeoJSON, Arrow IPC, Feather, f.",
+      "description": "A VSCode extension for viewing audio, image, video, archive, csv, DBC, ARXML, A2L, ASC, BLF, MF4, Avro, ROS bag, PCAP, PCAPNG, STEP, DB3, ReqIF, excel, word, powerpoint, parquet, Shapefile, GeoJSON, Arrow IPC, Feather, f. Proyecto de código abierto mantenido por battlecook bajo licencia MIT (198,148 descargas en Open VSX), incorporado mediante curación automática desde Open VSX.",
+      "tags": [
+        "a2l",
+        "archive",
+        "arxml",
+        "asc",
+        "audio",
+        "avro"
+      ],
+      "formats": [
+        "VSIX",
+        "Open VSX"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "VS Code",
+        "VSCodium"
+      ],
+      "compatibility": [
+        "Editor de código",
+        "Open VSX"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "omni-viewer",
+        "url": "https://open-vsx.org/extension/battlecook/omni-viewer",
+        "editor": "battlecook",
+        "thanks": "Gracias a battlecook por publicar omni-viewer con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "icons",
+        "label": "OV",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/battlecook/vscode-omni-viewer",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/battlecook/vscode-omni-viewer"
+      }
+    },
+    {
+      "id": "design-canvas",
+      "title": "canvas",
+      "category": "design",
+      "origin": "external",
+      "author": "automattic",
+      "summary": "Canvas graphics API backed by Cairo.",
+      "description": "Canvas graphics API backed by Cairo. Proyecto de código abierto mantenido por automattic bajo licencia MIT (12,339,570 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "canvas",
+        "graphic",
+        "graphics",
+        "pixman",
+        "cairo",
+        "image"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "canvas",
+        "url": "https://www.npmjs.com/package/canvas",
+        "editor": "automattic",
+        "thanks": "Gracias a automattic por publicar canvas con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "CA",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/automattic/node-canvas",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/automattic/node-canvas"
+      }
+    },
+    {
+      "id": "color-react-colorful",
+      "title": "react-colorful",
+      "category": "color",
+      "origin": "external",
+      "author": "omgovich",
+      "summary": "🎨 A tiny (3,1 KB) color picker component for React and Preact apps. Fast, well-tested, dependency-free, mobile-friendly and accessible.",
+      "description": "🎨 A tiny (3,1 KB) color picker component for React and Preact apps. Fast, well-tested, dependency-free, mobile-friendly and accessible. Proyecto de código abierto mantenido por omgovich bajo licencia MIT (9,817,148 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "react",
+        "color picker",
+        "react-component",
+        "colorpicker",
+        "tiny",
+        "hex"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "react-colorful",
+        "url": "https://www.npmjs.com/package/react-colorful",
+        "editor": "omgovich",
+        "thanks": "Gracias a omgovich por publicar react-colorful con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "swatch",
+        "label": "RC",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/omgovich/react-colorful",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/omgovich/react-colorful"
+      }
+    },
+    {
+      "id": "audio-media-chrome",
+      "title": "media-chrome",
+      "category": "audio",
+      "origin": "external",
+      "author": "muxinc",
+      "summary": "Custom elements (web components) for making audio and video player controls that look great in your website or app.",
+      "description": "Custom elements (web components) for making audio and video player controls that look great in your website or app. Proyecto de código abierto mantenido por muxinc bajo licencia MIT (6,852,815 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "webcomponent",
+        "html5",
+        "video",
+        "audio",
+        "media",
+        "player"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "media-chrome",
+        "url": "https://www.npmjs.com/package/media-chrome",
+        "editor": "muxinc",
+        "thanks": "Gracias a muxinc por publicar media-chrome con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "MC",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/muxinc/media-chrome",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/muxinc/media-chrome"
+      }
+    },
+    {
+      "id": "font-harfbuzzjs",
+      "title": "harfbuzzjs",
+      "category": "fonts",
+      "origin": "external",
+      "author": "harfbuzz",
+      "summary": "Minimal version of HarfBuzz for JavaScript use.",
+      "description": "Minimal version of HarfBuzz for JavaScript use. Proyecto de código abierto mantenido por harfbuzz bajo licencia MIT (6,257,082 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "harfbuzz",
+        "opentype",
+        "truetype",
+        "ttf",
+        "otf",
+        "graphics"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "harfbuzzjs",
+        "url": "https://www.npmjs.com/package/harfbuzzjs",
+        "editor": "harfbuzz",
+        "thanks": "Gracias a harfbuzz por publicar harfbuzzjs con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "type",
+        "label": "Aa",
+        "family": "sans",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/harfbuzz/harfbuzzjs",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/harfbuzz/harfbuzzjs"
+      }
+    },
+    {
+      "id": "code-react-native-keyboard-controller",
+      "title": "react-native-keyboard-controller",
+      "category": "code",
+      "origin": "external",
+      "author": "kirillzyusko",
+      "summary": "Keyboard manager which works in identical way on both iOS and Android.",
+      "description": "Keyboard manager which works in identical way on both iOS and Android. Proyecto de código abierto mantenido por kirillzyusko bajo licencia MIT (5,750,355 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "react-native",
+        "keyboard",
+        "interactive",
+        "dismiss",
+        "animation",
+        "focused input"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "react-native-keyboard-controller",
+        "url": "https://www.npmjs.com/package/react-native-keyboard-controller",
+        "editor": "kirillzyusko",
+        "thanks": "Gracias a kirillzyusko por publicar react-native-keyboard-controller con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "RN",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/kirillzyusko/react-native-keyboard-controller",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/kirillzyusko/react-native-keyboard-controller"
+      }
+    },
+    {
+      "id": "code-ag-charts-types",
+      "title": "ag-charts-types",
+      "category": "code",
+      "origin": "external",
+      "author": "ag-grid",
+      "summary": "Advanced Charting / Charts supporting Javascript / Typescript / React / Angular / Vue.",
+      "description": "Advanced Charting / Charts supporting Javascript / Typescript / React / Angular / Vue. Proyecto de código abierto mantenido por ag-grid bajo licencia MIT (5,490,678 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "chart",
+        "charts",
+        "data",
+        "angular",
+        "angular-component",
+        "react"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "ag-charts-types",
+        "url": "https://www.npmjs.com/package/ag-charts-types",
+        "editor": "ag-grid",
+        "thanks": "Gracias a ag-grid por publicar ag-charts-types con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "AC",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-28",
+      "verified": "2026-12-28",
+      "repo": "https://github.com/ag-grid/ag-charts",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/ag-grid/ag-charts"
       }
     }
   ]

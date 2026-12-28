@@ -1,45 +1,45 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T11:17:16.865Z",
-  "runId": "2026-12-27",
+  "generatedAt": "2026-12-28T13:27:07.931Z",
+  "runId": "2026-12-28",
   "target": 1000,
-  "durationMs": 167926,
+  "durationMs": 173536,
   "catalog": {
-    "assets": 1025,
-    "version": "2026.12.27"
+    "assets": 1050,
+    "version": "2026.12.28"
   },
   "queue": {
-    "total": 967,
+    "total": 968,
     "bySource": {
-      "github": 483,
-      "npm": 399,
-      "openvsx": 85
+      "github": 484,
+      "npm": 400,
+      "openvsx": 84
     },
     "byCategory": {
-      "design": 316,
+      "design": 315,
       "audio": 143,
       "code": 134,
-      "extensions": 109,
+      "extensions": 107,
       "fonts": 91,
-      "video": 72,
-      "tools": 51,
+      "video": 73,
+      "tools": 52,
       "color": 30,
-      "textures": 21
+      "textures": 23
     },
     "byLicense": {
-      "MIT": 662,
-      "Apache-2.0": 117,
+      "MIT": 661,
+      "Apache-2.0": 114,
       "GPL-3.0": 52,
-      "AGPL-3.0": 25,
+      "AGPL-3.0": 26,
       "BSD-3-Clause": 20,
       "OFL-1.1": 16,
       "ISC": 14,
+      "LGPL-2.1": 10,
       "CC0-1.0": 10,
-      "LGPL-2.1": 9,
-      "BSD-2-Clause": 8,
-      "GPL-2.0": 8,
+      "BSD-2-Clause": 9,
+      "GPL-2.0": 9,
+      "LGPL-3.0": 7,
       "MPL-2.0": 6,
-      "LGPL-3.0": 6,
       "Zlib": 4,
       "Unlicense": 3,
       "CC-BY-4.0": 2,
@@ -49,8 +49,6 @@
       "EPL-2.0": 1
     },
     "newest": [
-      "npm-canvas",
-      "npm-react-colorful",
       "npm-napi-rs-canvas",
       "npm-webpack-bundle-analyzer",
       "npm-postcss-svgo",
@@ -72,33 +70,35 @@
       "npm-mini-svg-data-uri",
       "npm-pdf-lib-fontkit",
       "npm-normalize-svg-path",
-      "npm-pdf-lib-standard-fonts"
+      "npm-pdf-lib-standard-fonts",
+      "npm-svg-arc-to-cubic-bezier",
+      "npm-abs-svg-path"
     ]
   },
   "run": {
-    "discovered": 1236,
-    "added": 1236,
-    "kept": 1000,
-    "addedInQueue": 3,
-    "dropped": 1236,
+    "discovered": 1231,
+    "added": 1231,
+    "kept": 967,
+    "addedInQueue": 33,
+    "dropped": 1198,
     "pruned": 0,
     "bySource": {
-      "github": 605,
-      "npm": 630,
-      "openvsx": 1
+      "github": 602,
+      "npm": 625,
+      "openvsx": 4
     },
     "queries": {
       "github": 30,
       "npm": 23,
       "openvsx": 20
     },
-    "requests": 294,
+    "requests": 293,
     "errors": []
   },
   "curation": {
-    "lastRunAt": "2026-12-27T11:20:04.891Z",
+    "lastRunAt": "2026-12-28T13:30:01.583Z",
     "promoted": 25,
-    "quarantined": 8,
+    "quarantined": 7,
     "metricsFile": "tools/inbox/curation-metrics.json"
   }
 }
