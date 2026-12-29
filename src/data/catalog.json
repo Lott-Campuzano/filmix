@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.28",
-  "updated": "2026-12-28",
+  "version": "2026.12.29",
+  "updated": "2026-12-29",
   "categories": [
     {
       "id": "fonts",
@@ -53748,6 +53748,1378 @@
       "repo": "https://github.com/ag-grid/ag-charts",
       "media": {
         "poster": "https://opengraph.githubassets.com/1/ag-grid/ag-charts"
+      }
+    },
+    {
+      "id": "audio-universalthroat",
+      "title": "UniversalThroat",
+      "category": "audio",
+      "origin": "external",
+      "author": "babysor",
+      "summary": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
+      "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM. Proyecto de código abierto mantenido por babysor bajo licencia MIT (36,840 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "audio",
+        "beatbox",
+        "bioacoustics",
+        "browser",
+        "dsp",
+        "fdtd"
+      ],
+      "formats": [
+        "Código fuente",
+        "Audio"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Audio digital",
+        "Producción sonora"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "UniversalThroat",
+        "url": "https://github.com/babysor/UniversalThroat",
+        "editor": "babysor",
+        "thanks": "Gracias a babysor por publicar UniversalThroat con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "UN",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/babysor/UniversalThroat",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/babysor/UniversalThroat"
+      }
+    },
+    {
+      "id": "design-zrender",
+      "title": "zrender",
+      "category": "design",
+      "origin": "external",
+      "author": "ecomfe",
+      "summary": "A lightweight graphic library providing 2d draw for Apache ECharts.",
+      "description": "A lightweight graphic library providing 2d draw for Apache ECharts. Proyecto de código abierto mantenido por ecomfe bajo licencia BSD-3-Clause (6,319 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "2d",
+        "canvas",
+        "html5",
+        "svg",
+        "vector-graphics"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "BSD-3-Clause",
+      "licenseNote": "BSD 3-Clause: redistribución permitida sin uso promocional del nombre del autor.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "zrender",
+        "url": "https://github.com/ecomfe/zrender",
+        "editor": "ecomfe",
+        "thanks": "Gracias a ecomfe por publicar zrender con una licencia abierta (BSD-3-Clause)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "ZR",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/ecomfe/zrender",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/ecomfe/zrender"
+      }
+    },
+    {
+      "id": "code-css-doodle",
+      "title": "css-doodle",
+      "category": "code",
+      "origin": "external",
+      "author": "css-doodle",
+      "summary": "A web component for visual art and creative coding.",
+      "description": "A web component for visual art and creative coding. Proyecto de código abierto mantenido por css-doodle bajo licencia MIT (6,106 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "creative-coding",
+        "css",
+        "css-doodle",
+        "generative",
+        "generative-art",
+        "patterns"
+      ],
+      "formats": [
+        "Código fuente",
+        "Web"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "css-doodle",
+        "url": "https://github.com/css-doodle/css-doodle",
+        "editor": "css-doodle",
+        "thanks": "Gracias a css-doodle por publicar css-doodle con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "CD",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/css-doodle/css-doodle",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/css-doodle/css-doodle"
+      }
+    },
+    {
+      "id": "font-beautiful-web-type",
+      "title": "beautiful-web-type",
+      "category": "fonts",
+      "origin": "external",
+      "author": "ubuwaits",
+      "summary": "In-depth guide to the best open-source typefaces: https://www.beautifulwebtype.com.",
+      "description": "In-depth guide to the best open-source typefaces: https://www.beautifulwebtype.com. Proyecto de código abierto mantenido por ubuwaits bajo licencia MIT (7,354 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "font",
+        "fonts",
+        "google-fonts",
+        "typeface",
+        "typography",
+        "webfonts"
+      ],
+      "formats": [
+        "OTF",
+        "TTF",
+        "WOFF2"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "CSS",
+        "Escritorio",
+        "Web"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "beautiful-web-type",
+        "url": "https://github.com/ubuwaits/beautiful-web-type",
+        "editor": "ubuwaits",
+        "thanks": "Gracias a ubuwaits por publicar beautiful-web-type con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "type",
+        "label": "Aa",
+        "family": "sans",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/ubuwaits/beautiful-web-type",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/ubuwaits/beautiful-web-type"
+      }
+    },
+    {
+      "id": "video-youdub-desktop",
+      "title": "YouDub-Desktop",
+      "category": "video",
+      "origin": "external",
+      "author": "liuzhao1225",
+      "summary": "Open-source AI video localization and dubbing for YouTube/Bilibili: speech recognition, subtitle translation, voice cloning, audio mixing and rendering. 开源 AI 视频翻译配音工具。.",
+      "description": "Open-source AI video localization and dubbing for YouTube/Bilibili: speech recognition, subtitle translation, voice cloning, audio mixing and rendering. 开源 AI 视频翻译配音工具。. Proyecto de código abierto mantenido por liuzhao1225 bajo licencia Apache-2.0 (6,020 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "ai-dubbing",
+        "ai-video-translation",
+        "bilibili",
+        "demucs",
+        "fastapi",
+        "ffmpeg"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "YouDub-Desktop",
+        "url": "https://github.com/liuzhao1225/YouDub-Desktop",
+        "editor": "liuzhao1225",
+        "thanks": "Gracias a liuzhao1225 por publicar YouDub-Desktop con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "YD",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/liuzhao1225/YouDub-Desktop",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/liuzhao1225/YouDub-Desktop"
+      }
+    },
+    {
+      "id": "design-billboard-js",
+      "title": "billboard.js",
+      "category": "design",
+      "origin": "external",
+      "author": "naver",
+      "summary": "📊 Re-usable, easy interface JavaScript chart library based on D3.js, with SVG and Canvas rendering support.",
+      "description": "📊 Re-usable, easy interface JavaScript chart library based on D3.js, with SVG and Canvas rendering support. Proyecto de código abierto mantenido por naver bajo licencia MIT (6,030 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "canvas",
+        "charting-library",
+        "d3",
+        "data-visualizations",
+        "graph",
+        "svg"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "billboard.js",
+        "url": "https://github.com/naver/billboard.js",
+        "editor": "naver",
+        "thanks": "Gracias a naver por publicar billboard.js con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "BJ",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/naver/billboard.js",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/naver/billboard.js"
+      }
+    },
+    {
+      "id": "design-engine",
+      "title": "engine",
+      "category": "design",
+      "origin": "external",
+      "author": "galacean",
+      "summary": "A typescript interactive engine, support 2D, 3D, animation, physics, built on WebGL and glTF.",
+      "description": "A typescript interactive engine, support 2D, 3D, animation, physics, built on WebGL and glTF. Proyecto de código abierto mantenido por galacean bajo licencia MIT (5,934 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "2d",
+        "3d",
+        "animation",
+        "graphics",
+        "html5",
+        "input"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "engine",
+        "url": "https://github.com/galacean/engine",
+        "editor": "galacean",
+        "thanks": "Gracias a galacean por publicar engine con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "EN",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/galacean/engine",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/galacean/engine"
+      }
+    },
+    {
+      "id": "code-react-chartjs-2",
+      "title": "react-chartjs-2",
+      "category": "code",
+      "origin": "external",
+      "author": "reactchartjs",
+      "summary": "React components for Chart.js, the most popular charting library.",
+      "description": "React components for Chart.js, the most popular charting library. Proyecto de código abierto mantenido por reactchartjs bajo licencia MIT (6,941 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "chart",
+        "charting-library",
+        "chartjs",
+        "chartjs-2",
+        "charts",
+        "data-visualization"
+      ],
+      "formats": [
+        "Código fuente",
+        "Web"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "react-chartjs-2",
+        "url": "https://github.com/reactchartjs/react-chartjs-2",
+        "editor": "reactchartjs",
+        "thanks": "Gracias a reactchartjs por publicar react-chartjs-2 con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "RC",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/reactchartjs/react-chartjs-2",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/reactchartjs/react-chartjs-2"
+      }
+    },
+    {
+      "id": "design-iconify",
+      "title": "iconify",
+      "category": "design",
+      "origin": "external",
+      "author": "iconify",
+      "summary": "Universal icon framework. One syntax for FontAwesome, Material Design Icons, DashIcons, Feather Icons, EmojiOne, Noto Emoji and many other open source icon sets (over 200 icon sets and ~300k icons). SVG framework, React,.",
+      "description": "Universal icon framework. One syntax for FontAwesome, Material Design Icons, DashIcons, Feather Icons, EmojiOne, Noto Emoji and many other open source icon sets (over 200 icon sets and ~300k icons). SVG framework, React,. Proyecto de código abierto mantenido por iconify bajo licencia MIT (6,453 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "emoji",
+        "glyph-fonts",
+        "icons",
+        "svg",
+        "svg-framework",
+        "vector-icons"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "iconify",
+        "url": "https://github.com/iconify/iconify",
+        "editor": "iconify",
+        "thanks": "Gracias a iconify por publicar iconify con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "IC",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/iconify/iconify",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/iconify/iconify"
+      }
+    },
+    {
+      "id": "design-git-city",
+      "title": "git-city",
+      "category": "design",
+      "origin": "external",
+      "author": "srizzon",
+      "summary": "Your GitHub profile as a 3D pixel art building in an interactive city.",
+      "description": "Your GitHub profile as a 3D pixel art building in an interactive city. Proyecto de código abierto mantenido por srizzon bajo licencia AGPL-3.0 (6,024 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "3d",
+        "github",
+        "nextjs",
+        "pixel-art",
+        "react",
+        "react-three-fiber"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "AGPL-3.0",
+      "licenseNote": "GNU AGPL 3.0: copyleft fuerte también en uso como servicio en red.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "git-city",
+        "url": "https://github.com/srizzon/git-city",
+        "editor": "srizzon",
+        "thanks": "Gracias a srizzon por publicar git-city con una licencia abierta (AGPL-3.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "GC",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/srizzon/git-city",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/srizzon/git-city"
+      }
+    },
+    {
+      "id": "design-leafer-ui",
+      "title": "leafer-ui",
+      "category": "design",
+      "origin": "external",
+      "author": "leaferjs",
+      "summary": "An easy-to-use Canvas engine for building interactive and editable graphics applications — an infinite canvas engine for the AI era.",
+      "description": "An easy-to-use Canvas engine for building interactive and editable graphics applications — an infinite canvas engine for the AI era. Proyecto de código abierto mantenido por leaferjs bajo licencia MIT (4,537 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "ai-canvas",
+        "ai-design",
+        "ai-video",
+        "canvas",
+        "canvas-editor",
+        "canvas-engine"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "leafer-ui",
+        "url": "https://github.com/leaferjs/leafer-ui",
+        "editor": "leaferjs",
+        "thanks": "Gracias a leaferjs por publicar leafer-ui con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "LU",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/leaferjs/leafer-ui",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/leaferjs/leafer-ui"
+      }
+    },
+    {
+      "id": "design-unplugin-icons",
+      "title": "unplugin-icons",
+      "category": "design",
+      "origin": "external",
+      "author": "unplugin",
+      "summary": "🤹 Access thousands of icons as components on-demand universally.",
+      "description": "🤹 Access thousands of icons as components on-demand universally. Proyecto de código abierto mantenido por unplugin bajo licencia MIT (4,960 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "iconify",
+        "icons",
+        "jsx",
+        "nuxt",
+        "react",
+        "unplugin"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "unplugin-icons",
+        "url": "https://github.com/unplugin/unplugin-icons",
+        "editor": "unplugin",
+        "thanks": "Gracias a unplugin por publicar unplugin-icons con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "UI",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/unplugin/unplugin-icons",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/unplugin/unplugin-icons"
+      }
+    },
+    {
+      "id": "video-subtitle-extractor",
+      "title": "video-subtitle-extractor",
+      "category": "video",
+      "origin": "external",
+      "author": "YaoFANGUK",
+      "summary": "视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files.",
+      "description": "视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files. Proyecto de código abierto mantenido por YaoFANGUK bajo licencia Apache-2.0 (9,822 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "deep-learning",
+        "extract",
+        "hardsub",
+        "ocr",
+        "ripper",
+        "srt"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "video-subtitle-extractor",
+        "url": "https://github.com/YaoFANGUK/video-subtitle-extractor",
+        "editor": "YaoFANGUK",
+        "thanks": "Gracias a YaoFANGUK por publicar video-subtitle-extractor con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "VS",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/YaoFANGUK/video-subtitle-extractor",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/YaoFANGUK/video-subtitle-extractor"
+      }
+    },
+    {
+      "id": "audio-essentia",
+      "title": "essentia",
+      "category": "audio",
+      "origin": "external",
+      "author": "MTG",
+      "summary": "C++ library for audio and music analysis, description and synthesis, including Python bindings.",
+      "description": "C++ library for audio and music analysis, description and synthesis, including Python bindings. Proyecto de código abierto mantenido por MTG bajo licencia AGPL-3.0 (3,860 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "audio",
+        "audio-analysis",
+        "c-plus-plus",
+        "dsp",
+        "essentia",
+        "music"
+      ],
+      "formats": [
+        "Código fuente",
+        "Audio"
+      ],
+      "license": "AGPL-3.0",
+      "licenseNote": "GNU AGPL 3.0: copyleft fuerte también en uso como servicio en red.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Audio digital",
+        "Producción sonora"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "essentia",
+        "url": "https://github.com/MTG/essentia",
+        "editor": "MTG",
+        "thanks": "Gracias a MTG por publicar essentia con una licencia abierta (AGPL-3.0)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "ES",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/MTG/essentia",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/MTG/essentia"
+      }
+    },
+    {
+      "id": "video-vidgear",
+      "title": "vidgear",
+      "category": "video",
+      "origin": "external",
+      "author": "abhiTronix",
+      "summary": "A High-performance cross-platform Video Processing Python framework powerpacked with unique trailblazing features :fire:.",
+      "description": "A High-performance cross-platform Video Processing Python framework powerpacked with unique trailblazing features :fire:. Proyecto de código abierto mantenido por abhiTronix bajo licencia Apache-2.0 (3,746 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "dash",
+        "ffmpeg",
+        "framework",
+        "hls",
+        "live-streaming",
+        "multithreading"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "vidgear",
+        "url": "https://github.com/abhiTronix/vidgear",
+        "editor": "abhiTronix",
+        "thanks": "Gracias a abhiTronix por publicar vidgear con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "VI",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/abhiTronix/vidgear",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/abhiTronix/vidgear"
+      }
+    },
+    {
+      "id": "audio-custom-media-element",
+      "title": "custom-media-element",
+      "category": "audio",
+      "origin": "external",
+      "author": "muxinc",
+      "summary": "A custom element for extending the native media elements (<audio> or <video>).",
+      "description": "A custom element for extending the native media elements (<audio> or <video>). Proyecto de código abierto mantenido por muxinc bajo licencia MIT (4,447,023 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "custom",
+        "element",
+        "video",
+        "audio",
+        "media",
+        "web"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "custom-media-element",
+        "url": "https://www.npmjs.com/package/custom-media-element",
+        "editor": "muxinc",
+        "thanks": "Gracias a muxinc por publicar custom-media-element con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "CM",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/muxinc/media-elements",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/muxinc/media-elements"
+      }
+    },
+    {
+      "id": "code-react-zoom-pan-pinch",
+      "title": "react-zoom-pan-pinch",
+      "category": "code",
+      "origin": "external",
+      "author": "bettertyped",
+      "summary": "Zoom and pan html elements in easy way.",
+      "description": "Zoom and pan html elements in easy way. Proyecto de código abierto mantenido por bettertyped bajo licencia MIT (4,327,442 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "react",
+        "zoom",
+        "pan",
+        "pinch",
+        "animation",
+        "velocity"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "react-zoom-pan-pinch",
+        "url": "https://www.npmjs.com/package/react-zoom-pan-pinch",
+        "editor": "bettertyped",
+        "thanks": "Gracias a bettertyped por publicar react-zoom-pan-pinch con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "RZ",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/bettertyped/react-zoom-pan-pinch",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/bettertyped/react-zoom-pan-pinch"
+      }
+    },
+    {
+      "id": "design-path2d",
+      "title": "path2d",
+      "category": "design",
+      "origin": "external",
+      "author": "nilzona",
+      "summary": "Path2D API for node. Can be used for server-side rendering with canvas.",
+      "description": "Path2D API for node. Can be used for server-side rendering with canvas. Proyecto de código abierto mantenido por nilzona bajo licencia MIT (4,137,028 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "path2d",
+        "polyfill",
+        "canvas",
+        "roundrect"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "path2d",
+        "url": "https://www.npmjs.com/package/path2d",
+        "editor": "nilzona",
+        "thanks": "Gracias a nilzona por publicar path2d con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "PA",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/nilzona/path2d-polyfill",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/nilzona/path2d-polyfill"
+      }
+    },
+    {
+      "id": "design-fortawesome-react-fontawesome",
+      "title": "@fortawesome/react-fontawesome",
+      "category": "design",
+      "origin": "external",
+      "author": "lordofbacon",
+      "summary": "Official React component for Font Awesome.",
+      "description": "Official React component for Font Awesome. Proyecto de código abierto mantenido por lordofbacon bajo licencia MIT (3,069,351 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "fontawesome",
+        "font-awesome",
+        "react",
+        "javascript",
+        "svg",
+        "icons"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@fortawesome/react-fontawesome",
+        "url": "https://www.npmjs.com/package/@fortawesome/react-fontawesome",
+        "editor": "lordofbacon",
+        "thanks": "Gracias a lordofbacon por publicar @fortawesome/react-fontawesome con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "RF",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/fortawesome/react-fontawesome",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/fortawesome/react-fontawesome"
+      }
+    },
+    {
+      "id": "code-lottiefiles-dotlottie-web",
+      "title": "@lottiefiles/dotlottie-web",
+      "category": "code",
+      "origin": "external",
+      "author": "lottiefiles",
+      "summary": "Lottie and DotLottie player for the web.",
+      "description": "Lottie and DotLottie player for the web. Proyecto de código abierto mantenido por lottiefiles bajo licencia MIT (2,937,019 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "dotlottie",
+        "lottie",
+        "player",
+        "animation",
+        "web",
+        "canvas"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@lottiefiles/dotlottie-web",
+        "url": "https://www.npmjs.com/package/@lottiefiles/dotlottie-web",
+        "editor": "lottiefiles",
+        "thanks": "Gracias a lottiefiles por publicar @lottiefiles/dotlottie-web con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "DW",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/lottiefiles/dotlottie-web",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/lottiefiles/dotlottie-web"
+      }
+    },
+    {
+      "id": "code-formkit-auto-animate",
+      "title": "@formkit/auto-animate",
+      "category": "code",
+      "origin": "external",
+      "author": "formkit",
+      "summary": "Add motion to your apps with a single line of code.",
+      "description": "Add motion to your apps with a single line of code. Proyecto de código abierto mantenido por formkit bajo licencia MIT (2,830,356 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "animation",
+        "transition",
+        "react",
+        "preact",
+        "vue",
+        "angular"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@formkit/auto-animate",
+        "url": "https://www.npmjs.com/package/@formkit/auto-animate",
+        "editor": "formkit",
+        "thanks": "Gracias a formkit por publicar @formkit/auto-animate con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "AA",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/formkit/auto-animate",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/formkit/auto-animate"
+      }
+    },
+    {
+      "id": "code-echarts-for-react",
+      "title": "echarts-for-react",
+      "category": "code",
+      "origin": "external",
+      "author": "hustcc",
+      "summary": "Apache Echarts components for React.",
+      "description": "Apache Echarts components for React. Proyecto de código abierto mantenido por hustcc bajo licencia MIT (2,423,666 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "react",
+        "component",
+        "echarts-react",
+        "echarts",
+        "react-echarts",
+        "chart"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "echarts-for-react",
+        "url": "https://www.npmjs.com/package/echarts-for-react",
+        "editor": "hustcc",
+        "thanks": "Gracias a hustcc por publicar echarts-for-react con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "EF",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/hustcc/echarts-for-react",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/hustcc/echarts-for-react"
+      }
+    },
+    {
+      "id": "design-material-symbols",
+      "title": "material-symbols",
+      "category": "design",
+      "origin": "external",
+      "author": "marella",
+      "summary": "Latest variable icon fonts and CSS for Material Symbols.",
+      "description": "Latest variable icon fonts and CSS for Material Symbols. Proyecto de código abierto mantenido por marella bajo licencia Apache-2.0 (845,298 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "material-symbols",
+        "material-icons",
+        "material-design-icons",
+        "material-design",
+        "material",
+        "symbols"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "material-symbols",
+        "url": "https://www.npmjs.com/package/material-symbols",
+        "editor": "marella",
+        "thanks": "Gracias a marella por publicar material-symbols con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "MS",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/marella/material-symbols",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/marella/material-symbols"
+      }
+    },
+    {
+      "id": "design-react-native-vector-icons-common",
+      "title": "@react-native-vector-icons/common",
+      "category": "design",
+      "origin": "external",
+      "author": "oblador",
+      "summary": "Customizable Icons for React Native with support for image source and full styling.",
+      "description": "Customizable Icons for React Native with support for image source and full styling. Proyecto de código abierto mantenido por oblador bajo licencia MIT (639,887 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "react-native",
+        "ios",
+        "android",
+        "osx",
+        "windows",
+        "macos"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@react-native-vector-icons/common",
+        "url": "https://www.npmjs.com/package/@react-native-vector-icons/common",
+        "editor": "oblador",
+        "thanks": "Gracias a oblador por publicar @react-native-vector-icons/common con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "CO",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/oblador/react-native-vector-icons",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/oblador/react-native-vector-icons"
+      }
+    },
+    {
+      "id": "font-remark-smartypants",
+      "title": "remark-smartypants",
+      "category": "fonts",
+      "origin": "external",
+      "author": "silvenon",
+      "summary": "remark plugin to implement SmartyPants.",
+      "description": "remark plugin to implement SmartyPants. Proyecto de código abierto mantenido por silvenon bajo licencia MIT (6,420,593 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "unified",
+        "remark",
+        "remark-plugin",
+        "smartypants",
+        "punctuation",
+        "typography"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "remark-smartypants",
+        "url": "https://www.npmjs.com/package/remark-smartypants",
+        "editor": "silvenon",
+        "thanks": "Gracias a silvenon por publicar remark-smartypants con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "type",
+        "label": "Aa",
+        "family": "sans",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2026-12-29",
+      "verified": "2026-12-29",
+      "repo": "https://github.com/silvenon/remark-smartypants",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/silvenon/remark-smartypants"
       }
     }
   ]

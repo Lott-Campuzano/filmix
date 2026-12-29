@@ -1,41 +1,41 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T13:27:07.931Z",
-  "runId": "2026-12-28",
+  "generatedAt": "2026-12-29T12:50:27.897Z",
+  "runId": "2026-12-29",
   "target": 1000,
-  "durationMs": 173536,
+  "durationMs": 172895,
   "catalog": {
-    "assets": 1050,
-    "version": "2026.12.28"
+    "assets": 1075,
+    "version": "2026.12.29"
   },
   "queue": {
-    "total": 968,
+    "total": 967,
     "bySource": {
-      "github": 484,
+      "github": 483,
       "npm": 400,
       "openvsx": 84
     },
     "byCategory": {
-      "design": 315,
-      "audio": 143,
-      "code": 134,
-      "extensions": 107,
-      "fonts": 91,
-      "video": 73,
-      "tools": 52,
+      "design": 313,
+      "audio": 145,
+      "code": 130,
+      "extensions": 108,
+      "fonts": 92,
+      "video": 72,
+      "tools": 53,
       "color": 30,
-      "textures": 23
+      "textures": 24
     },
     "byLicense": {
-      "MIT": 661,
-      "Apache-2.0": 114,
-      "GPL-3.0": 52,
+      "MIT": 658,
+      "Apache-2.0": 111,
+      "GPL-3.0": 55,
       "AGPL-3.0": 26,
-      "BSD-3-Clause": 20,
-      "OFL-1.1": 16,
+      "BSD-3-Clause": 19,
+      "OFL-1.1": 17,
       "ISC": 14,
+      "CC0-1.0": 12,
       "LGPL-2.1": 10,
-      "CC0-1.0": 10,
       "BSD-2-Clause": 9,
       "GPL-2.0": 9,
       "LGPL-3.0": 7,
@@ -76,15 +76,15 @@
     ]
   },
   "run": {
-    "discovered": 1231,
-    "added": 1231,
-    "kept": 967,
-    "addedInQueue": 33,
-    "dropped": 1198,
+    "discovered": 1202,
+    "added": 1202,
+    "kept": 968,
+    "addedInQueue": 32,
+    "dropped": 1170,
     "pruned": 0,
     "bySource": {
-      "github": 602,
-      "npm": 625,
+      "github": 581,
+      "npm": 617,
       "openvsx": 4
     },
     "queries": {
@@ -92,13 +92,13 @@
       "npm": 23,
       "openvsx": 20
     },
-    "requests": 293,
+    "requests": 294,
     "errors": []
   },
   "curation": {
-    "lastRunAt": "2026-12-28T13:30:01.583Z",
+    "lastRunAt": "2026-12-29T12:53:20.881Z",
     "promoted": 25,
-    "quarantined": 7,
+    "quarantined": 8,
     "metricsFile": "tools/inbox/curation-metrics.json"
   }
 }
