@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T12:50:27.897Z",
-  "runId": "2026-12-29",
+  "generatedAt": "2026-12-30T12:00:42.279Z",
+  "runId": "2026-12-30",
   "target": 1000,
-  "durationMs": 172895,
+  "durationMs": 180062,
   "catalog": {
-    "assets": 1075,
-    "version": "2026.12.29"
+    "assets": 1100,
+    "version": "2026.12.30"
   },
   "queue": {
     "total": 967,
@@ -16,24 +16,24 @@
       "openvsx": 84
     },
     "byCategory": {
-      "design": 313,
-      "audio": 145,
+      "design": 308,
+      "audio": 146,
       "code": 130,
       "extensions": 108,
-      "fonts": 92,
-      "video": 72,
-      "tools": 53,
-      "color": 30,
-      "textures": 24
+      "fonts": 93,
+      "video": 73,
+      "tools": 56,
+      "color": 28,
+      "textures": 25
     },
     "byLicense": {
-      "MIT": 658,
+      "MIT": 657,
       "Apache-2.0": 111,
-      "GPL-3.0": 55,
-      "AGPL-3.0": 26,
-      "BSD-3-Clause": 19,
-      "OFL-1.1": 17,
-      "ISC": 14,
+      "GPL-3.0": 56,
+      "AGPL-3.0": 28,
+      "OFL-1.1": 18,
+      "BSD-3-Clause": 17,
+      "ISC": 13,
       "CC0-1.0": 12,
       "LGPL-2.1": 10,
       "BSD-2-Clause": 9,
@@ -49,9 +49,6 @@
       "EPL-2.0": 1
     },
     "newest": [
-      "npm-napi-rs-canvas",
-      "npm-webpack-bundle-analyzer",
-      "npm-postcss-svgo",
       "npm-mapbox-tiny-sdf",
       "npm-capsizecss-unpack",
       "npm-property-information",
@@ -72,19 +69,22 @@
       "npm-normalize-svg-path",
       "npm-pdf-lib-standard-fonts",
       "npm-svg-arc-to-cubic-bezier",
-      "npm-abs-svg-path"
+      "npm-abs-svg-path",
+      "npm-canvas-confetti",
+      "npm-postcss-font-variant",
+      "npm-country-flag-icons"
     ]
   },
   "run": {
-    "discovered": 1202,
-    "added": 1202,
-    "kept": 968,
-    "addedInQueue": 32,
-    "dropped": 1170,
+    "discovered": 1213,
+    "added": 1213,
+    "kept": 967,
+    "addedInQueue": 33,
+    "dropped": 1180,
     "pruned": 0,
     "bySource": {
-      "github": 581,
-      "npm": 617,
+      "github": 602,
+      "npm": 607,
       "openvsx": 4
     },
     "queries": {
@@ -92,11 +92,11 @@
       "npm": 23,
       "openvsx": 20
     },
-    "requests": 294,
+    "requests": 293,
     "errors": []
   },
   "curation": {
-    "lastRunAt": "2026-12-29T12:53:20.881Z",
+    "lastRunAt": "2026-12-30T12:03:42.477Z",
     "promoted": 25,
     "quarantined": 8,
     "metricsFile": "tools/inbox/curation-metrics.json"

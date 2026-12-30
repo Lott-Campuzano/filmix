@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.29",
-  "updated": "2026-12-29",
+  "version": "2026.12.30",
+  "updated": "2026-12-30",
   "categories": [
     {
       "id": "fonts",
@@ -55120,6 +55120,1375 @@
       "repo": "https://github.com/silvenon/remark-smartypants",
       "media": {
         "poster": "https://opengraph.githubassets.com/1/silvenon/remark-smartypants"
+      }
+    },
+    {
+      "id": "font-source-sans",
+      "title": "source-sans",
+      "category": "fonts",
+      "origin": "external",
+      "author": "adobe-fonts",
+      "summary": "Sans serif font family for user interface environments.",
+      "description": "Sans serif font family for user interface environments. Proyecto de código abierto mantenido por adobe-fonts bajo licencia OFL-1.1 (3,786 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "afdko",
+        "fonts",
+        "opentype-fonts",
+        "otf",
+        "ttf-fonts",
+        "variable-fonts"
+      ],
+      "formats": [
+        "OTF",
+        "TTF",
+        "WOFF2"
+      ],
+      "license": "OFL-1.1",
+      "licenseNote": "SIL Open Font License 1.1: fuente libre para uso comercial y derivación abierta.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "CSS",
+        "Escritorio",
+        "Web"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "source-sans",
+        "url": "https://github.com/adobe-fonts/source-sans",
+        "editor": "adobe-fonts",
+        "thanks": "Gracias a adobe-fonts por publicar source-sans con una licencia abierta (OFL-1.1)."
+      },
+      "preview": {
+        "kind": "type",
+        "label": "Aa",
+        "family": "sans",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/adobe-fonts/source-sans",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/adobe-fonts/source-sans"
+      }
+    },
+    {
+      "id": "color-pickr",
+      "title": "pickr",
+      "category": "color",
+      "origin": "external",
+      "author": "simonwep",
+      "summary": "🎨 Pickr - A simple, multi-themed, responsive and hackable Color-Picker library. No dependencies, no jQuery. Compatible with all CSS Frameworks e.g. Bootstrap, Materialize. Supports alpha channel, rgba, hsla, hsva and mo.",
+      "description": "🎨 Pickr - A simple, multi-themed, responsive and hackable Color-Picker library. No dependencies, no jQuery. Compatible with all CSS Frameworks e.g. Bootstrap, Materialize. Supports alpha channel, rgba, hsla, hsva and mo. Proyecto de código abierto mantenido por simonwep bajo licencia MIT (4,493 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "color",
+        "color-palette",
+        "color-picker",
+        "color-picker-library",
+        "color-picker-popup",
+        "colorpicker"
+      ],
+      "formats": [
+        "Código fuente",
+        "Paletas"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño visual",
+        "Colorimetría"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "pickr",
+        "url": "https://github.com/simonwep/pickr",
+        "editor": "simonwep",
+        "thanks": "Gracias a simonwep por publicar pickr con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "swatch",
+        "label": "PI",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/simonwep/pickr",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/simonwep/pickr"
+      }
+    },
+    {
+      "id": "code-ngx-charts",
+      "title": "ngx-charts",
+      "category": "code",
+      "origin": "external",
+      "author": "swimlane",
+      "summary": ":bar_chart: Declarative Charting Framework for Angular.",
+      "description": ":bar_chart: Declarative Charting Framework for Angular. Proyecto de código abierto mantenido por swimlane bajo licencia MIT (4,353 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "angular",
+        "angular-components",
+        "angular2",
+        "chart",
+        "d3",
+        "d3js"
+      ],
+      "formats": [
+        "Código fuente",
+        "Web"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "ngx-charts",
+        "url": "https://github.com/swimlane/ngx-charts",
+        "editor": "swimlane",
+        "thanks": "Gracias a swimlane por publicar ngx-charts con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "NC",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/swimlane/ngx-charts",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/swimlane/ngx-charts"
+      }
+    },
+    {
+      "id": "design-shapeshifter",
+      "title": "ShapeShifter",
+      "category": "design",
+      "origin": "external",
+      "author": "alexjlockwood",
+      "summary": "SVG icon animation tool for Android, iOS, and the web.",
+      "description": "SVG icon animation tool for Android, iOS, and the web. Proyecto de código abierto mantenido por alexjlockwood bajo licencia Apache-2.0 (4,082 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "android",
+        "angular",
+        "animated-vector-drawable",
+        "icon-animations",
+        "ios",
+        "svg"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "ShapeShifter",
+        "url": "https://github.com/alexjlockwood/ShapeShifter",
+        "editor": "alexjlockwood",
+        "thanks": "Gracias a alexjlockwood por publicar ShapeShifter con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "SH",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/alexjlockwood/ShapeShifter",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/alexjlockwood/ShapeShifter"
+      }
+    },
+    {
+      "id": "design-morphicons",
+      "title": "morphicons",
+      "category": "design",
+      "origin": "external",
+      "author": "guillermolg00",
+      "summary": "Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 KB gzip.",
+      "description": "Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 KB gzip. Proyecto de código abierto mantenido por guillermolg00 bajo licencia MIT (3,326 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "animation",
+        "icons",
+        "morphing",
+        "react",
+        "svg",
+        "typescript"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "morphicons",
+        "url": "https://github.com/guillermolg00/morphicons",
+        "editor": "guillermolg00",
+        "thanks": "Gracias a guillermolg00 por publicar morphicons con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "MO",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/guillermolg00/morphicons",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/guillermolg00/morphicons"
+      }
+    },
+    {
+      "id": "video-youtube-transcript-api",
+      "title": "youtube-transcript-api",
+      "category": "video",
+      "origin": "external",
+      "author": "jdepoix",
+      "summary": "This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless browser, like other s.",
+      "description": "This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless browser, like other s. Proyecto de código abierto mantenido por jdepoix bajo licencia MIT (8,731 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "asr",
+        "captions",
+        "cli",
+        "python",
+        "subtitle",
+        "subtitles"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "youtube-transcript-api",
+        "url": "https://github.com/jdepoix/youtube-transcript-api",
+        "editor": "jdepoix",
+        "thanks": "Gracias a jdepoix por publicar youtube-transcript-api con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "YT",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/jdepoix/youtube-transcript-api",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/jdepoix/youtube-transcript-api"
+      }
+    },
+    {
+      "id": "design-ratty",
+      "title": "ratty",
+      "category": "design",
+      "origin": "external",
+      "author": "orhun",
+      "summary": "A GPU-rendered terminal emulator with inline 3D graphics 🐀🧀.",
+      "description": "A GPU-rendered terminal emulator with inline 3D graphics 🐀🧀. Proyecto de código abierto mantenido por orhun bajo licencia MIT (3,357 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "3d",
+        "3d-graphics",
+        "command",
+        "gpu",
+        "gpu-rendering",
+        "graphics"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "ratty",
+        "url": "https://github.com/orhun/ratty",
+        "editor": "orhun",
+        "thanks": "Gracias a orhun por publicar ratty con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "RA",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/orhun/ratty",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/orhun/ratty"
+      }
+    },
+    {
+      "id": "tex-material-maker",
+      "title": "material-maker",
+      "category": "textures",
+      "origin": "external",
+      "author": "RodZill4",
+      "summary": "A procedural textures authoring and 3D model painting tool based on the Godot game engine.",
+      "description": "A procedural textures authoring and 3D model painting tool based on the Godot game engine. Proyecto de código abierto mantenido por RodZill4 bajo licencia MIT (6,598 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "glsl",
+        "godot-engine",
+        "godotengine",
+        "material-maker",
+        "painting",
+        "procedural-generation"
+      ],
+      "formats": [
+        "Código fuente",
+        "3D"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Flujos 3D",
+        "Render PBR"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "material-maker",
+        "url": "https://github.com/RodZill4/material-maker",
+        "editor": "RodZill4",
+        "thanks": "Gracias a RodZill4 por publicar material-maker con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "mesh",
+        "label": "MM",
+        "palette": [
+          "#121712",
+          "#eef1e6",
+          "#5f7d4f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/RodZill4/material-maker",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/RodZill4/material-maker"
+      }
+    },
+    {
+      "id": "video-gifify",
+      "title": "gifify",
+      "category": "video",
+      "origin": "external",
+      "author": "vvo",
+      "summary": "😻 Convert any video file to an optimized animated GIF.",
+      "description": "😻 Convert any video file to an optimized animated GIF. Proyecto de código abierto mantenido por vvo bajo licencia ISC (6,329 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "ffmpeg",
+        "gif",
+        "gifify",
+        "gifsicle",
+        "imagemagick",
+        "mp4"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "ISC",
+      "licenseNote": "ISC: licencia permisiva equivalente a MIT conservando el aviso de copyright.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "gifify",
+        "url": "https://github.com/vvo/gifify",
+        "editor": "vvo",
+        "thanks": "Gracias a vvo por publicar gifify con una licencia abierta (ISC)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "GI",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/vvo/gifify",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/vvo/gifify"
+      }
+    },
+    {
+      "id": "audio-glicol",
+      "title": "glicol",
+      "category": "audio",
+      "origin": "external",
+      "author": "chaosprint",
+      "summary": "Graph-oriented live coding language and music/audio DSP library written in Rust.",
+      "description": "Graph-oriented live coding language and music/audio DSP library written in Rust. Proyecto de código abierto mantenido por chaosprint bajo licencia MIT (3,033 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "audio",
+        "audio-programming",
+        "audioworklet",
+        "computer-music",
+        "dsp",
+        "instrument"
+      ],
+      "formats": [
+        "Código fuente",
+        "Audio"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Audio digital",
+        "Producción sonora"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "glicol",
+        "url": "https://github.com/chaosprint/glicol",
+        "editor": "chaosprint",
+        "thanks": "Gracias a chaosprint por publicar glicol con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "GL",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/chaosprint/glicol",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/chaosprint/glicol"
+      }
+    },
+    {
+      "id": "video-ccapture-js",
+      "title": "ccapture.js",
+      "category": "video",
+      "origin": "external",
+      "author": "spite",
+      "summary": "A library to capture canvas-based animations at a fixed framerate.",
+      "description": "A library to capture canvas-based animations at a fixed framerate. Proyecto de código abierto mantenido por spite bajo licencia MIT (3,784 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "canvas",
+        "capture",
+        "ffmpeg",
+        "gif",
+        "javascript",
+        "jpg"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "ccapture.js",
+        "url": "https://github.com/spite/ccapture.js",
+        "editor": "spite",
+        "thanks": "Gracias a spite por publicar ccapture.js con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "CJ",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/spite/ccapture.js",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/spite/ccapture.js"
+      }
+    },
+    {
+      "id": "design-phaser",
+      "title": "phaser",
+      "category": "design",
+      "origin": "external",
+      "author": "phaserjs",
+      "summary": "Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.",
+      "description": "Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers. Proyecto de código abierto mantenido por phaserjs bajo licencia MIT (41,101 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "canvas",
+        "discord-activities",
+        "facebook-instant-games",
+        "game-development",
+        "game-frameworks",
+        "gamedev"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "phaser",
+        "url": "https://github.com/phaserjs/phaser",
+        "editor": "phaserjs",
+        "thanks": "Gracias a phaserjs por publicar phaser con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "PH",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/phaserjs/phaser",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/phaserjs/phaser"
+      }
+    },
+    {
+      "id": "design-libgdx",
+      "title": "libgdx",
+      "category": "design",
+      "origin": "external",
+      "author": "libgdx",
+      "summary": "Desktop/Android/HTML5/iOS Java game development framework.",
+      "description": "Desktop/Android/HTML5/iOS Java game development framework. Proyecto de código abierto mantenido por libgdx bajo licencia Apache-2.0 (25,632 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "2d",
+        "3d",
+        "android",
+        "cross-platform",
+        "framework",
+        "game"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "libgdx",
+        "url": "https://github.com/libgdx/libgdx",
+        "editor": "libgdx",
+        "thanks": "Gracias a libgdx por publicar libgdx con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "LI",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/libgdx/libgdx",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/libgdx/libgdx"
+      }
+    },
+    {
+      "id": "design-shields",
+      "title": "shields",
+      "category": "design",
+      "origin": "external",
+      "author": "badges",
+      "summary": "Concise, consistent, and legible badges in SVG and raster format.",
+      "description": "Concise, consistent, and legible badges in SVG and raster format. Proyecto de código abierto mantenido por badges bajo licencia Apache-2.0 (27,533 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "badge",
+        "badge-maker",
+        "github",
+        "metadata",
+        "status",
+        "svg"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "shields",
+        "url": "https://github.com/badges/shields",
+        "editor": "badges",
+        "thanks": "Gracias a badges por publicar shields con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "SH",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/badges/shields",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/badges/shields"
+      }
+    },
+    {
+      "id": "code-awesome-opus5-5-videos",
+      "title": "awesome-opus5-5-videos",
+      "category": "code",
+      "origin": "external",
+      "author": "yihui-dev",
+      "summary": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
+      "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly. Proyecto de código abierto mantenido por yihui-dev bajo licencia MIT (18,019 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "ai-video",
+        "awesome",
+        "awesome-list",
+        "claude",
+        "claude-opus",
+        "creative-coding"
+      ],
+      "formats": [
+        "Código fuente",
+        "Web"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "awesome-opus5-5-videos",
+        "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+        "editor": "yihui-dev",
+        "thanks": "Gracias a yihui-dev por publicar awesome-opus5-5-videos con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "AO",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/yihui-dev/awesome-opus5-5-videos"
+      }
+    },
+    {
+      "id": "design-jest-canvas-mock",
+      "title": "jest-canvas-mock",
+      "category": "design",
+      "origin": "external",
+      "author": "hustcc",
+      "summary": "Mock a canvas in your jest tests.",
+      "description": "Mock a canvas in your jest tests. Proyecto de código abierto mantenido por hustcc bajo licencia MIT (3,772,994 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "mock",
+        "jest",
+        "jest-mock",
+        "echarts",
+        "canvas",
+        "test"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "jest-canvas-mock",
+        "url": "https://www.npmjs.com/package/jest-canvas-mock",
+        "editor": "hustcc",
+        "thanks": "Gracias a hustcc por publicar jest-canvas-mock con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "JC",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/hustcc/jest-canvas-mock",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/hustcc/jest-canvas-mock"
+      }
+    },
+    {
+      "id": "code-vega-lite",
+      "title": "vega-lite",
+      "category": "code",
+      "origin": "external",
+      "author": "domoritz",
+      "summary": "Vega-Lite is a concise high-level language for interactive visualization.",
+      "description": "Vega-Lite is a concise high-level language for interactive visualization. Proyecto de código abierto mantenido por domoritz bajo licencia BSD-3-Clause (2,800,409 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "vega",
+        "chart",
+        "visualization"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "BSD-3-Clause",
+      "licenseNote": "BSD 3-Clause: redistribución permitida sin uso promocional del nombre del autor.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "vega-lite",
+        "url": "https://www.npmjs.com/package/vega-lite",
+        "editor": "domoritz",
+        "thanks": "Gracias a domoritz por publicar vega-lite con una licencia abierta (BSD-3-Clause)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "VL",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/vega/vega-lite",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/vega/vega-lite"
+      }
+    },
+    {
+      "id": "design-remotion-paths",
+      "title": "@remotion/paths",
+      "category": "design",
+      "origin": "external",
+      "author": "jonny",
+      "summary": "Utilities for working with SVG paths.",
+      "description": "Utilities for working with SVG paths. Proyecto de código abierto mantenido por jonny bajo licencia MIT (2,570,189 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "svg",
+        "path",
+        "utilities"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@remotion/paths",
+        "url": "https://www.npmjs.com/package/@remotion/paths",
+        "editor": "jonny",
+        "thanks": "Gracias a jonny por publicar @remotion/paths con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "PA",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/remotion-dev/remotion",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/remotion-dev/remotion"
+      }
+    },
+    {
+      "id": "color-zag-js-color-picker",
+      "title": "@zag-js/color-picker",
+      "category": "color",
+      "origin": "external",
+      "author": "segunadebayo",
+      "summary": "Core logic for the color-picker widget implemented as a state machine.",
+      "description": "Core logic for the color-picker widget implemented as a state machine. Proyecto de código abierto mantenido por segunadebayo bajo licencia MIT (1,961,943 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "js",
+        "machine",
+        "xstate",
+        "statechart",
+        "component",
+        "chakra-ui"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@zag-js/color-picker",
+        "url": "https://www.npmjs.com/package/@zag-js/color-picker",
+        "editor": "segunadebayo",
+        "thanks": "Gracias a segunadebayo por publicar @zag-js/color-picker con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "swatch",
+        "label": "CP",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/chakra-ui/zag",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/chakra-ui/zag"
+      }
+    },
+    {
+      "id": "code-lightweight-charts",
+      "title": "lightweight-charts",
+      "category": "code",
+      "origin": "external",
+      "author": "slicedsilver-tv",
+      "summary": "Performant financial charts built with HTML5 canvas.",
+      "description": "Performant financial charts built with HTML5 canvas. Proyecto de código abierto mantenido por slicedsilver-tv bajo licencia Apache-2.0 (1,801,642 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "financial-charting-library",
+        "charting-library",
+        "html5-charts",
+        "canvas",
+        "typescript",
+        "charting"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "lightweight-charts",
+        "url": "https://www.npmjs.com/package/lightweight-charts",
+        "editor": "slicedsilver-tv",
+        "thanks": "Gracias a slicedsilver-tv por publicar lightweight-charts con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "LC",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/tradingview/lightweight-charts",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/tradingview/lightweight-charts"
+      }
+    },
+    {
+      "id": "design-three-render-objects",
+      "title": "three-render-objects",
+      "category": "design",
+      "origin": "external",
+      "author": "vasturiano",
+      "summary": "Easy way to render ThreeJS objects with built-in interaction defaults.",
+      "description": "Easy way to render ThreeJS objects with built-in interaction defaults. Proyecto de código abierto mantenido por vasturiano bajo licencia MIT (1,207,096 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "3d",
+        "three",
+        "objects",
+        "scene",
+        "tick",
+        "webgl"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "three-render-objects",
+        "url": "https://www.npmjs.com/package/three-render-objects",
+        "editor": "vasturiano",
+        "thanks": "Gracias a vasturiano por publicar three-render-objects con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "TR",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/vasturiano/three-render-objects",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/vasturiano/three-render-objects"
+      }
+    },
+    {
+      "id": "font-subset-font",
+      "title": "subset-font",
+      "category": "fonts",
+      "origin": "external",
+      "author": "papandreou",
+      "summary": "Create a subset of a TTF/WOFF/WOFF2 font using the wasm build of harfbuzz/hb-subset.",
+      "description": "Create a subset of a TTF/WOFF/WOFF2 font using the wasm build of harfbuzz/hb-subset. Proyecto de código abierto mantenido por papandreou bajo licencia BSD-3-Clause (1,179,237 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "font",
+        "subset",
+        "harfbuzz",
+        "hb-subset",
+        "fonttools",
+        "truetype"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "BSD-3-Clause",
+      "licenseNote": "BSD 3-Clause: redistribución permitida sin uso promocional del nombre del autor.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "subset-font",
+        "url": "https://www.npmjs.com/package/subset-font",
+        "editor": "papandreou",
+        "thanks": "Gracias a papandreou por publicar subset-font con una licencia abierta (BSD-3-Clause)."
+      },
+      "preview": {
+        "kind": "type",
+        "label": "Aa",
+        "family": "sans",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/papandreou/subset-font",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/papandreou/subset-font"
+      }
+    },
+    {
+      "id": "design-napi-rs-canvas",
+      "title": "@napi-rs/canvas",
+      "category": "design",
+      "origin": "external",
+      "author": "brooooooklyn",
+      "summary": "Canvas for Node.js with skia backend.",
+      "description": "Canvas for Node.js with skia backend. Proyecto de código abierto mantenido por brooooooklyn bajo licencia MIT (67,056,541 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "napi-rs",
+        "napi",
+        "n-api",
+        "rust",
+        "node-addon",
+        "node-addon-api"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@napi-rs/canvas",
+        "url": "https://www.npmjs.com/package/@napi-rs/canvas",
+        "editor": "brooooooklyn",
+        "thanks": "Gracias a brooooooklyn por publicar @napi-rs/canvas con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "CA",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/brooooooklyn/canvas",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/brooooooklyn/canvas"
+      }
+    },
+    {
+      "id": "code-webpack-bundle-analyzer",
+      "title": "webpack-bundle-analyzer",
+      "category": "code",
+      "origin": "external",
+      "author": "webpack",
+      "summary": "Webpack plugin and CLI utility that represents bundle content as convenient interactive zoomable treemap.",
+      "description": "Webpack plugin and CLI utility that represents bundle content as convenient interactive zoomable treemap. Proyecto de código abierto mantenido por webpack bajo licencia MIT (16,579,432 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "webpack",
+        "bundle",
+        "analyzer",
+        "modules",
+        "size",
+        "interactive"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "webpack-bundle-analyzer",
+        "url": "https://www.npmjs.com/package/webpack-bundle-analyzer",
+        "editor": "webpack",
+        "thanks": "Gracias a webpack por publicar webpack-bundle-analyzer con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "WB",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/webpack/webpack-bundle-analyzer",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/webpack/webpack-bundle-analyzer"
+      }
+    },
+    {
+      "id": "design-postcss-svgo",
+      "title": "postcss-svgo",
+      "category": "design",
+      "origin": "external",
+      "author": "cssnano",
+      "summary": "Optimise inline SVG with PostCSS.",
+      "description": "Optimise inline SVG with PostCSS. Proyecto de código abierto mantenido por cssnano bajo licencia MIT (22,340,504 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "css",
+        "minify",
+        "optimise",
+        "postcss",
+        "postcss-plugin",
+        "svg"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "postcss-svgo",
+        "url": "https://www.npmjs.com/package/postcss-svgo",
+        "editor": "cssnano",
+        "thanks": "Gracias a cssnano por publicar postcss-svgo con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "PS",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-30",
+      "verified": "2026-12-30",
+      "repo": "https://github.com/cssnano/cssnano",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/cssnano/cssnano"
       }
     }
   ]

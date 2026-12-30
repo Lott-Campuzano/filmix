@@ -1,95 +1,9 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "target": 1000,
  "note": "Cola de descubrimiento diario gestionada por el pipeline autónomo de curación y seguridad de FLMX.",
  "pending": [
-  {
-   "id": "npm-napi-rs-canvas",
-   "source": "npm",
-   "title": "@napi-rs/canvas",
-   "url": "https://www.npmjs.com/package/@napi-rs/canvas",
-   "repo": "https://github.com/brooooooklyn/canvas",
-   "homepage": "https://github.com/Brooooooklyn/canvas#readme",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Canvas for Node.js with skia backend",
-   "topics": [
-    "napi-rs",
-    "NAPI",
-    "N-API",
-    "Rust",
-    "node-addon",
-    "node-addon-api",
-    "canvas",
-    "image"
-   ],
-   "metrics": {
-    "weekly": 67056541,
-    "version": "1.2.1"
-   },
-   "pushedAt": "2026-11-25",
-   "score": 100,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-webpack-bundle-analyzer",
-   "source": "npm",
-   "title": "webpack-bundle-analyzer",
-   "url": "https://www.npmjs.com/package/webpack-bundle-analyzer",
-   "repo": "https://github.com/webpack/webpack-bundle-analyzer",
-   "homepage": "https://github.com/webpack/webpack-bundle-analyzer",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "code",
-   "summary": "Webpack plugin and CLI utility that represents bundle content as convenient interactive zoomable treemap",
-   "topics": [
-    "webpack",
-    "bundle",
-    "analyzer",
-    "modules",
-    "size",
-    "interactive",
-    "chart",
-    "treemap"
-   ],
-   "metrics": {
-    "weekly": 16579432,
-    "version": "5.4.3"
-   },
-   "pushedAt": "2026-11-15",
-   "score": 100,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-postcss-svgo",
-   "source": "npm",
-   "title": "postcss-svgo",
-   "url": "https://www.npmjs.com/package/postcss-svgo",
-   "repo": "https://github.com/cssnano/cssnano",
-   "homepage": "https://github.com/cssnano/cssnano",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Optimise inline SVG with PostCSS.",
-   "topics": [
-    "css",
-    "minify",
-    "optimise",
-    "postcss",
-    "postcss-plugin",
-    "svg",
-    "svgo"
-   ],
-   "metrics": {
-    "weekly": 22340504,
-    "version": "9.1.0"
-   },
-   "pushedAt": "2026-10-12",
-   "score": 100,
-   "firstSeen": "2026-12-20"
-  },
   {
    "id": "npm-mapbox-tiny-sdf",
    "source": "npm",
@@ -1239,34 +1153,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-jest-canvas-mock",
-   "source": "npm",
-   "title": "jest-canvas-mock",
-   "url": "https://www.npmjs.com/package/jest-canvas-mock",
-   "repo": "https://github.com/hustcc/jest-canvas-mock",
-   "homepage": "https://github.com/hustcc/jest-canvas-mock#readme",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Mock a canvas in your jest tests.",
-   "topics": [
-    "mock",
-    "jest",
-    "jest-mock",
-    "echarts",
-    "canvas",
-    "test",
-    "unit"
-   ],
-   "metrics": {
-    "weekly": 3772994,
-    "version": "2.5.8"
-   },
-   "pushedAt": "2026-07-09",
-   "score": 98.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-number-flow",
    "source": "npm",
    "title": "number-flow",
@@ -1409,30 +1295,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-vega-lite",
-   "source": "npm",
-   "title": "vega-lite",
-   "url": "https://www.npmjs.com/package/vega-lite",
-   "repo": "https://github.com/vega/vega-lite",
-   "homepage": "https://vega.github.io/vega-lite/",
-   "author": "domoritz",
-   "license": "BSD-3-Clause",
-   "category": "code",
-   "summary": "Vega-Lite is a concise high-level language for interactive visualization.",
-   "topics": [
-    "vega",
-    "chart",
-    "visualization"
-   ],
-   "metrics": {
-    "weekly": 2800409,
-    "version": "6.5.0"
-   },
-   "pushedAt": "2026-10-08",
-   "score": 97.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-jsbarcode",
    "source": "npm",
    "title": "jsbarcode",
@@ -1459,30 +1321,6 @@
    },
    "pushedAt": "2026-01-07",
    "score": 97.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-remotion-paths",
-   "source": "npm",
-   "title": "@remotion/paths",
-   "url": "https://www.npmjs.com/package/@remotion/paths",
-   "repo": "https://github.com/remotion-dev/remotion",
-   "homepage": "https://www.remotion.dev/paths",
-   "author": "jonny",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Utilities for working with SVG paths",
-   "topics": [
-    "svg",
-    "path",
-    "utilities"
-   ],
-   "metrics": {
-    "weekly": 2570189,
-    "version": "4.0.550"
-   },
-   "pushedAt": "2026-12-14",
-   "score": 97.5,
    "firstSeen": "2026-12-20"
   },
   {
@@ -1698,34 +1536,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-zag-js-color-picker",
-   "source": "npm",
-   "title": "@zag-js/color-picker",
-   "url": "https://www.npmjs.com/package/@zag-js/color-picker",
-   "repo": "https://github.com/chakra-ui/zag",
-   "homepage": "https://github.com/chakra-ui/zag#readme",
-   "author": "segunadebayo",
-   "license": "MIT",
-   "category": "color",
-   "summary": "Core logic for the color-picker widget implemented as a state machine",
-   "topics": [
-    "js",
-    "machine",
-    "xstate",
-    "statechart",
-    "component",
-    "chakra-ui",
-    "color-picker"
-   ],
-   "metrics": {
-    "weekly": 1961943,
-    "version": "1.49.5"
-   },
-   "pushedAt": "2026-12-18",
-   "score": 97,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-sanity-color",
    "source": "npm",
    "title": "@sanity/color",
@@ -1911,35 +1721,6 @@
     "version": "6.3.59"
    },
    "pushedAt": "2026-12-10",
-   "score": 96.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-lightweight-charts",
-   "source": "npm",
-   "title": "lightweight-charts",
-   "url": "https://www.npmjs.com/package/lightweight-charts",
-   "repo": "https://github.com/tradingview/lightweight-charts",
-   "homepage": "https://www.tradingview.com/lightweight-charts/",
-   "author": "slicedsilver-tv",
-   "license": "Apache-2.0",
-   "category": "code",
-   "summary": "Performant financial charts built with HTML5 canvas",
-   "topics": [
-    "financial-charting-library",
-    "charting-library",
-    "html5-charts",
-    "canvas",
-    "typescript",
-    "charting",
-    "charts",
-    "tradingview"
-   ],
-   "metrics": {
-    "weekly": 1801642,
-    "version": "5.4.0"
-   },
-   "pushedAt": "2026-12-09",
    "score": 96.8,
    "firstSeen": "2026-12-20"
   },
@@ -2185,33 +1966,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-three-render-objects",
-   "source": "npm",
-   "title": "three-render-objects",
-   "url": "https://www.npmjs.com/package/three-render-objects",
-   "repo": "https://github.com/vasturiano/three-render-objects",
-   "homepage": "https://github.com/vasturiano/three-render-objects",
-   "author": "vasturiano",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Easy way to render ThreeJS objects with built-in interaction defaults",
-   "topics": [
-    "3d",
-    "three",
-    "objects",
-    "scene",
-    "tick",
-    "webgl"
-   ],
-   "metrics": {
-    "weekly": 1207096,
-    "version": "1.46.0"
-   },
-   "pushedAt": "2026-11-24",
-   "score": 96.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-fontverter",
    "source": "npm",
    "title": "fontverter",
@@ -2287,35 +2041,6 @@
    },
    "pushedAt": "2018-02-28",
    "score": 96.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-subset-font",
-   "source": "npm",
-   "title": "subset-font",
-   "url": "https://www.npmjs.com/package/subset-font",
-   "repo": "https://github.com/papandreou/subset-font",
-   "homepage": "https://github.com/papandreou/subset-font#readme",
-   "author": "papandreou",
-   "license": "BSD-3-Clause",
-   "category": "fonts",
-   "summary": "Create a subset of a TTF/WOFF/WOFF2 font using the wasm build of harfbuzz/hb-subset",
-   "topics": [
-    "font",
-    "subset",
-    "harfbuzz",
-    "hb-subset",
-    "fonttools",
-    "truetype",
-    "TTF",
-    "WOFF"
-   ],
-   "metrics": {
-    "weekly": 1179237,
-    "version": "2.10.0"
-   },
-   "pushedAt": "2026-12-01",
-   "score": 96,
    "firstSeen": "2026-12-20"
   },
   {
@@ -10572,33 +10297,281 @@
    "firstSeen": "2026-12-28"
   },
   {
-   "id": "gh-phaserjs-phaser",
-   "source": "github",
-   "title": "phaser",
-   "url": "https://github.com/phaserjs/phaser",
-   "repo": "https://github.com/phaserjs/phaser",
-   "homepage": "https://phaser.io",
-   "author": "phaserjs",
+   "id": "npm-tonaljs-voice-leading",
+   "source": "npm",
+   "title": "@tonaljs/voice-leading",
+   "url": "https://www.npmjs.com/package/@tonaljs/voice-leading",
+   "repo": "",
+   "homepage": "",
+   "author": "danigb",
    "license": "MIT",
-   "category": "design",
-   "summary": "Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.",
+   "category": "audio",
+   "summary": "Voice leading logic for transitions between voicings",
    "topics": [
-    "canvas",
-    "discord-activities",
-    "facebook-instant-games",
-    "game-development",
-    "game-frameworks",
-    "gamedev",
-    "html5-game-development",
-    "javascript"
+    "chord",
+    "voicing",
+    "voicings",
+    "music",
+    "theory",
+    "@tonaljs"
    ],
    "metrics": {
-    "stars": 41101,
-    "forks": 7231
+    "weekly": 30169,
+    "version": "5.2.7"
    },
-   "pushedAt": "2026-12-10",
-   "score": 83.9,
-   "firstSeen": "2026-12-20"
+   "pushedAt": "2026-12-23",
+   "score": 89.2,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "npm-tonaljs-voicing",
+   "source": "npm",
+   "title": "@tonaljs/voicing",
+   "url": "https://www.npmjs.com/package/@tonaljs/voicing",
+   "repo": "",
+   "homepage": "",
+   "author": "danigb",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "Voicings and Voice Leading for Chords",
+   "topics": [
+    "chord",
+    "voicing",
+    "voicings",
+    "music",
+    "theory",
+    "@tonaljs"
+   ],
+   "metrics": {
+    "weekly": 29467,
+    "version": "5.4.7"
+   },
+   "pushedAt": "2026-12-23",
+   "score": 89.2,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "npm-modern-palette",
+   "source": "npm",
+   "title": "modern-palette",
+   "url": "https://www.npmjs.com/package/modern-palette",
+   "repo": "https://github.com/qq15725/modern-palette",
+   "homepage": "https://github.com/qq15725/modern-palette",
+   "author": "wengxiangmin",
+   "license": "MIT",
+   "category": "color",
+   "summary": "Generate and use color palette through images or color data, consistent with ffmpeg.",
+   "topics": [
+    "modern-palette",
+    "palette",
+    "color-quantization",
+    "color-dithering",
+    "ffmpeg",
+    "palettegen",
+    "paletteuse"
+   ],
+   "metrics": {
+    "weekly": 30178,
+    "version": "2.0.0"
+   },
+   "pushedAt": "2024-01-10",
+   "score": 89.2,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "npm-ggts-sh-core",
+   "source": "npm",
+   "title": "@ggts-sh/core",
+   "url": "https://www.npmjs.com/package/@ggts-sh/core",
+   "repo": "https://github.com/ggts-sh/ggts",
+   "homepage": "https://ggts.sh/",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "design",
+   "summary": "ggts core: framework-agnostic grammar-of-graphics pipeline, scale stability, layout, and the pure SVG-string renderer.",
+   "topics": [
+    "canvas",
+    "charts",
+    "dataviz",
+    "ggplot2",
+    "grammar-of-graphics",
+    "headless",
+    "plot",
+    "ssr"
+   ],
+   "metrics": {
+    "weekly": 26549,
+    "version": "0.62.0"
+   },
+   "pushedAt": "2026-12-27",
+   "score": 89,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "npm-react-native-circular-progress-indicator",
+   "source": "npm",
+   "title": "react-native-circular-progress-indicator",
+   "url": "https://www.npmjs.com/package/react-native-circular-progress-indicator",
+   "repo": "https://github.com/nithinpp69/react-native-circular-progress-indicator",
+   "homepage": "https://github.com/nithinpp69/react-native-circular-progress-indicator.git",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "code",
+   "summary": "React Native customizable circular progress indicator",
+   "topics": [
+    "react-native",
+    "react",
+    "native",
+    "animated",
+    "reanimated",
+    "chart",
+    "ui",
+    "animated-chart"
+   ],
+   "metrics": {
+    "weekly": 26996,
+    "version": "5.0.0"
+   },
+   "pushedAt": "2026-12-23",
+   "score": 89,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "npm-tonaljs-rhythm-pattern",
+   "source": "npm",
+   "title": "@tonaljs/rhythm-pattern",
+   "url": "https://www.npmjs.com/package/@tonaljs/rhythm-pattern",
+   "repo": "",
+   "homepage": "",
+   "author": "danigb",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "Generate and manipulate rhythmic patterns",
+   "topics": [
+    "rhythm",
+    "pattern",
+    "music",
+    "theory"
+   ],
+   "metrics": {
+    "weekly": 27571,
+    "version": "1.1.2"
+   },
+   "pushedAt": "2026-12-23",
+   "score": 89,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "npm-3d-force-graph-ar",
+   "source": "npm",
+   "title": "3d-force-graph-ar",
+   "url": "https://www.npmjs.com/package/3d-force-graph-ar",
+   "repo": "https://github.com/vasturiano/3d-force-graph-ar",
+   "homepage": "https://github.com/vasturiano/3d-force-graph-ar",
+   "author": "vasturiano",
+   "license": "MIT",
+   "category": "design",
+   "summary": "UI component for a 3D force-directed graph in AR",
+   "topics": [
+    "augmented-reality",
+    "3d",
+    "force",
+    "graph",
+    "ar.js",
+    "aframe"
+   ],
+   "metrics": {
+    "weekly": 26456,
+    "version": "1.11.0"
+   },
+   "pushedAt": "2026-12-17",
+   "score": 89,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "npm-3d-force-graph-vr",
+   "source": "npm",
+   "title": "3d-force-graph-vr",
+   "url": "https://www.npmjs.com/package/3d-force-graph-vr",
+   "repo": "https://github.com/vasturiano/3d-force-graph-vr",
+   "homepage": "https://github.com/vasturiano/3d-force-graph-vr",
+   "author": "vasturiano",
+   "license": "MIT",
+   "category": "design",
+   "summary": "UI component for a 3D force-directed graph in VR",
+   "topics": [
+    "3d",
+    "force",
+    "graph",
+    "vr",
+    "aframe",
+    "d3"
+   ],
+   "metrics": {
+    "weekly": 27483,
+    "version": "3.2.0"
+   },
+   "pushedAt": "2026-12-17",
+   "score": 89,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "npm-aframe-forcegraph-component",
+   "source": "npm",
+   "title": "aframe-forcegraph-component",
+   "url": "https://www.npmjs.com/package/aframe-forcegraph-component",
+   "repo": "https://github.com/vasturiano/aframe-forcegraph-component",
+   "homepage": "https://github.com/vasturiano/aframe-forcegraph-component#readme",
+   "author": "vasturiano",
+   "license": "MIT",
+   "category": "design",
+   "summary": "A 3D Force-Directed Graph component for A-Frame.",
+   "topics": [
+    "aframe",
+    "aframe-component",
+    "aframe-vr",
+    "vr",
+    "mozvr",
+    "webvr",
+    "3d",
+    "force"
+   ],
+   "metrics": {
+    "weekly": 27521,
+    "version": "3.4.1"
+   },
+   "pushedAt": "2026-12-17",
+   "score": 89,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "npm-diffusion-studio-ffmpeg-js",
+   "source": "npm",
+   "title": "@diffusion-studio/ffmpeg-js",
+   "url": "https://www.npmjs.com/package/@diffusion-studio/ffmpeg-js",
+   "repo": "https://github.com/diffusion-studio/ffmpeg-js",
+   "homepage": "https://github.com/diffusion-studio/ffmpeg-js#readme",
+   "author": "kpaulus",
+   "license": "MIT",
+   "category": "video",
+   "summary": "FFmpeg.js - Use FFmpeg in the browser powered by WebAssembly",
+   "topics": [
+    "ffmpeg",
+    "webassembly",
+    "emscripten",
+    "audio",
+    "browser",
+    "video",
+    "video processing",
+    "audio processing"
+   ],
+   "metrics": {
+    "weekly": 26435,
+    "version": "0.2.3"
+   },
+   "pushedAt": "2023-08-13",
+   "score": 89,
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "gh-tonsky-firacode",
@@ -10652,35 +10625,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-libgdx-libgdx",
-   "source": "github",
-   "title": "libgdx",
-   "url": "https://github.com/libgdx/libgdx",
-   "repo": "https://github.com/libgdx/libgdx",
-   "homepage": "https://www.libgdx.com/",
-   "author": "libgdx",
-   "license": "Apache-2.0",
-   "category": "design",
-   "summary": "Desktop/Android/HTML5/iOS Java game development framework",
-   "topics": [
-    "2d",
-    "3d",
-    "android",
-    "cross-platform",
-    "framework",
-    "game",
-    "game-development",
-    "game-engine"
-   ],
-   "metrics": {
-    "stars": 25632,
-    "forks": 6533
-   },
-   "pushedAt": "2026-12-12",
-   "score": 82.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-reflex-dev-reflex",
    "source": "github",
    "title": "reflex",
@@ -10707,33 +10651,6 @@
    },
    "pushedAt": "2026-12-19",
    "score": 81.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-badges-shields",
-   "source": "github",
-   "title": "shields",
-   "url": "https://github.com/badges/shields",
-   "repo": "https://github.com/badges/shields",
-   "homepage": "https://shields.io",
-   "author": "badges",
-   "license": "Apache-2.0",
-   "category": "design",
-   "summary": "Concise, consistent, and legible badges in SVG and raster format",
-   "topics": [
-    "badge",
-    "badge-maker",
-    "github",
-    "metadata",
-    "status",
-    "svg"
-   ],
-   "metrics": {
-    "stars": 27533,
-    "forks": 5624
-   },
-   "pushedAt": "2026-12-19",
-   "score": 81.6,
    "firstSeen": "2026-12-20"
   },
   {
@@ -10911,35 +10828,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-yihui-dev-awesome-opus5-5-videos",
-   "source": "github",
-   "title": "awesome-opus5-5-videos",
-   "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
-   "repo": "https://github.com/yihui-dev/awesome-opus5-5-videos",
-   "homepage": "https://skillry.dev/ai-videos/opus-5-5",
-   "author": "yihui-dev",
-   "license": "MIT",
-   "category": "code",
-   "summary": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
-   "topics": [
-    "ai-video",
-    "awesome",
-    "awesome-list",
-    "claude",
-    "claude-opus",
-    "creative-coding",
-    "motion-graphics",
-    "prompts"
-   ],
-   "metrics": {
-    "stars": 18019,
-    "forks": 1949
-   },
-   "pushedAt": "2026-12-19",
-   "score": 80.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-joeanamier-tiktokdownloader",
    "source": "github",
    "title": "TikTokDownloader",
@@ -11109,35 +10997,6 @@
    },
    "pushedAt": "2026-08-26",
    "score": 79.3,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-playcanvas-engine",
-   "source": "github",
-   "title": "engine",
-   "url": "https://github.com/playcanvas/engine",
-   "repo": "https://github.com/playcanvas/engine",
-   "homepage": "https://playcanvas.com",
-   "author": "playcanvas",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "Open-source web graphics engine built on WebGPU and WebGL2",
-   "topics": [
-    "3d-gaussian-splatting",
-    "3dgs",
-    "game-development",
-    "game-engine",
-    "gamedev",
-    "gaussian-splatting",
-    "gltf",
-    "hacktoberfest"
-   ],
-   "metrics": {
-    "stars": 17541,
-    "forks": 2103
-   },
-   "pushedAt": "2026-12-20",
-   "score": 79,
    "firstSeen": "2026-12-20"
   },
   {
@@ -15298,33 +15157,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-adobe-fonts-source-sans",
-   "source": "github",
-   "title": "source-sans",
-   "url": "https://github.com/adobe-fonts/source-sans",
-   "repo": "https://github.com/adobe-fonts/source-sans",
-   "homepage": "https://adobe-fonts.github.io/source-sans",
-   "author": "adobe-fonts",
-   "license": "OFL-1.1",
-   "category": "fonts",
-   "summary": "Sans serif font family for user interface environments",
-   "topics": [
-    "afdko",
-    "fonts",
-    "opentype-fonts",
-    "otf",
-    "ttf-fonts",
-    "variable-fonts"
-   ],
-   "metrics": {
-    "stars": 3786,
-    "forks": 244
-   },
-   "pushedAt": "2026-12-15",
-   "score": 71.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-huxingyi-dust3d",
    "source": "github",
    "title": "dust3d",
@@ -15377,35 +15209,6 @@
     "forks": 653
    },
    "pushedAt": "2026-11-18",
-   "score": 71.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-simonwep-pickr",
-   "source": "github",
-   "title": "pickr",
-   "url": "https://github.com/simonwep/pickr",
-   "repo": "https://github.com/simonwep/pickr",
-   "homepage": "https://simonwep.github.io/pickr",
-   "author": "simonwep",
-   "license": "MIT",
-   "category": "color",
-   "summary": "🎨 Pickr - A simple, multi-themed, responsive and hackable Color-Picker library. No dependencies, no jQuery. Compatible with all CSS Frameworks e.g. Bootstrap, Materialize. Supports alpha channel, rgba, hsla, hsva and more!",
-   "topics": [
-    "color",
-    "color-palette",
-    "color-picker",
-    "color-picker-library",
-    "color-picker-popup",
-    "colorpicker",
-    "js",
-    "js-library"
-   ],
-   "metrics": {
-    "stars": 4493,
-    "forks": 299
-   },
-   "pushedAt": "2026-11-12",
    "score": 71.2,
    "firstSeen": "2026-12-20"
   },
@@ -15659,35 +15462,6 @@
    },
    "pushedAt": "2026-07-09",
    "score": 71.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-swimlane-ngx-charts",
-   "source": "github",
-   "title": "ngx-charts",
-   "url": "https://github.com/swimlane/ngx-charts",
-   "repo": "https://github.com/swimlane/ngx-charts",
-   "homepage": "https://swimlane.github.io/ngx-charts/",
-   "author": "swimlane",
-   "license": "MIT",
-   "category": "code",
-   "summary": ":bar_chart: Declarative Charting Framework for Angular",
-   "topics": [
-    "angular",
-    "angular-components",
-    "angular2",
-    "chart",
-    "d3",
-    "d3js",
-    "dataviz",
-    "hacktoberfest"
-   ],
-   "metrics": {
-    "stars": 4353,
-    "forks": 1153
-   },
-   "pushedAt": "2026-12-16",
-   "score": 71,
    "firstSeen": "2026-12-20"
   },
   {
@@ -16024,6 +15798,32 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "gh-rastikerdar-vazirmatn",
+   "source": "github",
+   "title": "vazirmatn",
+   "url": "https://github.com/rastikerdar/vazirmatn",
+   "repo": "https://github.com/rastikerdar/vazirmatn",
+   "homepage": "https://rastikerdar.github.io/vazirmatn/",
+   "author": "rastikerdar",
+   "license": "OFL-1.1",
+   "category": "fonts",
+   "summary": "Vazirmatn is a Persian/Arabic font. وزیرمتن یک فونت فارسی/عربی است",
+   "topics": [
+    "arabic",
+    "farsi",
+    "font",
+    "persian",
+    "typeface"
+   ],
+   "metrics": {
+    "stars": 3426,
+    "forks": 216
+   },
+   "pushedAt": "2026-12-29",
+   "score": 70.7,
+   "firstSeen": "2026-12-30"
+  },
+  {
    "id": "gh-antvis-l7",
    "source": "github",
    "title": "L7",
@@ -16078,34 +15878,6 @@
     "forks": 264
    },
    "pushedAt": "2026-12-20",
-   "score": 70.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-alexjlockwood-shapeshifter",
-   "source": "github",
-   "title": "ShapeShifter",
-   "url": "https://github.com/alexjlockwood/ShapeShifter",
-   "repo": "https://github.com/alexjlockwood/ShapeShifter",
-   "homepage": "https://shapeshifter.design",
-   "author": "alexjlockwood",
-   "license": "Apache-2.0",
-   "category": "design",
-   "summary": "SVG icon animation tool for Android, iOS, and the web",
-   "topics": [
-    "android",
-    "angular",
-    "animated-vector-drawable",
-    "icon-animations",
-    "ios",
-    "svg",
-    "typescript"
-   ],
-   "metrics": {
-    "stars": 4082,
-    "forks": 215
-   },
-   "pushedAt": "2026-10-15",
    "score": 70.7,
    "firstSeen": "2026-12-20"
   },
@@ -16275,33 +16047,6 @@
     "forks": 810
    },
    "pushedAt": "2026-12-19",
-   "score": 70.5,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-guillermolg00-morphicons",
-   "source": "github",
-   "title": "morphicons",
-   "url": "https://github.com/guillermolg00/morphicons",
-   "repo": "https://github.com/guillermolg00/morphicons",
-   "homepage": "https://www.morphicons.com",
-   "author": "guillermolg00",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 KB gzip.",
-   "topics": [
-    "animation",
-    "icons",
-    "morphing",
-    "react",
-    "svg",
-    "typescript"
-   ],
-   "metrics": {
-    "stars": 3326,
-    "forks": 106
-   },
-   "pushedAt": "2026-12-05",
    "score": 70.5,
    "firstSeen": "2026-12-20"
   },
@@ -16896,35 +16641,6 @@
     "forks": 162
    },
    "pushedAt": "2026-12-06",
-   "score": 70,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-jdepoix-youtube-transcript-api",
-   "source": "github",
-   "title": "youtube-transcript-api",
-   "url": "https://github.com/jdepoix/youtube-transcript-api",
-   "repo": "https://github.com/jdepoix/youtube-transcript-api",
-   "homepage": "",
-   "author": "jdepoix",
-   "license": "MIT",
-   "category": "video",
-   "summary": "This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless browser, like other selenium based solutions do!",
-   "topics": [
-    "asr",
-    "captions",
-    "cli",
-    "python",
-    "subtitle",
-    "subtitles",
-    "transcript",
-    "transcripts"
-   ],
-   "metrics": {
-    "stars": 8731,
-    "forks": 886
-   },
-   "pushedAt": "2026-12-03",
    "score": 70,
    "firstSeen": "2026-12-20"
   },
@@ -17563,35 +17279,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-orhun-ratty",
-   "source": "github",
-   "title": "ratty",
-   "url": "https://github.com/orhun/ratty",
-   "repo": "https://github.com/orhun/ratty",
-   "homepage": "https://ratty-term.org/",
-   "author": "orhun",
-   "license": "MIT",
-   "category": "design",
-   "summary": "A GPU-rendered terminal emulator with inline 3D graphics 🐀🧀",
-   "topics": [
-    "3d",
-    "3d-graphics",
-    "command",
-    "gpu",
-    "gpu-rendering",
-    "graphics",
-    "ratatui",
-    "ratty"
-   ],
-   "metrics": {
-    "stars": 3357,
-    "forks": 93
-   },
-   "pushedAt": "2026-10-31",
-   "score": 69.5,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-antvis-f2",
    "source": "github",
    "title": "F2",
@@ -17644,35 +17331,6 @@
     "forks": 166
    },
    "pushedAt": "2026-12-07",
-   "score": 69.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-rodzill4-material-maker",
-   "source": "github",
-   "title": "material-maker",
-   "url": "https://github.com/RodZill4/material-maker",
-   "repo": "https://github.com/RodZill4/material-maker",
-   "homepage": "",
-   "author": "RodZill4",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "A procedural textures authoring and 3D model painting tool based on the Godot game engine",
-   "topics": [
-    "glsl",
-    "godot-engine",
-    "godotengine",
-    "material-maker",
-    "painting",
-    "procedural-generation",
-    "texture-synthesis",
-    "textures"
-   ],
-   "metrics": {
-    "stars": 6598,
-    "forks": 463
-   },
-   "pushedAt": "2026-12-05",
    "score": 69.4,
    "firstSeen": "2026-12-20"
   },
@@ -17843,35 +17501,6 @@
    },
    "pushedAt": "2026-11-15",
    "score": 69.3,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-vvo-gifify",
-   "source": "github",
-   "title": "gifify",
-   "url": "https://github.com/vvo/gifify",
-   "repo": "https://github.com/vvo/gifify",
-   "homepage": "",
-   "author": "vvo",
-   "license": "ISC",
-   "category": "video",
-   "summary": "😻 Convert any video file to an optimized animated GIF.",
-   "topics": [
-    "ffmpeg",
-    "gif",
-    "gifify",
-    "gifsicle",
-    "imagemagick",
-    "mp4",
-    "nodejs",
-    "screencast"
-   ],
-   "metrics": {
-    "stars": 6329,
-    "forks": 311
-   },
-   "pushedAt": "2026-10-27",
-   "score": 69.2,
    "firstSeen": "2026-12-20"
   },
   {
@@ -18152,35 +17781,6 @@
     "forks": 365
    },
    "pushedAt": "2026-12-15",
-   "score": 69,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-chaosprint-glicol",
-   "source": "github",
-   "title": "glicol",
-   "url": "https://github.com/chaosprint/glicol",
-   "repo": "https://github.com/chaosprint/glicol",
-   "homepage": "https://glicol.org",
-   "author": "chaosprint",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Graph-oriented live coding language and music/audio DSP library written in Rust",
-   "topics": [
-    "audio",
-    "audio-programming",
-    "audioworklet",
-    "computer-music",
-    "dsp",
-    "instrument",
-    "javascript",
-    "live-coding"
-   ],
-   "metrics": {
-    "stars": 3033,
-    "forks": 110
-   },
-   "pushedAt": "2026-12-08",
    "score": 69,
    "firstSeen": "2026-12-20"
   },
@@ -21160,35 +20760,6 @@
     "forks": 125
    },
    "pushedAt": "2026-11-18",
-   "score": 66.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-spite-ccapture-js",
-   "source": "github",
-   "title": "ccapture.js",
-   "url": "https://github.com/spite/ccapture.js",
-   "repo": "https://github.com/spite/ccapture.js",
-   "homepage": "",
-   "author": "spite",
-   "license": "MIT",
-   "category": "video",
-   "summary": "A library to capture canvas-based animations at a fixed framerate",
-   "topics": [
-    "canvas",
-    "capture",
-    "ffmpeg",
-    "gif",
-    "javascript",
-    "jpg",
-    "png",
-    "video"
-   ],
-   "metrics": {
-    "stars": 3784,
-    "forks": 400
-   },
-   "pushedAt": "2026-10-13",
    "score": 66.2,
    "firstSeen": "2026-12-20"
   },
@@ -24532,6 +24103,35 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "id": "gh-eddizege-nobody",
+   "source": "github",
+   "title": "nobody",
+   "url": "https://github.com/EddizEge/nobody",
+   "repo": "https://github.com/EddizEge/nobody",
+   "homepage": "https://lab.edizegemercan.com/posts/nobody/",
+   "author": "EddizEge",
+   "license": "MIT",
+   "category": "code",
+   "summary": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+   "topics": [
+    "claude",
+    "creative-coding",
+    "digital-human",
+    "hair-rendering",
+    "physics-simulation",
+    "procedural-generation",
+    "simulation",
+    "single-file"
+   ],
+   "metrics": {
+    "stars": 1067,
+    "forks": 178
+   },
+   "pushedAt": "2026-12-28",
+   "score": 63,
+   "firstSeen": "2026-12-30"
+  },
+  {
    "id": "gh-intellism-vscode-comment-translate",
    "source": "github",
    "title": "vscode-comment-translate",
@@ -26003,6 +25603,197 @@
    "firstSeen": "2026-12-29"
   },
   {
+   "id": "gh-lucashjin-vit",
+   "source": "github",
+   "title": "vit",
+   "url": "https://github.com/LucasHJin/vit",
+   "repo": "https://github.com/LucasHJin/vit",
+   "homepage": "https://vit-editor.vercel.app/",
+   "author": "LucasHJin",
+   "license": "MIT",
+   "category": "video",
+   "summary": "Git for video editing.",
+   "topics": [
+    "version-control",
+    "video",
+    "video-editing"
+   ],
+   "metrics": {
+    "stars": 749,
+    "forks": 63
+   },
+   "pushedAt": "2026-09-01",
+   "score": 62,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-vincentriemer-io-808",
+   "source": "github",
+   "title": "io-808",
+   "url": "https://github.com/vincentriemer/io-808",
+   "repo": "https://github.com/vincentriemer/io-808",
+   "homepage": "https://io808.com",
+   "author": "vincentriemer",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "An attempt at a fully recreated web-based TR-808 drum machine.",
+   "topics": [
+    "react",
+    "redux",
+    "sound",
+    "web-audio",
+    "webaudio"
+   ],
+   "metrics": {
+    "stars": 754,
+    "forks": 84
+   },
+   "pushedAt": "2026-08-18",
+   "score": 62,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-nextcloud-notes",
+   "source": "github",
+   "title": "notes",
+   "url": "https://github.com/nextcloud/notes",
+   "repo": "https://github.com/nextcloud/notes",
+   "homepage": "https://apps.nextcloud.com/apps/notes",
+   "author": "nextcloud",
+   "license": "AGPL-3.0",
+   "category": "tools",
+   "summary": "✎ Distraction-free notes and writing",
+   "topics": [
+    "distraction-free",
+    "markdown",
+    "markdown-editor",
+    "nextcloud",
+    "nextcloud-notes",
+    "notes"
+   ],
+   "metrics": {
+    "stars": 748,
+    "forks": 173
+   },
+   "pushedAt": "2026-12-30",
+   "score": 61.9,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-acane0320-tomoru",
+   "source": "github",
+   "title": "Tomoru",
+   "url": "https://github.com/ACAne0320/Tomoru",
+   "repo": "https://github.com/ACAne0320/Tomoru",
+   "homepage": "https://tomoru.acane.dev",
+   "author": "ACAne0320",
+   "license": "GPL-3.0",
+   "category": "video",
+   "summary": "Live bilingual subtitles for anything your computer plays: videos, streams, games and meetings. Windows, macOS and Linux, running locally or in the cloud.",
+   "topics": [
+    "asr",
+    "bilingual-subtitles",
+    "japanese",
+    "linux",
+    "live-captions",
+    "live-subtitles",
+    "live-translation",
+    "macos"
+   ],
+   "metrics": {
+    "stars": 746,
+    "forks": 43
+   },
+   "pushedAt": "2026-12-29",
+   "score": 61.9,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-basementstudio-shader-lab",
+   "source": "github",
+   "title": "shader-lab",
+   "url": "https://github.com/basementstudio/shader-lab",
+   "repo": "https://github.com/basementstudio/shader-lab",
+   "homepage": "https://eng.basement.studio/tools/shader-lab",
+   "author": "basementstudio",
+   "license": "Apache-2.0",
+   "category": "code",
+   "summary": "A powerful toolkit to create, stack, and animate shaders.",
+   "topics": [
+    "creative-coding",
+    "shader-editor",
+    "shaders",
+    "three-js",
+    "tsl",
+    "webgpu"
+   ],
+   "metrics": {
+    "stars": 745,
+    "forks": 67
+   },
+   "pushedAt": "2026-11-30",
+   "score": 61.9,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-webav-tech-webav",
+   "source": "github",
+   "title": "WebAV",
+   "url": "https://github.com/WebAV-Tech/WebAV",
+   "repo": "https://github.com/WebAV-Tech/WebAV",
+   "homepage": "https://webav-tech.github.io/WebAV",
+   "author": "WebAV-Tech",
+   "license": "MIT",
+   "category": "video",
+   "summary": "A web-based Video Editing SDK built on WebCodecs. 基于 WebCodecs 构建的网页视频编辑 SDK。",
+   "topics": [
+    "audio",
+    "browser",
+    "canvas",
+    "media",
+    "mp4",
+    "recorder",
+    "video",
+    "video-editing"
+   ],
+   "metrics": {
+    "stars": 2110,
+    "forks": 241
+   },
+   "pushedAt": "2026-01-10",
+   "score": 61.9,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-alrra-browser-logos",
+   "source": "github",
+   "title": "browser-logos",
+   "url": "https://github.com/alrra/browser-logos",
+   "repo": "https://github.com/alrra/browser-logos",
+   "homepage": "https://github.com/alrra/browser-logos#readme",
+   "author": "alrra",
+   "license": "MIT",
+   "category": "design",
+   "summary": "🗂 High resolution web browser logos",
+   "topics": [
+    "browser-logos",
+    "browsers",
+    "icons",
+    "iconset",
+    "iconsets",
+    "logo",
+    "logos",
+    "svg"
+   ],
+   "metrics": {
+    "stars": 6038,
+    "forks": 385
+   },
+   "pushedAt": "2025-10-13",
+   "score": 61.9,
+   "firstSeen": "2026-12-30"
+  },
+  {
    "id": "ovsx-vscode-image-preview",
    "source": "openvsx",
    "title": "Image Preview (built-in)",
@@ -26023,6 +25814,200 @@
    "pushedAt": "2023-03-10",
    "score": 61.9,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "gh-basics-nuxt-booster",
+   "source": "github",
+   "title": "nuxt-booster",
+   "url": "https://github.com/basics/nuxt-booster",
+   "repo": "https://github.com/basics/nuxt-booster",
+   "homepage": "https://basics.github.io/nuxt-booster/",
+   "author": "basics",
+   "license": "MIT",
+   "category": "fonts",
+   "summary": "nuxt-booster will help you to improve the lighthouse performance score (100/100) of your website. 🚀",
+   "topics": [
+    "above-the-fold",
+    "critical-rendering-path",
+    "font",
+    "font-loading",
+    "hydration",
+    "image",
+    "image-loading",
+    "lazy-loading"
+   ],
+   "metrics": {
+    "stars": 866,
+    "forks": 37
+   },
+   "pushedAt": "2026-12-29",
+   "score": 61.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-cm-idea-snowair",
+   "source": "github",
+   "title": "SnowAir",
+   "url": "https://github.com/CM-idea/SnowAir",
+   "repo": "https://github.com/CM-idea/SnowAir",
+   "homepage": "",
+   "author": "CM-idea",
+   "license": "Apache-2.0",
+   "category": "design",
+   "summary": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
+   "topics": [
+    "annotation",
+    "canvas",
+    "clipboard",
+    "gif",
+    "image-editor",
+    "ocr",
+    "pdf",
+    "portable"
+   ],
+   "metrics": {
+    "stars": 1751,
+    "forks": 136
+   },
+   "pushedAt": "2026-12-29",
+   "score": 61.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-ricosjp-truck",
+   "source": "github",
+   "title": "truck",
+   "url": "https://github.com/ricosjp/truck",
+   "repo": "https://github.com/ricosjp/truck",
+   "homepage": "",
+   "author": "ricosjp",
+   "license": "Apache-2.0",
+   "category": "tools",
+   "summary": "truck - Truck is a RUst Cad Kernel",
+   "topics": [
+    "cad",
+    "graphics",
+    "truck"
+   ],
+   "metrics": {
+    "stars": 1733,
+    "forks": 137
+   },
+   "pushedAt": "2026-12-29",
+   "score": 61.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-tholman-github-corners",
+   "source": "github",
+   "title": "github-corners",
+   "url": "https://github.com/tholman/github-corners",
+   "repo": "https://github.com/tholman/github-corners",
+   "homepage": "https://tholman.com/github-corners",
+   "author": "tholman",
+   "license": "MIT",
+   "category": "design",
+   "summary": "A fresher \"Fork me on GitHub\" callout.",
+   "topics": [
+    "fork-me",
+    "github",
+    "interactive",
+    "svg"
+   ],
+   "metrics": {
+    "stars": 5005,
+    "forks": 188
+   },
+   "pushedAt": "2025-01-01",
+   "score": 61.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-auburn-fastnoise2",
+   "source": "github",
+   "title": "FastNoise2",
+   "url": "https://github.com/Auburn/FastNoise2",
+   "repo": "https://github.com/Auburn/FastNoise2",
+   "homepage": "",
+   "author": "Auburn",
+   "license": "MIT",
+   "category": "textures",
+   "summary": "Modular node graph based noise generation library using SIMD, C++17 and templates",
+   "topics": [
+    "cross-platform",
+    "fastnoise",
+    "magnum",
+    "node-graph",
+    "noise",
+    "noise-algorithms",
+    "noise-generator",
+    "perlin-noise"
+   ],
+   "metrics": {
+    "stars": 1719,
+    "forks": 193
+   },
+   "pushedAt": "2026-12-27",
+   "score": 61.7,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-kolkov-angular-editor",
+   "source": "github",
+   "title": "angular-editor",
+   "url": "https://github.com/kolkov/angular-editor",
+   "repo": "https://github.com/kolkov/angular-editor",
+   "homepage": "https://angular-editor.kolkov.ru",
+   "author": "kolkov",
+   "license": "MIT",
+   "category": "tools",
+   "summary": "Native WYSIWYG/Rich Text editor for Angular 20+ with Markdown support, custom sanitization, and reactive toolbar",
+   "topics": [
+    "angular",
+    "angular-component",
+    "angular-editor",
+    "contenteditable",
+    "editor",
+    "markdown",
+    "markdown-editor",
+    "rich-text"
+   ],
+   "metrics": {
+    "stars": 720,
+    "forks": 353
+   },
+   "pushedAt": "2026-12-24",
+   "score": 61.7,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "gh-randommaerks-overused-grotesk",
+   "source": "github",
+   "title": "Overused-Grotesk",
+   "url": "https://github.com/RandomMaerks/Overused-Grotesk",
+   "repo": "https://github.com/RandomMaerks/Overused-Grotesk",
+   "homepage": "https://randommaerks.github.io/typefaces/overused-grotesk",
+   "author": "RandomMaerks",
+   "license": "OFL-1.1",
+   "category": "fonts",
+   "summary": "A variable sans serif typeface inspired by the classic neo-grotesk Swiss design",
+   "topics": [
+    "font",
+    "grotesk",
+    "neo-grotesk",
+    "sans",
+    "sansserif",
+    "swiss",
+    "typeface",
+    "typography"
+   ],
+   "metrics": {
+    "stars": 854,
+    "forks": 26
+   },
+   "pushedAt": "2026-10-26",
+   "score": 61.7,
+   "firstSeen": "2026-12-30"
   },
   {
    "id": "ovsx-dendron-dendron",
@@ -26182,283 +26167,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "npm-tonaljs-voice-leading",
-   "source": "npm",
-   "title": "@tonaljs/voice-leading",
-   "url": "https://www.npmjs.com/package/@tonaljs/voice-leading",
-   "repo": "",
-   "homepage": "",
-   "author": "danigb",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Voice leading logic for transitions between voicings",
-   "topics": [
-    "chord",
-    "voicing",
-    "voicings",
-    "music",
-    "theory",
-    "@tonaljs"
-   ],
-   "metrics": {
-    "weekly": 30169,
-    "version": "5.2.7"
-   },
-   "pushedAt": "2026-12-23",
-   "score": 89.2,
-   "firstSeen": "2026-12-28"
-  },
-  {
-   "id": "npm-tonaljs-voicing",
-   "source": "npm",
-   "title": "@tonaljs/voicing",
-   "url": "https://www.npmjs.com/package/@tonaljs/voicing",
-   "repo": "",
-   "homepage": "",
-   "author": "danigb",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Voicings and Voice Leading for Chords",
-   "topics": [
-    "chord",
-    "voicing",
-    "voicings",
-    "music",
-    "theory",
-    "@tonaljs"
-   ],
-   "metrics": {
-    "weekly": 29467,
-    "version": "5.4.7"
-   },
-   "pushedAt": "2026-12-23",
-   "score": 89.2,
-   "firstSeen": "2026-12-28"
-  },
-  {
-   "id": "npm-modern-palette",
-   "source": "npm",
-   "title": "modern-palette",
-   "url": "https://www.npmjs.com/package/modern-palette",
-   "repo": "https://github.com/qq15725/modern-palette",
-   "homepage": "https://github.com/qq15725/modern-palette",
-   "author": "wengxiangmin",
-   "license": "MIT",
-   "category": "color",
-   "summary": "Generate and use color palette through images or color data, consistent with ffmpeg.",
-   "topics": [
-    "modern-palette",
-    "palette",
-    "color-quantization",
-    "color-dithering",
-    "ffmpeg",
-    "palettegen",
-    "paletteuse"
-   ],
-   "metrics": {
-    "weekly": 30178,
-    "version": "2.0.0"
-   },
-   "pushedAt": "2024-01-10",
-   "score": 89.2,
-   "firstSeen": "2026-12-28"
-  },
-  {
-   "id": "npm-ggts-sh-core",
-   "source": "npm",
-   "title": "@ggts-sh/core",
-   "url": "https://www.npmjs.com/package/@ggts-sh/core",
-   "repo": "https://github.com/ggts-sh/ggts",
-   "homepage": "https://ggts.sh/",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "design",
-   "summary": "ggts core: framework-agnostic grammar-of-graphics pipeline, scale stability, layout, and the pure SVG-string renderer.",
-   "topics": [
-    "canvas",
-    "charts",
-    "dataviz",
-    "ggplot2",
-    "grammar-of-graphics",
-    "headless",
-    "plot",
-    "ssr"
-   ],
-   "metrics": {
-    "weekly": 26549,
-    "version": "0.62.0"
-   },
-   "pushedAt": "2026-12-27",
-   "score": 89,
-   "firstSeen": "2026-12-29"
-  },
-  {
-   "id": "npm-react-native-circular-progress-indicator",
-   "source": "npm",
-   "title": "react-native-circular-progress-indicator",
-   "url": "https://www.npmjs.com/package/react-native-circular-progress-indicator",
-   "repo": "https://github.com/nithinpp69/react-native-circular-progress-indicator",
-   "homepage": "https://github.com/nithinpp69/react-native-circular-progress-indicator.git",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "code",
-   "summary": "React Native customizable circular progress indicator",
-   "topics": [
-    "react-native",
-    "react",
-    "native",
-    "animated",
-    "reanimated",
-    "chart",
-    "ui",
-    "animated-chart"
-   ],
-   "metrics": {
-    "weekly": 26996,
-    "version": "5.0.0"
-   },
-   "pushedAt": "2026-12-23",
-   "score": 89,
-   "firstSeen": "2026-12-29"
-  },
-  {
-   "id": "npm-tonaljs-rhythm-pattern",
-   "source": "npm",
-   "title": "@tonaljs/rhythm-pattern",
-   "url": "https://www.npmjs.com/package/@tonaljs/rhythm-pattern",
-   "repo": "",
-   "homepage": "",
-   "author": "danigb",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Generate and manipulate rhythmic patterns",
-   "topics": [
-    "rhythm",
-    "pattern",
-    "music",
-    "theory"
-   ],
-   "metrics": {
-    "weekly": 27571,
-    "version": "1.1.2"
-   },
-   "pushedAt": "2026-12-23",
-   "score": 89,
-   "firstSeen": "2026-12-29"
-  },
-  {
-   "id": "npm-3d-force-graph-ar",
-   "source": "npm",
-   "title": "3d-force-graph-ar",
-   "url": "https://www.npmjs.com/package/3d-force-graph-ar",
-   "repo": "https://github.com/vasturiano/3d-force-graph-ar",
-   "homepage": "https://github.com/vasturiano/3d-force-graph-ar",
-   "author": "vasturiano",
-   "license": "MIT",
-   "category": "design",
-   "summary": "UI component for a 3D force-directed graph in AR",
-   "topics": [
-    "augmented-reality",
-    "3d",
-    "force",
-    "graph",
-    "ar.js",
-    "aframe"
-   ],
-   "metrics": {
-    "weekly": 26456,
-    "version": "1.11.0"
-   },
-   "pushedAt": "2026-12-17",
-   "score": 89,
-   "firstSeen": "2026-12-29"
-  },
-  {
-   "id": "npm-3d-force-graph-vr",
-   "source": "npm",
-   "title": "3d-force-graph-vr",
-   "url": "https://www.npmjs.com/package/3d-force-graph-vr",
-   "repo": "https://github.com/vasturiano/3d-force-graph-vr",
-   "homepage": "https://github.com/vasturiano/3d-force-graph-vr",
-   "author": "vasturiano",
-   "license": "MIT",
-   "category": "design",
-   "summary": "UI component for a 3D force-directed graph in VR",
-   "topics": [
-    "3d",
-    "force",
-    "graph",
-    "vr",
-    "aframe",
-    "d3"
-   ],
-   "metrics": {
-    "weekly": 27483,
-    "version": "3.2.0"
-   },
-   "pushedAt": "2026-12-17",
-   "score": 89,
-   "firstSeen": "2026-12-29"
-  },
-  {
-   "id": "npm-aframe-forcegraph-component",
-   "source": "npm",
-   "title": "aframe-forcegraph-component",
-   "url": "https://www.npmjs.com/package/aframe-forcegraph-component",
-   "repo": "https://github.com/vasturiano/aframe-forcegraph-component",
-   "homepage": "https://github.com/vasturiano/aframe-forcegraph-component#readme",
-   "author": "vasturiano",
-   "license": "MIT",
-   "category": "design",
-   "summary": "A 3D Force-Directed Graph component for A-Frame.",
-   "topics": [
-    "aframe",
-    "aframe-component",
-    "aframe-vr",
-    "vr",
-    "mozvr",
-    "webvr",
-    "3d",
-    "force"
-   ],
-   "metrics": {
-    "weekly": 27521,
-    "version": "3.4.1"
-   },
-   "pushedAt": "2026-12-17",
-   "score": 89,
-   "firstSeen": "2026-12-29"
-  },
-  {
-   "id": "npm-diffusion-studio-ffmpeg-js",
-   "source": "npm",
-   "title": "@diffusion-studio/ffmpeg-js",
-   "url": "https://www.npmjs.com/package/@diffusion-studio/ffmpeg-js",
-   "repo": "https://github.com/diffusion-studio/ffmpeg-js",
-   "homepage": "https://github.com/diffusion-studio/ffmpeg-js#readme",
-   "author": "kpaulus",
-   "license": "MIT",
-   "category": "video",
-   "summary": "FFmpeg.js - Use FFmpeg in the browser powered by WebAssembly",
-   "topics": [
-    "ffmpeg",
-    "webassembly",
-    "emscripten",
-    "audio",
-    "browser",
-    "video",
-    "video processing",
-    "audio processing"
-   ],
-   "metrics": {
-    "weekly": 26435,
-    "version": "0.2.3"
-   },
-   "pushedAt": "2023-08-13",
-   "score": 89,
-   "firstSeen": "2026-12-29"
-  },
-  {
    "id": "npm-cortico-world-music",
    "source": "npm",
    "title": "cortico-world-music",
@@ -26515,6 +26223,281 @@
    "pushedAt": "2026-09-16",
    "score": 88.9,
    "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "npm-reaviz",
+   "source": "npm",
+   "title": "reaviz",
+   "url": "https://www.npmjs.com/package/reaviz",
+   "repo": "https://github.com/reaviz/reaviz",
+   "homepage": "https://github.com/reaviz/reaviz#readme",
+   "author": "amcdnl",
+   "license": "Apache-2.0",
+   "category": "code",
+   "summary": "Data Visualization using React",
+   "topics": [
+    "react",
+    "reactjs",
+    "d3.js",
+    "d3",
+    "dataviz",
+    "charts",
+    "charting",
+    "svg"
+   ],
+   "metrics": {
+    "weekly": 23734,
+    "version": "16.2.2"
+   },
+   "pushedAt": "2026-08-10",
+   "score": 88.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-essentia-js",
+   "source": "npm",
+   "title": "essentia.js",
+   "url": "https://www.npmjs.com/package/essentia.js",
+   "repo": "https://github.com/mtg/essentia.js",
+   "homepage": "https://mtg.github.io/essentia.js/",
+   "author": "albincorreya",
+   "license": "AGPL-3.0",
+   "category": "audio",
+   "summary": "JavaScript library for music/audio analysis and processing, powered by Essentia WebAssembly",
+   "topics": [
+    "audio-signal-processing",
+    "music-information-retrieval",
+    "machine-learning",
+    "webaudio",
+    "music",
+    "webassembly",
+    "emscripten",
+    "essentia"
+   ],
+   "metrics": {
+    "weekly": 24631,
+    "version": "0.1.3"
+   },
+   "pushedAt": "2021-06-24",
+   "score": 88.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-normals",
+   "source": "npm",
+   "title": "normals",
+   "url": "https://www.npmjs.com/package/normals",
+   "repo": "https://github.com/mikolalysenko/normals",
+   "homepage": "https://github.com/mikolalysenko/normals#readme",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "textures",
+   "summary": "Estimates normals for meshes",
+   "topics": [
+    "normal",
+    "mesh",
+    "normals",
+    "estimate",
+    "3d",
+    "geometry"
+   ],
+   "metrics": {
+    "weekly": 24098,
+    "version": "1.1.0"
+   },
+   "pushedAt": "2016-05-20",
+   "score": 88.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-gl-fbo",
+   "source": "npm",
+   "title": "gl-fbo",
+   "url": "https://www.npmjs.com/package/gl-fbo",
+   "repo": "https://github.com/stackgl/gl-fbo",
+   "homepage": "https://github.com/stackgl/gl-fbo",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "textures",
+   "summary": "Frame buffer object wrapper for WebGL",
+   "topics": [
+    "fbo",
+    "frame",
+    "buffer",
+    "framebuffer",
+    "object",
+    "webgl",
+    "gl",
+    "offscreen"
+   ],
+   "metrics": {
+    "weekly": 23967,
+    "version": "2.0.5"
+   },
+   "pushedAt": "2015-06-10",
+   "score": 88.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-split-polygon",
+   "source": "npm",
+   "title": "split-polygon",
+   "url": "https://www.npmjs.com/package/split-polygon",
+   "repo": "https://github.com/mikolalysenko/split-polygon",
+   "homepage": "https://github.com/mikolalysenko/split-polygon",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Splits a convex polygon by a plane",
+   "topics": [
+    "split",
+    "polygon",
+    "clip",
+    "sutherland-hodgman",
+    "3d",
+    "2d",
+    "graphics"
+   ],
+   "metrics": {
+    "weekly": 23908,
+    "version": "1.0.0"
+   },
+   "pushedAt": "2014-06-19",
+   "score": 88.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-d3fc-d3fc-chart",
+   "source": "npm",
+   "title": "@d3fc/d3fc-chart",
+   "url": "https://www.npmjs.com/package/@d3fc/d3fc-chart",
+   "repo": "https://github.com/d3fc/d3fc",
+   "homepage": "https://github.com/d3fc/d3fc",
+   "author": "chrisprice",
+   "license": "MIT",
+   "category": "code",
+   "summary": "A simple Cartesian chart component that renders to canvas or SVG.",
+   "topics": [
+    "d3",
+    "d3fc",
+    "chart",
+    "cartesian"
+   ],
+   "metrics": {
+    "weekly": 22848,
+    "version": "5.1.9"
+   },
+   "pushedAt": "2024-07-30",
+   "score": 88.7,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-react-three-flex",
+   "source": "npm",
+   "title": "@react-three/flex",
+   "url": "https://www.npmjs.com/package/@react-three/flex",
+   "repo": "https://github.com/pmndrs/react-three-flex",
+   "homepage": "https://github.com/pmndrs/react-three-flex#readme",
+   "author": "giulioz",
+   "license": "MIT",
+   "category": "design",
+   "summary": "`<Flex />` component for the 3D World.",
+   "topics": [
+    "react",
+    "three",
+    "r3f",
+    "react-three-fiber",
+    "3d",
+    "flex",
+    "flexbox",
+    "yoga"
+   ],
+   "metrics": {
+    "weekly": 23130,
+    "version": "1.0.1"
+   },
+   "pushedAt": "2022-12-03",
+   "score": 88.7,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-homebridge-camera-utils",
+   "source": "npm",
+   "title": "@homebridge/camera-utils",
+   "url": "https://www.npmjs.com/package/@homebridge/camera-utils",
+   "repo": "https://github.com/homebridge/camera-utils",
+   "homepage": "https://github.com/homebridge/camera-utils#readme",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "video",
+   "summary": "Utilities to simplify homebridge camera plugin development",
+   "topics": [
+    "homebridge",
+    "camera",
+    "util",
+    "utilities",
+    "helpers",
+    "rtp",
+    "ffmpeg"
+   ],
+   "metrics": {
+    "weekly": 21938,
+    "version": "4.0.1"
+   },
+   "pushedAt": "2026-12-26",
+   "score": 88.6,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-dayflow-blossom-color-picker",
+   "source": "npm",
+   "title": "@dayflow/blossom-color-picker",
+   "url": "https://www.npmjs.com/package/@dayflow/blossom-color-picker",
+   "repo": "https://github.com/dayflow-js/blossomcolorpicker",
+   "homepage": "https://github.com/dayflow-js/BlossomColorPicker#readme",
+   "author": "jayceli",
+   "license": "MIT",
+   "category": "code",
+   "summary": "A beautiful, blooming color picker — standalone vanilla JS",
+   "topics": [
+    "animation",
+    "blossom",
+    "color-picker",
+    "ui-component",
+    "vanilla-js"
+   ],
+   "metrics": {
+    "weekly": 21482,
+    "version": "2.5.1"
+   },
+   "pushedAt": "2026-11-15",
+   "score": 88.6,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-potree-core",
+   "source": "npm",
+   "title": "potree-core",
+   "url": "https://www.npmjs.com/package/potree-core",
+   "repo": "https://github.com/tentone/potree-core",
+   "homepage": "https://github.com/tentone/potree-core#readme",
+   "author": "tentone",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Potree wrapper for three.js applications",
+   "topics": [
+    "three",
+    "potree",
+    "3d",
+    "webgl"
+   ],
+   "metrics": {
+    "weekly": 21369,
+    "version": "2.0.17"
+   },
+   "pushedAt": "2026-10-26",
+   "score": 88.6,
+   "firstSeen": "2026-12-30"
   }
  ]
 }
