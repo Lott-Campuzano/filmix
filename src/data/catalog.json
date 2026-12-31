@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.30",
-  "updated": "2026-12-30",
+  "version": "2026.12.31",
+  "updated": "2026-12-31",
   "categories": [
     {
       "id": "fonts",
@@ -56489,6 +56489,1376 @@
       "repo": "https://github.com/cssnano/cssnano",
       "media": {
         "poster": "https://opengraph.githubassets.com/1/cssnano/cssnano"
+      }
+    },
+    {
+      "id": "video-vert",
+      "title": "VERT",
+      "category": "video",
+      "origin": "external",
+      "author": "VERT-sh",
+      "summary": "The next-generation file converter. Open source, fully local* and free forever.",
+      "description": "The next-generation file converter. Open source, fully local* and free forever. Proyecto de código abierto mantenido por VERT-sh bajo licencia AGPL-3.0 (16,448 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "conversion",
+        "ffmpeg",
+        "imagemagick",
+        "magick",
+        "pandoc",
+        "svelte"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "AGPL-3.0",
+      "licenseNote": "GNU AGPL 3.0: copyleft fuerte también en uso como servicio en red.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "VERT",
+        "url": "https://github.com/VERT-sh/VERT",
+        "editor": "VERT-sh",
+        "thanks": "Gracias a VERT-sh por publicar VERT con una licencia abierta (AGPL-3.0)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "VE",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/VERT-sh/VERT",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/VERT-sh/VERT"
+      }
+    },
+    {
+      "id": "tex-cesium",
+      "title": "cesium",
+      "category": "textures",
+      "origin": "external",
+      "author": "CesiumGS",
+      "summary": "An open-source JavaScript library for world-class 3D globes and maps :earth_americas:.",
+      "description": "An open-source JavaScript library for world-class 3D globes and maps :earth_americas:. Proyecto de código abierto mantenido por CesiumGS bajo licencia Apache-2.0 (16,094 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "3d",
+        "3d-globe",
+        "3d-tiles",
+        "cesium",
+        "czml",
+        "geospatial"
+      ],
+      "formats": [
+        "Código fuente",
+        "3D"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Flujos 3D",
+        "Render PBR"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "cesium",
+        "url": "https://github.com/CesiumGS/cesium",
+        "editor": "CesiumGS",
+        "thanks": "Gracias a CesiumGS por publicar cesium con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "mesh",
+        "label": "CE",
+        "palette": [
+          "#121712",
+          "#eef1e6",
+          "#5f7d4f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/CesiumGS/cesium",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/CesiumGS/cesium"
+      }
+    },
+    {
+      "id": "code-awesome-bigdata",
+      "title": "awesome-bigdata",
+      "category": "code",
+      "origin": "external",
+      "author": "oxnr",
+      "summary": "A curated list of awesome big data frameworks, ressources and other awesomeness.",
+      "description": "A curated list of awesome big data frameworks, ressources and other awesomeness. Proyecto de código abierto mantenido por oxnr bajo licencia MIT (14,778 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "awesome",
+        "awesome-list",
+        "bigdata",
+        "data",
+        "data-analytics",
+        "data-science"
+      ],
+      "formats": [
+        "Código fuente",
+        "Web"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "awesome-bigdata",
+        "url": "https://github.com/oxnr/awesome-bigdata",
+        "editor": "oxnr",
+        "thanks": "Gracias a oxnr por publicar awesome-bigdata con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "AB",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/oxnr/awesome-bigdata",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/oxnr/awesome-bigdata"
+      }
+    },
+    {
+      "id": "design-trellis",
+      "title": "TRELLIS",
+      "category": "design",
+      "origin": "external",
+      "author": "microsoft",
+      "summary": "Official repo for paper \"Structured 3D Latents for Scalable and Versatile 3D Generation\" (CVPR'25 Spotlight).",
+      "description": "Official repo for paper \"Structured 3D Latents for Scalable and Versatile 3D Generation\" (CVPR'25 Spotlight). Proyecto de código abierto mantenido por microsoft bajo licencia MIT (14,635 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "3d",
+        "3d-aigc",
+        "3d-generation",
+        "image-to-3d",
+        "text-to-3d"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "TRELLIS",
+        "url": "https://github.com/microsoft/TRELLIS",
+        "editor": "microsoft",
+        "thanks": "Gracias a microsoft por publicar TRELLIS con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "TR",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/microsoft/TRELLIS",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/microsoft/TRELLIS"
+      }
+    },
+    {
+      "id": "video-youtubedownloader",
+      "title": "YoutubeDownloader",
+      "category": "video",
+      "origin": "external",
+      "author": "Tyrrrz",
+      "summary": "Downloads videos and playlists from YouTube.",
+      "description": "Downloads videos and playlists from YouTube. Proyecto de código abierto mantenido por Tyrrrz bajo licencia MIT (16,944 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "download",
+        "downloader",
+        "ffmpeg",
+        "mp3",
+        "mp4",
+        "playlist"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "YoutubeDownloader",
+        "url": "https://github.com/Tyrrrz/YoutubeDownloader",
+        "editor": "Tyrrrz",
+        "thanks": "Gracias a Tyrrrz por publicar YoutubeDownloader con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "YO",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/Tyrrrz/YoutubeDownloader",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/Tyrrrz/YoutubeDownloader"
+      }
+    },
+    {
+      "id": "tools-plantuml",
+      "title": "plantuml",
+      "category": "tools",
+      "origin": "external",
+      "author": "plantuml",
+      "summary": "Generate diagrams from textual description.",
+      "description": "Generate diagrams from textual description. Proyecto de código abierto mantenido por plantuml bajo licencia LGPL-3.0 (13,485 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "diagram",
+        "diagram-as-code",
+        "diagrams",
+        "diagrams-as-code",
+        "java",
+        "plantuml"
+      ],
+      "formats": [
+        "Standalone",
+        "Código fuente"
+      ],
+      "license": "LGPL-3.0",
+      "licenseNote": "GNU LGPL 3.0: copyleft débil para librerías abiertas.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Escritorio",
+        "Flujo creativo"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "plantuml",
+        "url": "https://github.com/plantuml/plantuml",
+        "editor": "plantuml",
+        "thanks": "Gracias a plantuml por publicar plantuml con una licencia abierta (LGPL-3.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "PL",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/plantuml/plantuml",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/plantuml/plantuml"
+      }
+    },
+    {
+      "id": "design-satori",
+      "title": "satori",
+      "category": "design",
+      "origin": "external",
+      "author": "vercel",
+      "summary": "Enlightened library to convert HTML and CSS to SVG.",
+      "description": "Enlightened library to convert HTML and CSS to SVG. Proyecto de código abierto mantenido por vercel bajo licencia MPL-2.0 (14,308 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "css",
+        "image",
+        "image-generation",
+        "image-generator",
+        "jsx",
+        "opengraph-images"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MPL-2.0",
+      "licenseNote": "Mozilla Public License 2.0: copyleft por archivo.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "satori",
+        "url": "https://github.com/vercel/satori",
+        "editor": "vercel",
+        "thanks": "Gracias a vercel por publicar satori con una licencia abierta (MPL-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "SA",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/vercel/satori",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/vercel/satori"
+      }
+    },
+    {
+      "id": "tools-logicflow",
+      "title": "LogicFlow",
+      "category": "tools",
+      "origin": "external",
+      "author": "didi",
+      "summary": "A flow chart editing framework focus on business customization. 专注于业务自定义的流程图编辑框架，支持实现脑图、ER图、UML、工作流等各种图编辑场景。.",
+      "description": "A flow chart editing framework focus on business customization. 专注于业务自定义的流程图编辑框架，支持实现脑图、ER图、UML、工作流等各种图编辑场景。. Proyecto de código abierto mantenido por didi bajo licencia Apache-2.0 (11,818 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "bpmn",
+        "diagram",
+        "diagramming",
+        "didi",
+        "flow",
+        "flowchart"
+      ],
+      "formats": [
+        "Standalone",
+        "Código fuente"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Escritorio",
+        "Flujo creativo"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "LogicFlow",
+        "url": "https://github.com/didi/LogicFlow",
+        "editor": "didi",
+        "thanks": "Gracias a didi por publicar LogicFlow con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "LO",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/didi/LogicFlow",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/didi/LogicFlow"
+      }
+    },
+    {
+      "id": "audio-ytdlnis",
+      "title": "ytdlnis",
+      "category": "audio",
+      "origin": "external",
+      "author": "deniscerri",
+      "summary": "Full-featured audio/video downloader for Android using yt-dlp.",
+      "description": "Full-featured audio/video downloader for Android using yt-dlp. Proyecto de código abierto mantenido por deniscerri bajo licencia GPL-3.0 (11,686 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "android",
+        "audio",
+        "downloader",
+        "kotlin",
+        "material-design",
+        "mp3"
+      ],
+      "formats": [
+        "Código fuente",
+        "Audio"
+      ],
+      "license": "GPL-3.0",
+      "licenseNote": "GNU GPL 3.0: software libre con copyleft fuerte.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Audio digital",
+        "Producción sonora"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "ytdlnis",
+        "url": "https://github.com/deniscerri/ytdlnis",
+        "editor": "deniscerri",
+        "thanks": "Gracias a deniscerri por publicar ytdlnis con una licencia abierta (GPL-3.0)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "YT",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/deniscerri/ytdlnis",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/deniscerri/ytdlnis"
+      }
+    },
+    {
+      "id": "design-snap-svg",
+      "title": "Snap.svg",
+      "category": "design",
+      "origin": "external",
+      "author": "adobe-webplatform",
+      "summary": "The JavaScript library for modern SVG graphics.",
+      "description": "The JavaScript library for modern SVG graphics. Proyecto de código abierto mantenido por adobe-webplatform bajo licencia Apache-2.0 (13,999 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "javascript",
+        "javascript-library",
+        "snap",
+        "svg",
+        "svg-animations"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "Snap.svg",
+        "url": "https://github.com/adobe-webplatform/Snap.svg",
+        "editor": "adobe-webplatform",
+        "thanks": "Gracias a adobe-webplatform por publicar Snap.svg con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "SS",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/adobe-webplatform/Snap.svg",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/adobe-webplatform/Snap.svg"
+      }
+    },
+    {
+      "id": "font-pymupdf",
+      "title": "PyMuPDF",
+      "category": "fonts",
+      "origin": "external",
+      "author": "pymupdf",
+      "summary": "Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. Since version 2.0, its ML-based layout analysis turns PDFs and Office files into high-.",
+      "description": "Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. Since version 2.0, its ML-based layout analysis turns PDFs and Office files into high-. Proyecto de código abierto mantenido por pymupdf bajo licencia AGPL-3.0 (11,355 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "data-science",
+        "epub",
+        "extract-data",
+        "font",
+        "grounding",
+        "mupdf"
+      ],
+      "formats": [
+        "OTF",
+        "TTF",
+        "WOFF2"
+      ],
+      "license": "AGPL-3.0",
+      "licenseNote": "GNU AGPL 3.0: copyleft fuerte también en uso como servicio en red.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "CSS",
+        "Escritorio",
+        "Web"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "PyMuPDF",
+        "url": "https://github.com/pymupdf/PyMuPDF",
+        "editor": "pymupdf",
+        "thanks": "Gracias a pymupdf por publicar PyMuPDF con una licencia abierta (AGPL-3.0)."
+      },
+      "preview": {
+        "kind": "type",
+        "label": "Aa",
+        "family": "sans",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/pymupdf/PyMuPDF",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/pymupdf/PyMuPDF"
+      }
+    },
+    {
+      "id": "audio-spotifast",
+      "title": "spotifast",
+      "category": "audio",
+      "origin": "external",
+      "author": "crmne",
+      "summary": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
+      "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows. Proyecto de código abierto mantenido por crmne bajo licencia MIT (12,301 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "audio",
+        "cross-platform",
+        "desktop-app",
+        "egui",
+        "gui",
+        "librespot"
+      ],
+      "formats": [
+        "Código fuente",
+        "Audio"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Audio digital",
+        "Producción sonora"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "spotifast",
+        "url": "https://github.com/crmne/spotifast",
+        "editor": "crmne",
+        "thanks": "Gracias a crmne por publicar spotifast con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "SP",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/crmne/spotifast",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/crmne/spotifast"
+      }
+    },
+    {
+      "id": "code-perspective",
+      "title": "perspective",
+      "category": "code",
+      "origin": "external",
+      "author": "perspective-dev",
+      "summary": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
+      "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets. Proyecto de código abierto mantenido por perspective-dev bajo licencia Apache-2.0 (12,106 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "analytics",
+        "apache-arrow",
+        "bi",
+        "business-intelligence",
+        "charts",
+        "dashboard"
+      ],
+      "formats": [
+        "Código fuente",
+        "Web"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "perspective",
+        "url": "https://github.com/perspective-dev/perspective",
+        "editor": "perspective-dev",
+        "thanks": "Gracias a perspective-dev por publicar perspective con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "PE",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/perspective-dev/perspective",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/perspective-dev/perspective"
+      }
+    },
+    {
+      "id": "font-you-dont-need-javascript",
+      "title": "You-Dont-Need-JavaScript",
+      "category": "fonts",
+      "origin": "external",
+      "author": "you-dont-need",
+      "summary": "CSS is powerful, you can do a lot of things without JS.",
+      "description": "CSS is powerful, you can do a lot of things without JS. Proyecto de código abierto mantenido por you-dont-need bajo licencia GPL-3.0 (20,583 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "accordion",
+        "burger-menu",
+        "carousel",
+        "counter",
+        "css",
+        "font"
+      ],
+      "formats": [
+        "OTF",
+        "TTF",
+        "WOFF2"
+      ],
+      "license": "GPL-3.0",
+      "licenseNote": "GNU GPL 3.0: software libre con copyleft fuerte.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "CSS",
+        "Escritorio",
+        "Web"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "You-Dont-Need-JavaScript",
+        "url": "https://github.com/you-dont-need/You-Dont-Need-JavaScript",
+        "editor": "you-dont-need",
+        "thanks": "Gracias a you-dont-need por publicar You-Dont-Need-JavaScript con una licencia abierta (GPL-3.0)."
+      },
+      "preview": {
+        "kind": "type",
+        "label": "Aa",
+        "family": "sans",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/you-dont-need/You-Dont-Need-JavaScript",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/you-dont-need/You-Dont-Need-JavaScript"
+      }
+    },
+    {
+      "id": "design-landscape",
+      "title": "landscape",
+      "category": "design",
+      "origin": "external",
+      "author": "cncf",
+      "summary": "🌄 The Cloud Native Interactive Landscape filters and sorts hundreds of projects and products, and shows details including GitHub stars, funding, first and last commits, contributor counts and headquarters location.",
+      "description": "🌄 The Cloud Native Interactive Landscape filters and sorts hundreds of projects and products, and shows details including GitHub stars, funding, first and last commits, contributor counts and headquarters location. Proyecto de código abierto mantenido por cncf bajo licencia Apache-2.0 (10,051 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "cloud-native",
+        "cncf",
+        "crunchbase",
+        "landscape",
+        "logo",
+        "serverless"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "landscape",
+        "url": "https://github.com/cncf/landscape",
+        "editor": "cncf",
+        "thanks": "Gracias a cncf por publicar landscape con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "LA",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/cncf/landscape",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/cncf/landscape"
+      }
+    },
+    {
+      "id": "design-monogrid-gainmap-js",
+      "title": "@monogrid/gainmap-js",
+      "category": "design",
+      "origin": "external",
+      "author": "monogrid",
+      "summary": "A Javascript (TypeScript) Port of Adobe Gainmap Technology for storing HDR Images using an SDR Image + a gain map.",
+      "description": "A Javascript (TypeScript) Port of Adobe Gainmap Technology for storing HDR Images using an SDR Image + a gain map. Proyecto de código abierto mantenido por monogrid bajo licencia MIT (7,180,985 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "hdr",
+        "gain map",
+        "gainmap",
+        "three",
+        "threejs"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@monogrid/gainmap-js",
+        "url": "https://www.npmjs.com/package/@monogrid/gainmap-js",
+        "editor": "monogrid",
+        "thanks": "Gracias a monogrid por publicar @monogrid/gainmap-js con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "GJ",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/monogrid/gainmap-js",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/monogrid/gainmap-js"
+      }
+    },
+    {
+      "id": "design-fortawesome-fontawesome-common-types",
+      "title": "@fortawesome/fontawesome-common-types",
+      "category": "design",
+      "origin": "external",
+      "author": "fortawesome-admin",
+      "summary": "The iconic font, CSS, and SVG framework.",
+      "description": "The iconic font, CSS, and SVG framework. Proyecto de código abierto mantenido por fortawesome-admin bajo licencia MIT (5,830,100 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "font",
+        "awesome",
+        "fontawesome",
+        "icon",
+        "svg",
+        "bootstrap"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@fortawesome/fontawesome-common-types",
+        "url": "https://www.npmjs.com/package/@fortawesome/fontawesome-common-types",
+        "editor": "fortawesome-admin",
+        "thanks": "Gracias a fortawesome-admin por publicar @fortawesome/fontawesome-common-types con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "FC",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/fortawesome/font-awesome",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/fortawesome/font-awesome"
+      }
+    },
+    {
+      "id": "code-number-flow",
+      "title": "number-flow",
+      "category": "code",
+      "origin": "external",
+      "author": "maxbarvian",
+      "summary": "A component to transition and format numbers.",
+      "description": "A component to transition and format numbers. Proyecto de código abierto mantenido por maxbarvian bajo licencia MIT (3,520,190 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "accessible",
+        "odometer",
+        "animation",
+        "number-format",
+        "number-animation",
+        "animated-number"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "number-flow",
+        "url": "https://www.npmjs.com/package/number-flow",
+        "editor": "maxbarvian",
+        "thanks": "Gracias a maxbarvian por publicar number-flow con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "NF",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/barvian/number-flow",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/barvian/number-flow"
+      }
+    },
+    {
+      "id": "design-svgpath",
+      "title": "svgpath",
+      "category": "design",
+      "origin": "external",
+      "author": "fontello",
+      "summary": "Low level toolkit for SVG paths transformations.",
+      "description": "Low level toolkit for SVG paths transformations. Proyecto de código abierto mantenido por fontello bajo licencia MIT (2,948,610 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "svg",
+        "path",
+        "transform",
+        "scale",
+        "translate",
+        "rotate"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "svgpath",
+        "url": "https://www.npmjs.com/package/svgpath",
+        "editor": "fontello",
+        "thanks": "Gracias a fontello por publicar svgpath con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "SV",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/fontello/svgpath",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/fontello/svgpath"
+      }
+    },
+    {
+      "id": "code-lottie-react-native",
+      "title": "lottie-react-native",
+      "category": "code",
+      "origin": "external",
+      "author": "lottie-react-native",
+      "summary": "React Native bindings for Lottie.",
+      "description": "React Native bindings for Lottie. Proyecto de código abierto mantenido por lottie-react-native bajo licencia Apache-2.0 (2,488,028 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "lottie",
+        "animation",
+        "react",
+        "react-native",
+        "keyframe"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "lottie-react-native",
+        "url": "https://www.npmjs.com/package/lottie-react-native",
+        "editor": "lottie-react-native",
+        "thanks": "Gracias a lottie-react-native por publicar lottie-react-native con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "LR",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/lottie-react-native/lottie-react-native",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/lottie-react-native/lottie-react-native"
+      }
+    },
+    {
+      "id": "design-image-blob-reduce",
+      "title": "image-blob-reduce",
+      "category": "design",
+      "origin": "external",
+      "author": "vitaly",
+      "summary": "High quality image resizing for blobs in browsers (`pica` wrapper with some sugar).",
+      "description": "High quality image resizing for blobs in browsers (`pica` wrapper with some sugar). Proyecto de código abierto mantenido por vitaly bajo licencia MIT (2,266,223 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "resize",
+        "scale",
+        "image",
+        "lanczos",
+        "canvas",
+        "blob"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "image-blob-reduce",
+        "url": "https://www.npmjs.com/package/image-blob-reduce",
+        "editor": "vitaly",
+        "thanks": "Gracias a vitaly por publicar image-blob-reduce con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "IB",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/nodeca/image-blob-reduce",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/nodeca/image-blob-reduce"
+      }
+    },
+    {
+      "id": "design-univerjs-engine-render",
+      "title": "@univerjs/engine-render",
+      "category": "design",
+      "origin": "external",
+      "author": "dream-num",
+      "summary": "Canvas rendering engine for Univer documents, sheets, and slides.",
+      "description": "Canvas rendering engine for Univer documents, sheets, and slides. Proyecto de código abierto mantenido por dream-num bajo licencia Apache-2.0 (899,542 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "univer",
+        "render-engine",
+        "canvas",
+        "layout",
+        "graphics"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@univerjs/engine-render",
+        "url": "https://www.npmjs.com/package/@univerjs/engine-render",
+        "editor": "dream-num",
+        "thanks": "Gracias a dream-num por publicar @univerjs/engine-render con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "ER",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/dream-num/univer",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/dream-num/univer"
+      }
+    },
+    {
+      "id": "code-tw-shimmer",
+      "title": "tw-shimmer",
+      "category": "code",
+      "origin": "external",
+      "author": "assistant-ui",
+      "summary": "Tailwind CSS v4 plugin for shimmer effects.",
+      "description": "Tailwind CSS v4 plugin for shimmer effects. Proyecto de código abierto mantenido por assistant-ui bajo licencia MIT (826,538 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "tailwindcss",
+        "tailwind",
+        "shimmer",
+        "skeleton",
+        "loading",
+        "animation"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "tw-shimmer",
+        "url": "https://www.npmjs.com/package/tw-shimmer",
+        "editor": "assistant-ui",
+        "thanks": "Gracias a assistant-ui por publicar tw-shimmer con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "TS",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/assistant-ui/assistant-ui",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/assistant-ui/assistant-ui"
+      }
+    },
+    {
+      "id": "design-emf-converter",
+      "title": "emf-converter",
+      "category": "design",
+      "origin": "external",
+      "author": "christophervr",
+      "summary": "Convert EMF/WMF metafile binaries to PNG, JPEG or WebP data URLs, SVG (markup, data URL, React/JSX) or PDF.",
+      "description": "Convert EMF/WMF metafile binaries to PNG, JPEG or WebP data URLs, SVG (markup, data URL, React/JSX) or PDF. Proyecto de código abierto mantenido por christophervr bajo licencia Apache-2.0 (614,976 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "canvas",
+        "cli",
+        "converter",
+        "emf",
+        "jpeg",
+        "jpg"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "emf-converter",
+        "url": "https://www.npmjs.com/package/emf-converter",
+        "editor": "christophervr",
+        "thanks": "Gracias a christophervr por publicar emf-converter con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "EC",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/christophervr/emf-converter",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/christophervr/emf-converter"
+      }
+    },
+    {
+      "id": "color-colorthief",
+      "title": "colorthief",
+      "category": "color",
+      "origin": "external",
+      "author": "lokesh.dhakar",
+      "summary": "Extract dominant colors and palettes from images — TypeScript, OKLCH, semantic swatches, live video extraction.",
+      "description": "Extract dominant colors and palettes from images — TypeScript, OKLCH, semantic swatches, live video extraction. Proyecto de código abierto mantenido por lokesh.dhakar bajo licencia MIT (524,950 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "color",
+        "palette",
+        "sampling",
+        "image",
+        "picture",
+        "photo"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "colorthief",
+        "url": "https://www.npmjs.com/package/colorthief",
+        "editor": "lokesh.dhakar",
+        "thanks": "Gracias a lokesh.dhakar por publicar colorthief con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "swatch",
+        "label": "CO",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2026-12-31",
+      "verified": "2026-12-31",
+      "repo": "https://github.com/lokesh/color-thief",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/lokesh/color-thief"
       }
     }
   ]

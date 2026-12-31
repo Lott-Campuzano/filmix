@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "target": 1000,
  "note": "Cola de descubrimiento diario gestionada por el pipeline autónomo de curación y seguridad de FLMX.",
  "pending": [
@@ -741,32 +741,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-monogrid-gainmap-js",
-   "source": "npm",
-   "title": "@monogrid/gainmap-js",
-   "url": "https://www.npmjs.com/package/@monogrid/gainmap-js",
-   "repo": "https://github.com/monogrid/gainmap-js",
-   "homepage": "https://github.com/MONOGRID/gainmap-js#readme",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "design",
-   "summary": "A Javascript (TypeScript) Port of Adobe Gainmap Technology for storing HDR Images using an SDR Image + a gain map",
-   "topics": [
-    "hdr",
-    "gain map",
-    "gainmap",
-    "three",
-    "threejs"
-   ],
-   "metrics": {
-    "weekly": 7180985,
-    "version": "3.7.5"
-   },
-   "pushedAt": "2026-12-09",
-   "score": 99.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-modern-screenshot",
    "source": "npm",
    "title": "modern-screenshot",
@@ -931,33 +905,6 @@
    },
    "pushedAt": "2013-09-27",
    "score": 99.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-fortawesome-fontawesome-common-types",
-   "source": "npm",
-   "title": "@fortawesome/fontawesome-common-types",
-   "url": "https://www.npmjs.com/package/@fortawesome/fontawesome-common-types",
-   "repo": "https://github.com/fortawesome/font-awesome",
-   "homepage": "https://fontawesome.com",
-   "author": "fortawesome-admin",
-   "license": "MIT",
-   "category": "design",
-   "summary": "The iconic font, CSS, and SVG framework",
-   "topics": [
-    "font",
-    "awesome",
-    "fontawesome",
-    "icon",
-    "svg",
-    "bootstrap"
-   ],
-   "metrics": {
-    "weekly": 5830100,
-    "version": "7.3.1"
-   },
-   "pushedAt": "2026-07-15",
-   "score": 99,
    "firstSeen": "2026-12-20"
   },
   {
@@ -1153,33 +1100,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-number-flow",
-   "source": "npm",
-   "title": "number-flow",
-   "url": "https://www.npmjs.com/package/number-flow",
-   "repo": "https://github.com/barvian/number-flow",
-   "homepage": "https://number-flow.barvian.me/vanilla",
-   "author": "maxbarvian",
-   "license": "MIT",
-   "category": "code",
-   "summary": "A component to transition and format numbers.",
-   "topics": [
-    "accessible",
-    "odometer",
-    "animation",
-    "number-format",
-    "number-animation",
-    "animated-number"
-   ],
-   "metrics": {
-    "weekly": 3520190,
-    "version": "0.6.2"
-   },
-   "pushedAt": "2026-07-18",
-   "score": 98.1,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-rc-drawer",
    "source": "npm",
    "title": "rc-drawer",
@@ -1238,34 +1158,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-svgpath",
-   "source": "npm",
-   "title": "svgpath",
-   "url": "https://www.npmjs.com/package/svgpath",
-   "repo": "https://github.com/fontello/svgpath",
-   "homepage": "https://github.com/fontello/svgpath#readme",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Low level toolkit for SVG paths transformations.",
-   "topics": [
-    "svg",
-    "path",
-    "transform",
-    "scale",
-    "translate",
-    "rotate",
-    "matrix"
-   ],
-   "metrics": {
-    "weekly": 2948610,
-    "version": "2.7.3"
-   },
-   "pushedAt": "2026-12-19",
-   "score": 97.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-popmotion",
    "source": "npm",
    "title": "popmotion",
@@ -1321,32 +1213,6 @@
    },
    "pushedAt": "2026-01-07",
    "score": 97.6,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-lottie-react-native",
-   "source": "npm",
-   "title": "lottie-react-native",
-   "url": "https://www.npmjs.com/package/lottie-react-native",
-   "repo": "https://github.com/lottie-react-native/lottie-react-native",
-   "homepage": "https://airbnb.io/lottie/#/react-native",
-   "author": "GitHub Actions",
-   "license": "Apache-2.0",
-   "category": "code",
-   "summary": "React Native bindings for Lottie",
-   "topics": [
-    "lottie",
-    "animation",
-    "react",
-    "react-native",
-    "keyframe"
-   ],
-   "metrics": {
-    "weekly": 2488028,
-    "version": "7.5.2"
-   },
-   "pushedAt": "2026-12-08",
-   "score": 97.4,
    "firstSeen": "2026-12-20"
   },
   {
@@ -1452,33 +1318,6 @@
     "version": "4.1.1"
    },
    "pushedAt": "2026-11-17",
-   "score": 97.2,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-image-blob-reduce",
-   "source": "npm",
-   "title": "image-blob-reduce",
-   "url": "https://www.npmjs.com/package/image-blob-reduce",
-   "repo": "https://github.com/nodeca/image-blob-reduce",
-   "homepage": "https://github.com/nodeca/image-blob-reduce#readme",
-   "author": "vitaly",
-   "license": "MIT",
-   "category": "design",
-   "summary": "High quality image resizing for blobs in browsers (`pica` wrapper with some sugar)",
-   "topics": [
-    "resize",
-    "scale",
-    "image",
-    "lanczos",
-    "canvas",
-    "blob"
-   ],
-   "metrics": {
-    "weekly": 2266223,
-    "version": "5.0.1"
-   },
-   "pushedAt": "2026-07-06",
    "score": 97.2,
    "firstSeen": "2026-12-20"
   },
@@ -3015,32 +2854,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "npm-univerjs-engine-render",
-   "source": "npm",
-   "title": "@univerjs/engine-render",
-   "url": "https://www.npmjs.com/package/@univerjs/engine-render",
-   "repo": "https://github.com/dream-num/univer",
-   "homepage": "https://univer.ai",
-   "author": "GitHub Actions",
-   "license": "Apache-2.0",
-   "category": "design",
-   "summary": "Canvas rendering engine for Univer documents, sheets, and slides.",
-   "topics": [
-    "univer",
-    "render-engine",
-    "canvas",
-    "layout",
-    "graphics"
-   ],
-   "metrics": {
-    "weekly": 899542,
-    "version": "1.6.3"
-   },
-   "pushedAt": "2026-12-05",
-   "score": 95.5,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-mapbox-mapbox-gl-draw",
    "source": "npm",
    "title": "@mapbox/mapbox-gl-draw",
@@ -3143,34 +2956,6 @@
     "version": "1.53.0"
    },
    "pushedAt": "2026-12-12",
-   "score": 95.4,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-tw-shimmer",
-   "source": "npm",
-   "title": "tw-shimmer",
-   "url": "https://www.npmjs.com/package/tw-shimmer",
-   "repo": "https://github.com/assistant-ui/assistant-ui",
-   "homepage": "https://www.assistant-ui.com/tw-shimmer",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "code",
-   "summary": "Tailwind CSS v4 plugin for shimmer effects",
-   "topics": [
-    "tailwindcss",
-    "tailwind",
-    "shimmer",
-    "skeleton",
-    "loading",
-    "animation",
-    "css"
-   ],
-   "metrics": {
-    "weekly": 826538,
-    "version": "0.4.15"
-   },
-   "pushedAt": "2026-12-10",
    "score": 95.4,
    "firstSeen": "2026-12-20"
   },
@@ -3597,35 +3382,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "npm-emf-converter",
-   "source": "npm",
-   "title": "emf-converter",
-   "url": "https://www.npmjs.com/package/emf-converter",
-   "repo": "https://github.com/christophervr/emf-converter",
-   "homepage": "https://github.com/ChristopherVR/emf-converter",
-   "author": "GitHub Actions",
-   "license": "Apache-2.0",
-   "category": "design",
-   "summary": "Convert EMF/WMF metafile binaries to PNG, JPEG or WebP data URLs, SVG (markup, data URL, React/JSX) or PDF",
-   "topics": [
-    "canvas",
-    "cli",
-    "converter",
-    "emf",
-    "jpeg",
-    "jpg",
-    "metafile",
-    "pdf"
-   ],
-   "metrics": {
-    "weekly": 614976,
-    "version": "5.0.18"
-   },
-   "pushedAt": "2026-12-17",
-   "score": 94.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "npm-sparkjsdev-spark",
    "source": "npm",
    "title": "@sparkjsdev/spark",
@@ -3898,35 +3654,6 @@
     "version": "4.6.0"
    },
    "pushedAt": "2026-11-13",
-   "score": 94.5,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "npm-colorthief",
-   "source": "npm",
-   "title": "colorthief",
-   "url": "https://www.npmjs.com/package/colorthief",
-   "repo": "https://github.com/lokesh/color-thief",
-   "homepage": "https://lokeshdhakar.com/projects/color-thief/",
-   "author": "lokesh.dhakar",
-   "license": "MIT",
-   "category": "color",
-   "summary": "Extract dominant colors and palettes from images — TypeScript, OKLCH, semantic swatches, live video extraction.",
-   "topics": [
-    "color",
-    "palette",
-    "sampling",
-    "image",
-    "picture",
-    "photo",
-    "canvas",
-    "oklch"
-   ],
-   "metrics": {
-    "weekly": 524950,
-    "version": "3.5.0"
-   },
-   "pushedAt": "2026-08-02",
    "score": 94.5,
    "firstSeen": "2026-12-20"
   },
@@ -6771,6 +6498,32 @@
    "pushedAt": "2026-12-18",
    "score": 91.6,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "npm-cosmos-gl-graph",
+   "source": "npm",
+   "title": "@cosmos.gl/graph",
+   "url": "https://www.npmjs.com/package/@cosmos.gl/graph",
+   "repo": "https://github.com/cosmosgl/graph",
+   "homepage": "https://cosmosgl.github.io/graph",
+   "author": "stukova",
+   "license": "MIT",
+   "category": "design",
+   "summary": "GPU-based force graph layout and rendering",
+   "topics": [
+    "graph",
+    "webgl",
+    "force",
+    "simulation",
+    "visualization"
+   ],
+   "metrics": {
+    "weekly": 108217,
+    "version": "3.6.2"
+   },
+   "pushedAt": "2026-12-18",
+   "score": 91.6,
+   "firstSeen": "2026-12-31"
   },
   {
    "id": "npm-emojic",
@@ -10574,6 +10327,259 @@
    "firstSeen": "2026-12-29"
   },
   {
+   "id": "npm-cortico-world-music",
+   "source": "npm",
+   "title": "cortico-world-music",
+   "url": "https://www.npmjs.com/package/cortico-world-music",
+   "repo": "https://github.com/sakayume02/cortico-world-music",
+   "homepage": "https://github.com/Sakayume02/cortico-world-music#readme",
+   "author": "sakayume_02",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "你的音乐搭子——在用户明确要求后，和桌宠一起听电脑上的音乐：系统环回采集、WASAPI 每进程峰值识别真正发声的应用、播放器曲目信息与完整歌词、云端沉浸式感受；开始会冒“我在听”并每分钟提示状态；换歌先完整总结上一首再报新歌，摇滚会傻乐跑跳、悲伤会安静发呆（只用现有动作）；会结合歌手风格/年代/出处场景理解歌曲，听歌时保持专注不打盹；支持自定义 OpenAI 兼容接口/模型和自己的 Key；没有音乐 30 秒自动停，可自定义每几分钟提醒已听时长；带一点大肥鱼的傻白甜。只支持 Windows。",
+   "topics": [
+    "cortico-world",
+    "cortico",
+    "coopanion",
+    "music",
+    "audio",
+    "listening",
+    "wasapi",
+    "loopback"
+   ],
+   "metrics": {
+    "weekly": 25263,
+    "version": "0.2.1"
+   },
+   "pushedAt": "2026-10-26",
+   "score": 88.9,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "npm-kugiri",
+   "source": "npm",
+   "title": "kugiri",
+   "url": "https://www.npmjs.com/package/kugiri",
+   "repo": "https://github.com/edoardolunardi/kugiri",
+   "homepage": "https://github.com/edoardolunardi/kugiri#readme",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "code",
+   "summary": "Splits text into lines, words and characters exactly where the browser already broke it.",
+   "topics": [
+    "text",
+    "split",
+    "lines",
+    "words",
+    "chars",
+    "graphemes",
+    "typography",
+    "animation"
+   ],
+   "metrics": {
+    "weekly": 25493,
+    "version": "0.5.3"
+   },
+   "pushedAt": "2026-09-16",
+   "score": 88.9,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "npm-reaviz",
+   "source": "npm",
+   "title": "reaviz",
+   "url": "https://www.npmjs.com/package/reaviz",
+   "repo": "https://github.com/reaviz/reaviz",
+   "homepage": "https://github.com/reaviz/reaviz#readme",
+   "author": "amcdnl",
+   "license": "Apache-2.0",
+   "category": "code",
+   "summary": "Data Visualization using React",
+   "topics": [
+    "react",
+    "reactjs",
+    "d3.js",
+    "d3",
+    "dataviz",
+    "charts",
+    "charting",
+    "svg"
+   ],
+   "metrics": {
+    "weekly": 23734,
+    "version": "16.2.2"
+   },
+   "pushedAt": "2026-08-10",
+   "score": 88.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-essentia-js",
+   "source": "npm",
+   "title": "essentia.js",
+   "url": "https://www.npmjs.com/package/essentia.js",
+   "repo": "https://github.com/mtg/essentia.js",
+   "homepage": "https://mtg.github.io/essentia.js/",
+   "author": "albincorreya",
+   "license": "AGPL-3.0",
+   "category": "audio",
+   "summary": "JavaScript library for music/audio analysis and processing, powered by Essentia WebAssembly",
+   "topics": [
+    "audio-signal-processing",
+    "music-information-retrieval",
+    "machine-learning",
+    "webaudio",
+    "music",
+    "webassembly",
+    "emscripten",
+    "essentia"
+   ],
+   "metrics": {
+    "weekly": 24631,
+    "version": "0.1.3"
+   },
+   "pushedAt": "2021-06-24",
+   "score": 88.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-spotify-web-api-node",
+   "source": "npm",
+   "title": "spotify-web-api-node",
+   "url": "https://www.npmjs.com/package/spotify-web-api-node",
+   "repo": "https://github.com/thelinmichael/spotify-web-api-node",
+   "homepage": "https://github.com/thelinmichael/spotify-web-api-node",
+   "author": "thelinmichael",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "A Node.js wrapper for Spotify's Web API",
+   "topics": [
+    "spotify",
+    "echonest",
+    "music",
+    "api",
+    "wrapper",
+    "client",
+    "web api"
+   ],
+   "metrics": {
+    "weekly": 24508,
+    "version": "5.0.2"
+   },
+   "pushedAt": "2021-01-24",
+   "score": 88.8,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "npm-normals",
+   "source": "npm",
+   "title": "normals",
+   "url": "https://www.npmjs.com/package/normals",
+   "repo": "https://github.com/mikolalysenko/normals",
+   "homepage": "https://github.com/mikolalysenko/normals#readme",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "textures",
+   "summary": "Estimates normals for meshes",
+   "topics": [
+    "normal",
+    "mesh",
+    "normals",
+    "estimate",
+    "3d",
+    "geometry"
+   ],
+   "metrics": {
+    "weekly": 24098,
+    "version": "1.1.0"
+   },
+   "pushedAt": "2016-05-20",
+   "score": 88.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-gl-fbo",
+   "source": "npm",
+   "title": "gl-fbo",
+   "url": "https://www.npmjs.com/package/gl-fbo",
+   "repo": "https://github.com/stackgl/gl-fbo",
+   "homepage": "https://github.com/stackgl/gl-fbo",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "textures",
+   "summary": "Frame buffer object wrapper for WebGL",
+   "topics": [
+    "fbo",
+    "frame",
+    "buffer",
+    "framebuffer",
+    "object",
+    "webgl",
+    "gl",
+    "offscreen"
+   ],
+   "metrics": {
+    "weekly": 23967,
+    "version": "2.0.5"
+   },
+   "pushedAt": "2015-06-10",
+   "score": 88.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-split-polygon",
+   "source": "npm",
+   "title": "split-polygon",
+   "url": "https://www.npmjs.com/package/split-polygon",
+   "repo": "https://github.com/mikolalysenko/split-polygon",
+   "homepage": "https://github.com/mikolalysenko/split-polygon",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Splits a convex polygon by a plane",
+   "topics": [
+    "split",
+    "polygon",
+    "clip",
+    "sutherland-hodgman",
+    "3d",
+    "2d",
+    "graphics"
+   ],
+   "metrics": {
+    "weekly": 23908,
+    "version": "1.0.0"
+   },
+   "pushedAt": "2014-06-19",
+   "score": 88.8,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-d3fc-d3fc-chart",
+   "source": "npm",
+   "title": "@d3fc/d3fc-chart",
+   "url": "https://www.npmjs.com/package/@d3fc/d3fc-chart",
+   "repo": "https://github.com/d3fc/d3fc",
+   "homepage": "https://github.com/d3fc/d3fc",
+   "author": "chrisprice",
+   "license": "MIT",
+   "category": "code",
+   "summary": "A simple Cartesian chart component that renders to canvas or SVG.",
+   "topics": [
+    "d3",
+    "d3fc",
+    "chart",
+    "cartesian"
+   ],
+   "metrics": {
+    "weekly": 22848,
+    "version": "5.1.9"
+   },
+   "pushedAt": "2024-07-30",
+   "score": 88.7,
+   "firstSeen": "2026-12-30"
+  },
+  {
    "id": "gh-tonsky-firacode",
    "source": "github",
    "title": "FiraCode",
@@ -10886,64 +10892,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-vert-sh-vert",
-   "source": "github",
-   "title": "VERT",
-   "url": "https://github.com/VERT-sh/VERT",
-   "repo": "https://github.com/VERT-sh/VERT",
-   "homepage": "https://vert.sh",
-   "author": "VERT-sh",
-   "license": "AGPL-3.0",
-   "category": "video",
-   "summary": "The next-generation file converter. Open source, fully local* and free forever.",
-   "topics": [
-    "conversion",
-    "ffmpeg",
-    "imagemagick",
-    "magick",
-    "pandoc",
-    "svelte",
-    "sveltekit",
-    "wasm"
-   ],
-   "metrics": {
-    "stars": 16448,
-    "forks": 876
-   },
-   "pushedAt": "2026-11-27",
-   "score": 79.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-cesiumgs-cesium",
-   "source": "github",
-   "title": "cesium",
-   "url": "https://github.com/CesiumGS/cesium",
-   "repo": "https://github.com/CesiumGS/cesium",
-   "homepage": "https://cesium.com/cesiumjs/",
-   "author": "CesiumGS",
-   "license": "Apache-2.0",
-   "category": "textures",
-   "summary": "An open-source JavaScript library for world-class 3D globes and maps :earth_americas:",
-   "topics": [
-    "3d",
-    "3d-globe",
-    "3d-tiles",
-    "cesium",
-    "czml",
-    "geospatial",
-    "gis",
-    "gltf"
-   ],
-   "metrics": {
-    "stars": 16094,
-    "forks": 3925
-   },
-   "pushedAt": "2026-12-18",
-   "score": 79.5,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-gpujs-gpu-js",
    "source": "github",
    "title": "gpu.js",
@@ -11000,90 +10948,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-oxnr-awesome-bigdata",
-   "source": "github",
-   "title": "awesome-bigdata",
-   "url": "https://github.com/oxnr/awesome-bigdata",
-   "repo": "https://github.com/oxnr/awesome-bigdata",
-   "homepage": "https://github.com/onurakpolat/awesome-bigdata",
-   "author": "oxnr",
-   "license": "MIT",
-   "category": "code",
-   "summary": "A curated list of awesome big data frameworks, ressources and other awesomeness.",
-   "topics": [
-    "awesome",
-    "awesome-list",
-    "bigdata",
-    "data",
-    "data-analytics",
-    "data-science",
-    "data-stream",
-    "data-visualization"
-   ],
-   "metrics": {
-    "stars": 14778,
-    "forks": 2595
-   },
-   "pushedAt": "2026-12-18",
-   "score": 79,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-microsoft-trellis",
-   "source": "github",
-   "title": "TRELLIS",
-   "url": "https://github.com/microsoft/TRELLIS",
-   "repo": "https://github.com/microsoft/TRELLIS",
-   "homepage": "https://trellis3d.github.io",
-   "author": "microsoft",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Official repo for paper \"Structured 3D Latents for Scalable and Versatile 3D Generation\" (CVPR'25 Spotlight).",
-   "topics": [
-    "3d",
-    "3d-aigc",
-    "3d-generation",
-    "image-to-3d",
-    "text-to-3d"
-   ],
-   "metrics": {
-    "stars": 14635,
-    "forks": 1467
-   },
-   "pushedAt": "2026-10-27",
-   "score": 79,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-tyrrrz-youtubedownloader",
-   "source": "github",
-   "title": "YoutubeDownloader",
-   "url": "https://github.com/Tyrrrz/YoutubeDownloader",
-   "repo": "https://github.com/Tyrrrz/YoutubeDownloader",
-   "homepage": "https://github.com/Tyrrrz/YoutubeDownloader/releases",
-   "author": "Tyrrrz",
-   "license": "MIT",
-   "category": "video",
-   "summary": "Downloads videos and playlists from YouTube",
-   "topics": [
-    "download",
-    "downloader",
-    "ffmpeg",
-    "mp3",
-    "mp4",
-    "playlist",
-    "reverse-engineering",
-    "video"
-   ],
-   "metrics": {
-    "stars": 16944,
-    "forks": 2127
-   },
-   "pushedAt": "2026-12-03",
-   "score": 78.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-mwaskom-seaborn",
    "source": "github",
    "title": "seaborn",
@@ -11131,35 +10995,6 @@
    "metrics": {
     "stars": 38446,
     "forks": 7749
-   },
-   "pushedAt": "2026-12-19",
-   "score": 78.5,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-plantuml-plantuml",
-   "source": "github",
-   "title": "plantuml",
-   "url": "https://github.com/plantuml/plantuml",
-   "repo": "https://github.com/plantuml/plantuml",
-   "homepage": "https://plantuml.com",
-   "author": "plantuml",
-   "license": "LGPL-3.0",
-   "category": "tools",
-   "summary": "Generate diagrams from textual description",
-   "topics": [
-    "diagram",
-    "diagram-as-code",
-    "diagrams",
-    "diagrams-as-code",
-    "java",
-    "plantuml",
-    "uml",
-    "uml-diagram"
-   ],
-   "metrics": {
-    "stars": 13485,
-    "forks": 1296
    },
    "pushedAt": "2026-12-19",
    "score": 78.5,
@@ -11249,35 +11084,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-vercel-satori",
-   "source": "github",
-   "title": "satori",
-   "url": "https://github.com/vercel/satori",
-   "repo": "https://github.com/vercel/satori",
-   "homepage": "https://og-playground.vercel.app",
-   "author": "vercel",
-   "license": "MPL-2.0",
-   "category": "design",
-   "summary": "Enlightened library to convert HTML and CSS to SVG",
-   "topics": [
-    "css",
-    "image",
-    "image-generation",
-    "image-generator",
-    "jsx",
-    "opengraph-images",
-    "satori",
-    "svg"
-   ],
-   "metrics": {
-    "stars": 14308,
-    "forks": 423
-   },
-   "pushedAt": "2026-12-18",
-   "score": 77.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-sfml-sfml",
    "source": "github",
    "title": "SFML",
@@ -11307,90 +11113,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-didi-logicflow",
-   "source": "github",
-   "title": "LogicFlow",
-   "url": "https://github.com/didi/LogicFlow",
-   "repo": "https://github.com/didi/LogicFlow",
-   "homepage": "https://logicflow.cn/",
-   "author": "didi",
-   "license": "Apache-2.0",
-   "category": "tools",
-   "summary": "A flow chart editing framework focus on business customization. 专注于业务自定义的流程图编辑框架，支持实现脑图、ER图、UML、工作流等各种图编辑场景。",
-   "topics": [
-    "bpmn",
-    "diagram",
-    "diagramming",
-    "didi",
-    "flow",
-    "flowchart",
-    "graph",
-    "javascript"
-   ],
-   "metrics": {
-    "stars": 11818,
-    "forks": 1387
-   },
-   "pushedAt": "2026-10-24",
-   "score": 77.8,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-deniscerri-ytdlnis",
-   "source": "github",
-   "title": "ytdlnis",
-   "url": "https://github.com/deniscerri/ytdlnis",
-   "repo": "https://github.com/deniscerri/ytdlnis",
-   "homepage": "https://ytdlnis.org",
-   "author": "deniscerri",
-   "license": "GPL-3.0",
-   "category": "audio",
-   "summary": "Full-featured audio/video downloader for Android using yt-dlp",
-   "topics": [
-    "android",
-    "audio",
-    "downloader",
-    "kotlin",
-    "material-design",
-    "mp3",
-    "video",
-    "youtube"
-   ],
-   "metrics": {
-    "stars": 11686,
-    "forks": 576
-   },
-   "pushedAt": "2026-12-15",
-   "score": 77.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-adobe-webplatform-snap-svg",
-   "source": "github",
-   "title": "Snap.svg",
-   "url": "https://github.com/adobe-webplatform/Snap.svg",
-   "repo": "https://github.com/adobe-webplatform/Snap.svg",
-   "homepage": "https://snapsvg.io",
-   "author": "adobe-webplatform",
-   "license": "Apache-2.0",
-   "category": "design",
-   "summary": "The JavaScript library for modern SVG graphics.",
-   "topics": [
-    "javascript",
-    "javascript-library",
-    "snap",
-    "svg",
-    "svg-animations"
-   ],
-   "metrics": {
-    "stars": 13999,
-    "forks": 1108
-   },
-   "pushedAt": "2026-10-22",
-   "score": 77.7,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-chartist-js-chartist",
    "source": "github",
    "title": "chartist",
@@ -11411,35 +11133,6 @@
    "metrics": {
     "stars": 13472,
     "forks": 2468
-   },
-   "pushedAt": "2026-12-19",
-   "score": 77.5,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-pymupdf-pymupdf",
-   "source": "github",
-   "title": "PyMuPDF",
-   "url": "https://github.com/pymupdf/PyMuPDF",
-   "repo": "https://github.com/pymupdf/PyMuPDF",
-   "homepage": "https://pymupdf.io/?utm_source=github&utm_medium=referral&utm_campaign=pymupdf_github&utm_content=about&utm_term=docs",
-   "author": "pymupdf",
-   "license": "AGPL-3.0",
-   "category": "fonts",
-   "summary": "Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. Since version 2.0, its ML-based layout analysis turns PDFs and Office files into high-quality Markdown for RAG and agents, running fast on CPU and grounding every res",
-   "topics": [
-    "data-science",
-    "epub",
-    "extract-data",
-    "font",
-    "grounding",
-    "mupdf",
-    "ocr",
-    "pdf"
-   ],
-   "metrics": {
-    "stars": 11355,
-    "forks": 874
    },
    "pushedAt": "2026-12-19",
    "score": 77.5,
@@ -11504,35 +11197,6 @@
    "firstSeen": "2026-12-20"
   },
   {
-   "id": "gh-crmne-spotifast",
-   "source": "github",
-   "title": "spotifast",
-   "url": "https://github.com/crmne/spotifast",
-   "repo": "https://github.com/crmne/spotifast",
-   "homepage": "https://spotifast.rocks/",
-   "author": "crmne",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
-   "topics": [
-    "audio",
-    "cross-platform",
-    "desktop-app",
-    "egui",
-    "gui",
-    "librespot",
-    "linux",
-    "macos"
-   ],
-   "metrics": {
-    "stars": 12301,
-    "forks": 804
-   },
-   "pushedAt": "2026-12-18",
-   "score": 77,
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "gh-viatsko-awesome-vscode",
    "source": "github",
    "title": "awesome-vscode",
@@ -11559,35 +11223,6 @@
    },
    "pushedAt": "2026-06-21",
    "score": 77,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-perspective-dev-perspective",
-   "source": "github",
-   "title": "perspective",
-   "url": "https://github.com/perspective-dev/perspective",
-   "repo": "https://github.com/perspective-dev/perspective",
-   "homepage": "https://perspective-dev.github.io/",
-   "author": "perspective-dev",
-   "license": "Apache-2.0",
-   "category": "code",
-   "summary": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
-   "topics": [
-    "analytics",
-    "apache-arrow",
-    "bi",
-    "business-intelligence",
-    "charts",
-    "dashboard",
-    "data-visualization",
-    "datagrid"
-   ],
-   "metrics": {
-    "stars": 12106,
-    "forks": 1403
-   },
-   "pushedAt": "2026-12-19",
-   "score": 76.9,
    "firstSeen": "2026-12-20"
   },
   {
@@ -11838,64 +11473,6 @@
    },
    "pushedAt": "2026-10-23",
    "score": 76,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-you-dont-need-you-dont-need-javascript",
-   "source": "github",
-   "title": "You-Dont-Need-JavaScript",
-   "url": "https://github.com/you-dont-need/You-Dont-Need-JavaScript",
-   "repo": "https://github.com/you-dont-need/You-Dont-Need-JavaScript",
-   "homepage": "",
-   "author": "you-dont-need",
-   "license": "GPL-3.0",
-   "category": "fonts",
-   "summary": "CSS is powerful, you can do a lot of things without JS.",
-   "topics": [
-    "accordion",
-    "burger-menu",
-    "carousel",
-    "counter",
-    "css",
-    "font",
-    "game",
-    "hacktoberfest"
-   ],
-   "metrics": {
-    "stars": 20583,
-    "forks": 1491
-   },
-   "pushedAt": "2026-12-02",
-   "score": 75.9,
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "gh-cncf-landscape",
-   "source": "github",
-   "title": "landscape",
-   "url": "https://github.com/cncf/landscape",
-   "repo": "https://github.com/cncf/landscape",
-   "homepage": "https://l.cncf.io",
-   "author": "cncf",
-   "license": "Apache-2.0",
-   "category": "design",
-   "summary": "🌄 The Cloud Native Interactive Landscape filters and sorts hundreds of projects and products, and shows details including GitHub stars, funding, first and last commits, contributor counts and headquarters location.",
-   "topics": [
-    "cloud-native",
-    "cncf",
-    "crunchbase",
-    "landscape",
-    "logo",
-    "serverless",
-    "svg",
-    "wasm"
-   ],
-   "metrics": {
-    "stars": 10051,
-    "forks": 2277
-   },
-   "pushedAt": "2026-12-18",
-   "score": 75.8,
    "firstSeen": "2026-12-20"
   },
   {
@@ -18432,6 +18009,35 @@
    "pushedAt": "2026-10-24",
    "score": 68.4,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "gh-subliminal-org-subliminal",
+   "source": "github",
+   "title": "subliminal",
+   "url": "https://github.com/subliminal-org/subliminal",
+   "repo": "https://github.com/subliminal-org/subliminal",
+   "homepage": "https://subliminal.readthedocs.io",
+   "author": "subliminal-org",
+   "license": "MIT",
+   "category": "video",
+   "summary": "Subtitles, faster than your thoughts",
+   "topics": [
+    "cli",
+    "movies",
+    "opensubtitles",
+    "python",
+    "subtitle-downloader",
+    "subtitles",
+    "tv-shows",
+    "video"
+   ],
+   "metrics": {
+    "stars": 2691,
+    "forks": 316
+   },
+   "pushedAt": "2026-12-30",
+   "score": 68.3,
+   "firstSeen": "2026-12-31"
   },
   {
    "id": "gh-marcomusy-vedo",
@@ -26010,6 +25616,413 @@
    "firstSeen": "2026-12-30"
   },
   {
+   "id": "gh-anyrtcio-community-anyrtc-rtmp-opensource",
+   "source": "github",
+   "title": "anyRTC-RTMP-OpenSource",
+   "url": "https://github.com/anyrtcIO-Community/anyRTC-RTMP-OpenSource",
+   "repo": "https://github.com/anyrtcIO-Community/anyRTC-RTMP-OpenSource",
+   "homepage": "https://www.anyrtc.io",
+   "author": "anyrtcIO-Community",
+   "license": "GPL-3.0",
+   "category": "video",
+   "summary": "RTMP 推流器，RTMP(HLS)秒开播放器，直播点播，跨平台（Win,IOS,Android）开源代码",
+   "topics": [
+    "android",
+    "ffmpeg",
+    "hls",
+    "ios",
+    "low-latency",
+    "rtmp",
+    "webrtc",
+    "windows"
+   ],
+   "metrics": {
+    "stars": 4911,
+    "forks": 1621
+   },
+   "pushedAt": "2025-04-22",
+   "score": 61.7,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-fluid-cad-fluidcad",
+   "source": "github",
+   "title": "FluidCAD",
+   "url": "https://github.com/Fluid-CAD/FluidCAD",
+   "repo": "https://github.com/Fluid-CAD/FluidCAD",
+   "homepage": "https://fluidcad.io",
+   "author": "Fluid-CAD",
+   "license": "MIT",
+   "category": "tools",
+   "summary": "FluidCAD is a parametric CAD modeling app that combines both mouse-driven and code driven approaches. Every sketch, extrude and fillet you make with the mouse is written as a line of JavaScript. Change the code and the part rebuilds; change the part and the code follows.",
+   "topics": [
+    "3d",
+    "3dprinting",
+    "cad",
+    "mechanical-engineering",
+    "parametric-modelling"
+   ],
+   "metrics": {
+    "stars": 833,
+    "forks": 49
+   },
+   "pushedAt": "2026-12-31",
+   "score": 61.6,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-microsoft-vscode-js-debug",
+   "source": "github",
+   "title": "vscode-js-debug",
+   "url": "https://github.com/microsoft/vscode-js-debug",
+   "repo": "https://github.com/microsoft/vscode-js-debug",
+   "homepage": "",
+   "author": "microsoft",
+   "license": "MIT",
+   "category": "extensions",
+   "summary": "A DAP-compatible JavaScript debugger. Used in VS Code, VS, + more",
+   "topics": [
+    "dap",
+    "debug",
+    "hacktoberfest",
+    "vscode",
+    "vscode-extension"
+   ],
+   "metrics": {
+    "stars": 2002,
+    "forks": 400
+   },
+   "pushedAt": "2026-12-31",
+   "score": 61.6,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-voxelize-voxelize",
+   "source": "github",
+   "title": "voxelize",
+   "url": "https://github.com/voxelize/voxelize",
+   "repo": "https://github.com/voxelize/voxelize",
+   "homepage": "https://shaoruu.io",
+   "author": "voxelize",
+   "license": "MIT",
+   "category": "design",
+   "summary": ":mushroom: Full stack voxel engine",
+   "topics": [
+    "minecraft-clone",
+    "multiplayer",
+    "procedural-generation",
+    "rust",
+    "threejs",
+    "voxel",
+    "voxel-engine",
+    "webgl"
+   ],
+   "metrics": {
+    "stars": 707,
+    "forks": 114
+   },
+   "pushedAt": "2026-12-31",
+   "score": 61.6,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-protectwise-troika",
+   "source": "github",
+   "title": "troika",
+   "url": "https://github.com/protectwise/troika",
+   "repo": "https://github.com/protectwise/troika",
+   "homepage": "",
+   "author": "protectwise",
+   "license": "MIT",
+   "category": "design",
+   "summary": "A JavaScript framework for interactive 3D and 2D visualizations",
+   "topics": [
+    "canvas",
+    "data-visualization",
+    "javascript",
+    "javascript-framework",
+    "threejs",
+    "webgl",
+    "webxr"
+   ],
+   "metrics": {
+    "stars": 2023,
+    "forks": 176
+   },
+   "pushedAt": "2026-11-28",
+   "score": 61.6,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-polygonjs-polygonjs",
+   "source": "github",
+   "title": "polygonjs",
+   "url": "https://github.com/polygonjs/polygonjs",
+   "repo": "https://github.com/polygonjs/polygonjs",
+   "homepage": "https://polygonjs.com",
+   "author": "polygonjs",
+   "license": "MIT",
+   "category": "code",
+   "summary": "node-based WebGL design tool",
+   "topics": [
+    "3d",
+    "3d-engine",
+    "animation",
+    "computer-graphics",
+    "creative-coding",
+    "geometry-processing",
+    "glsl",
+    "javascript"
+   ],
+   "metrics": {
+    "stars": 837,
+    "forks": 71
+   },
+   "pushedAt": "2026-08-08",
+   "score": 61.6,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-lxgw-lxgwwenkaigb",
+   "source": "github",
+   "title": "LxgwWenkaiGB",
+   "url": "https://github.com/lxgw/LxgwWenkaiGB",
+   "repo": "https://github.com/lxgw/LxgwWenkaiGB",
+   "homepage": "",
+   "author": "lxgw",
+   "license": "OFL-1.1",
+   "category": "fonts",
+   "summary": "An open-source Simplified Chinese font derived from Klee One.",
+   "topics": [
+    "chinese-simplified",
+    "cjk",
+    "font",
+    "typeface"
+   ],
+   "metrics": {
+    "stars": 1669,
+    "forks": 36
+   },
+   "pushedAt": "2026-12-27",
+   "score": 61.5,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-xr843-insect-world",
+   "source": "github",
+   "title": "insect-world",
+   "url": "https://github.com/xr843/insect-world",
+   "repo": "https://github.com/xr843/insect-world",
+   "homepage": "https://insect-world.pages.dev",
+   "author": "xr843",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Interactive 3D insect field guide: 63 species across 14 orders, every body procedurally generated in the browser with TypeScript + Three.js — no model or texture files in the repo. Eight species step through a full life cycle; the hoverers beat their wings.",
+   "topics": [
+    "3d",
+    "animation",
+    "education",
+    "entomology",
+    "field-guide",
+    "insects",
+    "life-cycle",
+    "metamorphosis"
+   ],
+   "metrics": {
+    "stars": 829,
+    "forks": 76
+   },
+   "pushedAt": "2026-10-17",
+   "score": 61.5,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-rianadon-cosmos-keyboards",
+   "source": "github",
+   "title": "Cosmos-Keyboards",
+   "url": "https://github.com/rianadon/Cosmos-Keyboards",
+   "repo": "https://github.com/rianadon/Cosmos-Keyboards",
+   "homepage": "https://ryanis.cool/cosmos",
+   "author": "rianadon",
+   "license": "AGPL-3.0",
+   "category": "tools",
+   "summary": "Taking Keyboards to the Final Frontier",
+   "topics": [
+    "cad",
+    "ergonomic-keyboard",
+    "mechanical-keyboard"
+   ],
+   "metrics": {
+    "stars": 693,
+    "forks": 92
+   },
+   "pushedAt": "2026-07-20",
+   "score": 61.5,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-lauridskern-open-runde",
+   "source": "github",
+   "title": "open-runde",
+   "url": "https://github.com/lauridskern/open-runde",
+   "repo": "https://github.com/lauridskern/open-runde",
+   "homepage": "",
+   "author": "lauridskern",
+   "license": "OFL-1.1",
+   "category": "fonts",
+   "summary": "A soft, rounded variant of Inter",
+   "topics": [
+    "design",
+    "font",
+    "typeface"
+   ],
+   "metrics": {
+    "stars": 1639,
+    "forks": 19
+   },
+   "pushedAt": "2026-12-19",
+   "score": 61.4,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-yeslogic-allsorts",
+   "source": "github",
+   "title": "allsorts",
+   "url": "https://github.com/yeslogic/allsorts",
+   "repo": "https://github.com/yeslogic/allsorts",
+   "homepage": "https://yeslogic.com/blog/allsorts-rust-font-shaping-engine/",
+   "author": "yeslogic",
+   "license": "Apache-2.0",
+   "category": "fonts",
+   "summary": "Font parser, shaping engine, and subsetter implemented in Rust",
+   "topics": [
+    "font",
+    "font-layout",
+    "font-shaping",
+    "font-subset",
+    "opentype",
+    "rust"
+   ],
+   "metrics": {
+    "stars": 805,
+    "forks": 30
+   },
+   "pushedAt": "2026-12-11",
+   "score": 61.4,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-rhoban-onshape-to-robot",
+   "source": "github",
+   "title": "onshape-to-robot",
+   "url": "https://github.com/Rhoban/onshape-to-robot",
+   "repo": "https://github.com/Rhoban/onshape-to-robot",
+   "homepage": "https://onshape-to-robot.readthedocs.io/",
+   "author": "Rhoban",
+   "license": "MIT",
+   "category": "tools",
+   "summary": "Converting Onshape assembly to robot definition (URDF, SDF, MuJoCo) through Onshape API",
+   "topics": [
+    "cad",
+    "mujoco",
+    "onshape",
+    "robotics",
+    "sdf",
+    "urdf"
+   ],
+   "metrics": {
+    "stars": 663,
+    "forks": 115
+   },
+   "pushedAt": "2026-12-29",
+   "score": 61.3,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-sfsafesymbols-sfsafesymbols",
+   "source": "github",
+   "title": "SFSafeSymbols",
+   "url": "https://github.com/SFSafeSymbols/SFSafeSymbols",
+   "repo": "https://github.com/SFSafeSymbols/SFSafeSymbols",
+   "homepage": "",
+   "author": "SFSafeSymbols",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Safely access Apple's SF Symbols using static typing",
+   "topics": [
+    "icons",
+    "ios",
+    "sfsymbols",
+    "swift",
+    "symbols"
+   ],
+   "metrics": {
+    "stars": 1898,
+    "forks": 78
+   },
+   "pushedAt": "2026-11-15",
+   "score": 61.3,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-sveinbjornt-hear",
+   "source": "github",
+   "title": "hear",
+   "url": "https://github.com/sveinbjornt/hear",
+   "repo": "https://github.com/sveinbjornt/hear",
+   "homepage": "https://sveinbjorn.org/hear",
+   "author": "sveinbjornt",
+   "license": "BSD-3-Clause",
+   "category": "video",
+   "summary": "Command line interface for the built-in speech recognition and transcription capabilities in macOS.",
+   "topics": [
+    "command-line",
+    "command-line-interface",
+    "command-line-tool",
+    "macos",
+    "macosx",
+    "osx",
+    "speech-recognition",
+    "subtitles"
+   ],
+   "metrics": {
+    "stars": 673,
+    "forks": 36
+   },
+   "pushedAt": "2026-08-30",
+   "score": 61.3,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "gh-bitpainter75-ferrumpix",
+   "source": "github",
+   "title": "FerrumPix",
+   "url": "https://github.com/Bitpainter75/FerrumPix",
+   "repo": "https://github.com/Bitpainter75/FerrumPix",
+   "homepage": "https://ferrumpix.app",
+   "author": "Bitpainter75",
+   "license": "GPL-3.0",
+   "category": "tools",
+   "summary": "FerrumPix is a desktop photo management and editing application for Linux, Windows and macOS.",
+   "topics": [
+    "appimage",
+    "avaloniaui",
+    "browser",
+    "docker",
+    "editor",
+    "gallery",
+    "image",
+    "immich"
+   ],
+   "metrics": {
+    "stars": 785,
+    "forks": 22
+   },
+   "pushedAt": "2026-12-31",
+   "score": 61.2,
+   "firstSeen": "2026-12-31"
+  },
+  {
    "id": "ovsx-dendron-dendron",
    "source": "openvsx",
    "title": "dendron",
@@ -26167,231 +26180,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "npm-cortico-world-music",
-   "source": "npm",
-   "title": "cortico-world-music",
-   "url": "https://www.npmjs.com/package/cortico-world-music",
-   "repo": "https://github.com/sakayume02/cortico-world-music",
-   "homepage": "https://github.com/Sakayume02/cortico-world-music#readme",
-   "author": "sakayume_02",
-   "license": "MIT",
-   "category": "audio",
-   "summary": "你的音乐搭子——在用户明确要求后，和桌宠一起听电脑上的音乐：系统环回采集、WASAPI 每进程峰值识别真正发声的应用、播放器曲目信息与完整歌词、云端沉浸式感受；开始会冒“我在听”并每分钟提示状态；换歌先完整总结上一首再报新歌，摇滚会傻乐跑跳、悲伤会安静发呆（只用现有动作）；会结合歌手风格/年代/出处场景理解歌曲，听歌时保持专注不打盹；支持自定义 OpenAI 兼容接口/模型和自己的 Key；没有音乐 30 秒自动停，可自定义每几分钟提醒已听时长；带一点大肥鱼的傻白甜。只支持 Windows。",
-   "topics": [
-    "cortico-world",
-    "cortico",
-    "coopanion",
-    "music",
-    "audio",
-    "listening",
-    "wasapi",
-    "loopback"
-   ],
-   "metrics": {
-    "weekly": 25263,
-    "version": "0.2.1"
-   },
-   "pushedAt": "2026-10-26",
-   "score": 88.9,
-   "firstSeen": "2026-12-29"
-  },
-  {
-   "id": "npm-kugiri",
-   "source": "npm",
-   "title": "kugiri",
-   "url": "https://www.npmjs.com/package/kugiri",
-   "repo": "https://github.com/edoardolunardi/kugiri",
-   "homepage": "https://github.com/edoardolunardi/kugiri#readme",
-   "author": "GitHub Actions",
-   "license": "MIT",
-   "category": "code",
-   "summary": "Splits text into lines, words and characters exactly where the browser already broke it.",
-   "topics": [
-    "text",
-    "split",
-    "lines",
-    "words",
-    "chars",
-    "graphemes",
-    "typography",
-    "animation"
-   ],
-   "metrics": {
-    "weekly": 25493,
-    "version": "0.5.3"
-   },
-   "pushedAt": "2026-09-16",
-   "score": 88.9,
-   "firstSeen": "2026-12-29"
-  },
-  {
-   "id": "npm-reaviz",
-   "source": "npm",
-   "title": "reaviz",
-   "url": "https://www.npmjs.com/package/reaviz",
-   "repo": "https://github.com/reaviz/reaviz",
-   "homepage": "https://github.com/reaviz/reaviz#readme",
-   "author": "amcdnl",
-   "license": "Apache-2.0",
-   "category": "code",
-   "summary": "Data Visualization using React",
-   "topics": [
-    "react",
-    "reactjs",
-    "d3.js",
-    "d3",
-    "dataviz",
-    "charts",
-    "charting",
-    "svg"
-   ],
-   "metrics": {
-    "weekly": 23734,
-    "version": "16.2.2"
-   },
-   "pushedAt": "2026-08-10",
-   "score": 88.8,
-   "firstSeen": "2026-12-30"
-  },
-  {
-   "id": "npm-essentia-js",
-   "source": "npm",
-   "title": "essentia.js",
-   "url": "https://www.npmjs.com/package/essentia.js",
-   "repo": "https://github.com/mtg/essentia.js",
-   "homepage": "https://mtg.github.io/essentia.js/",
-   "author": "albincorreya",
-   "license": "AGPL-3.0",
-   "category": "audio",
-   "summary": "JavaScript library for music/audio analysis and processing, powered by Essentia WebAssembly",
-   "topics": [
-    "audio-signal-processing",
-    "music-information-retrieval",
-    "machine-learning",
-    "webaudio",
-    "music",
-    "webassembly",
-    "emscripten",
-    "essentia"
-   ],
-   "metrics": {
-    "weekly": 24631,
-    "version": "0.1.3"
-   },
-   "pushedAt": "2021-06-24",
-   "score": 88.8,
-   "firstSeen": "2026-12-30"
-  },
-  {
-   "id": "npm-normals",
-   "source": "npm",
-   "title": "normals",
-   "url": "https://www.npmjs.com/package/normals",
-   "repo": "https://github.com/mikolalysenko/normals",
-   "homepage": "https://github.com/mikolalysenko/normals#readme",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "Estimates normals for meshes",
-   "topics": [
-    "normal",
-    "mesh",
-    "normals",
-    "estimate",
-    "3d",
-    "geometry"
-   ],
-   "metrics": {
-    "weekly": 24098,
-    "version": "1.1.0"
-   },
-   "pushedAt": "2016-05-20",
-   "score": 88.8,
-   "firstSeen": "2026-12-30"
-  },
-  {
-   "id": "npm-gl-fbo",
-   "source": "npm",
-   "title": "gl-fbo",
-   "url": "https://www.npmjs.com/package/gl-fbo",
-   "repo": "https://github.com/stackgl/gl-fbo",
-   "homepage": "https://github.com/stackgl/gl-fbo",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "textures",
-   "summary": "Frame buffer object wrapper for WebGL",
-   "topics": [
-    "fbo",
-    "frame",
-    "buffer",
-    "framebuffer",
-    "object",
-    "webgl",
-    "gl",
-    "offscreen"
-   ],
-   "metrics": {
-    "weekly": 23967,
-    "version": "2.0.5"
-   },
-   "pushedAt": "2015-06-10",
-   "score": 88.8,
-   "firstSeen": "2026-12-30"
-  },
-  {
-   "id": "npm-split-polygon",
-   "source": "npm",
-   "title": "split-polygon",
-   "url": "https://www.npmjs.com/package/split-polygon",
-   "repo": "https://github.com/mikolalysenko/split-polygon",
-   "homepage": "https://github.com/mikolalysenko/split-polygon",
-   "author": "mikolalysenko",
-   "license": "MIT",
-   "category": "design",
-   "summary": "Splits a convex polygon by a plane",
-   "topics": [
-    "split",
-    "polygon",
-    "clip",
-    "sutherland-hodgman",
-    "3d",
-    "2d",
-    "graphics"
-   ],
-   "metrics": {
-    "weekly": 23908,
-    "version": "1.0.0"
-   },
-   "pushedAt": "2014-06-19",
-   "score": 88.8,
-   "firstSeen": "2026-12-30"
-  },
-  {
-   "id": "npm-d3fc-d3fc-chart",
-   "source": "npm",
-   "title": "@d3fc/d3fc-chart",
-   "url": "https://www.npmjs.com/package/@d3fc/d3fc-chart",
-   "repo": "https://github.com/d3fc/d3fc",
-   "homepage": "https://github.com/d3fc/d3fc",
-   "author": "chrisprice",
-   "license": "MIT",
-   "category": "code",
-   "summary": "A simple Cartesian chart component that renders to canvas or SVG.",
-   "topics": [
-    "d3",
-    "d3fc",
-    "chart",
-    "cartesian"
-   ],
-   "metrics": {
-    "weekly": 22848,
-    "version": "5.1.9"
-   },
-   "pushedAt": "2024-07-30",
-   "score": 88.7,
-   "firstSeen": "2026-12-30"
-  },
-  {
    "id": "npm-react-three-flex",
    "source": "npm",
    "title": "@react-three/flex",
@@ -26498,6 +26286,223 @@
    "pushedAt": "2026-10-26",
    "score": 88.6,
    "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "npm-react-three-csg",
+   "source": "npm",
+   "title": "@react-three/csg",
+   "url": "https://www.npmjs.com/package/@react-three/csg",
+   "repo": "https://github.com/pmndrs/react-three-csg",
+   "homepage": "https://github.com/pmndrs/react-three-csg#readme",
+   "author": "isaacmason",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Constructive solid geometry for React",
+   "topics": [
+    "csg",
+    "threejs",
+    "3d"
+   ],
+   "metrics": {
+    "weekly": 21689,
+    "version": "4.0.0"
+   },
+   "pushedAt": "2025-03-02",
+   "score": 88.6,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "npm-chartjs-plugin-autocolors",
+   "source": "npm",
+   "title": "chartjs-plugin-autocolors",
+   "url": "https://www.npmjs.com/package/chartjs-plugin-autocolors",
+   "repo": "https://github.com/kurkle/chartjs-plugin-autocolors",
+   "homepage": "https://github.com/kurkle/chartjs-plugin-autocolors#readme",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "color",
+   "summary": "Automatic color generation for Chart.js",
+   "topics": [
+    "chart.js",
+    "plugin",
+    "color",
+    "palette",
+    "generator",
+    "auto"
+   ],
+   "metrics": {
+    "weekly": 20882,
+    "version": "0.5.2"
+   },
+   "pushedAt": "2026-11-19",
+   "score": 88.5,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "npm-antv-l7plot",
+   "source": "npm",
+   "title": "@antv/l7plot",
+   "url": "https://www.npmjs.com/package/@antv/l7plot",
+   "repo": "https://github.com/antvis/l7plot",
+   "homepage": "https://github.com/antvis/L7Plot#readme",
+   "author": "lvisei",
+   "license": "MIT",
+   "category": "code",
+   "summary": "Geospatial Visualization Chart Library",
+   "topics": [
+    "antv",
+    "chart",
+    "l7",
+    "plot"
+   ],
+   "metrics": {
+    "weekly": 20357,
+    "version": "0.5.11"
+   },
+   "pushedAt": "2024-07-15",
+   "score": 88.5,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "npm-extract-frustum-planes",
+   "source": "npm",
+   "title": "extract-frustum-planes",
+   "url": "https://www.npmjs.com/package/extract-frustum-planes",
+   "repo": "https://github.com/mikolalysenko/extract-frustum-planes",
+   "homepage": "https://github.com/mikolalysenko/extract-frustum-planes",
+   "author": "mikolalysenko",
+   "license": "MIT",
+   "category": "design",
+   "summary": "Extracts the planes for a WebGL viewing frustum",
+   "topics": [
+    "view",
+    "frustum",
+    "plane",
+    "extract",
+    "webgl",
+    "3d"
+   ],
+   "metrics": {
+    "weekly": 21029,
+    "version": "1.0.0"
+   },
+   "pushedAt": "2014-06-19",
+   "score": 88.5,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "npm-tonaljs-time",
+   "source": "npm",
+   "title": "@tonaljs/time",
+   "url": "https://www.npmjs.com/package/@tonaljs/time",
+   "repo": "",
+   "homepage": "",
+   "author": "danigb",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "Musical time as exact fractions of quarter notes: positions, durations, meters and bar:beat",
+   "topics": [
+    "time",
+    "meter",
+    "rhythm",
+    "fraction",
+    "music",
+    "theory"
+   ],
+   "metrics": {
+    "weekly": 20143,
+    "version": "1.1.1"
+   },
+   "pushedAt": "2026-12-29",
+   "score": 88.4,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "npm-uisfx",
+   "source": "npm",
+   "title": "uisfx",
+   "url": "https://www.npmjs.com/package/uisfx",
+   "repo": "https://github.com/romainsimon/uisfx",
+   "homepage": "https://uisfx.com",
+   "author": "GitHub Actions",
+   "license": "MIT",
+   "category": "audio",
+   "summary": "Open-source semantic UI sound effects for web, mobile, SaaS, and games.",
+   "topics": [
+    "sound-effects",
+    "interface-sound-effects",
+    "ui-sound-design",
+    "ui-sounds",
+    "ui-sfx",
+    "ux-sound-design",
+    "web-audio",
+    "earcons"
+   ],
+   "metrics": {
+    "weekly": 19864,
+    "version": "0.4.0"
+   },
+   "pushedAt": "2026-07-14",
+   "score": 88.4,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "npm-jquery-mapael",
+   "source": "npm",
+   "title": "jquery-mapael",
+   "url": "https://www.npmjs.com/package/jquery-mapael",
+   "repo": "https://github.com/neveldo/jquery-mapael",
+   "homepage": "https://www.vincentbroute.fr/mapael/",
+   "author": "neveldo",
+   "license": "MIT",
+   "category": "design",
+   "summary": "jQuery Mapael is a jQuery plugin based on raphael.js that allows you to display dynamic vector maps.",
+   "topics": [
+    "jquery",
+    "map",
+    "vector",
+    "svg",
+    "dataviz",
+    "dynamic",
+    "jquery-plugin",
+    "browser"
+   ],
+   "metrics": {
+    "weekly": 19599,
+    "version": "2.2.0"
+   },
+   "pushedAt": "2018-03-08",
+   "score": 88.4,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "npm-three-orbit-controls",
+   "source": "npm",
+   "title": "three-orbit-controls",
+   "url": "https://www.npmjs.com/package/three-orbit-controls",
+   "repo": "https://github.com/mattdesl/three-orbit-controls",
+   "homepage": "https://github.com/mattdesl/three-orbit-controls",
+   "author": "mattdesl",
+   "license": "MIT",
+   "category": "design",
+   "summary": "orbit controls for ThreeJS",
+   "topics": [
+    "orbit",
+    "controls",
+    "threejs",
+    "three",
+    "js",
+    "orbiter",
+    "camera",
+    "controller"
+   ],
+   "metrics": {
+    "weekly": 19407,
+    "version": "82.1.0"
+   },
+   "pushedAt": "2016-11-25",
+   "score": 88.4,
+   "firstSeen": "2026-12-31"
   }
  ]
 }
