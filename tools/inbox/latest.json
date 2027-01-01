@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T12:31:11.555Z",
-  "runId": "2026-12-31",
+  "generatedAt": "2027-01-01T12:58:38.185Z",
+  "runId": "2027-01-01",
   "target": 1000,
-  "durationMs": 170698,
+  "durationMs": 171961,
   "catalog": {
-    "assets": 1125,
-    "version": "2026.12.31"
+    "assets": 1150,
+    "version": "2027.01.01"
   },
   "queue": {
     "total": 968,
@@ -16,28 +16,28 @@
       "openvsx": 84
     },
     "byCategory": {
-      "design": 307,
-      "audio": 147,
-      "code": 127,
+      "design": 302,
+      "audio": 150,
+      "code": 126,
       "extensions": 109,
-      "fonts": 94,
-      "video": 74,
-      "tools": 58,
-      "color": 28,
+      "fonts": 90,
+      "video": 79,
+      "tools": 59,
+      "color": 29,
       "textures": 24
     },
     "byLicense": {
-      "MIT": 665,
-      "Apache-2.0": 104,
-      "GPL-3.0": 56,
-      "AGPL-3.0": 27,
-      "OFL-1.1": 20,
-      "BSD-3-Clause": 18,
+      "MIT": 662,
+      "Apache-2.0": 106,
+      "GPL-3.0": 55,
+      "AGPL-3.0": 29,
+      "OFL-1.1": 19,
+      "BSD-3-Clause": 16,
       "ISC": 13,
-      "CC0-1.0": 12,
+      "CC0-1.0": 13,
+      "BSD-2-Clause": 10,
       "LGPL-2.1": 10,
-      "BSD-2-Clause": 9,
-      "GPL-2.0": 9,
+      "GPL-2.0": 10,
       "LGPL-3.0": 6,
       "MPL-2.0": 5,
       "Zlib": 4,
@@ -54,7 +54,6 @@
       "npm-property-information",
       "npm-svg-pathdata",
       "npm-stackblur-canvas",
-      "npm-fontkitten",
       "npm-fontace",
       "npm-react-smooth",
       "npm-retext-smartypants",
@@ -72,19 +71,20 @@
       "npm-abs-svg-path",
       "npm-canvas-confetti",
       "npm-postcss-font-variant",
-      "npm-country-flag-icons"
+      "npm-country-flag-icons",
+      "npm-react-spring-core"
     ]
   },
   "run": {
-    "discovered": 1181,
-    "added": 1181,
-    "kept": 967,
-    "addedInQueue": 33,
-    "dropped": 1148,
+    "discovered": 1153,
+    "added": 1153,
+    "kept": 968,
+    "addedInQueue": 32,
+    "dropped": 1121,
     "pruned": 0,
     "bySource": {
-      "github": 578,
-      "npm": 599,
+      "github": 559,
+      "npm": 590,
       "openvsx": 4
     },
     "queries": {
@@ -92,11 +92,11 @@
       "npm": 23,
       "openvsx": 20
     },
-    "requests": 293,
+    "requests": 294,
     "errors": []
   },
   "curation": {
-    "lastRunAt": "2026-12-31T12:34:02.340Z",
+    "lastRunAt": "2027-01-01T13:01:30.245Z",
     "promoted": 25,
     "quarantined": 7,
     "metricsFile": "tools/inbox/curation-metrics.json"
