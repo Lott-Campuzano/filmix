@@ -1,46 +1,46 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T12:58:38.185Z",
-  "runId": "2027-01-01",
+  "generatedAt": "2027-01-02T11:38:14.246Z",
+  "runId": "2027-01-02",
   "target": 1000,
-  "durationMs": 171961,
+  "durationMs": 172849,
   "catalog": {
-    "assets": 1150,
-    "version": "2027.01.01"
+    "assets": 1175,
+    "version": "2027.01.02"
   },
   "queue": {
     "total": 968,
     "bySource": {
       "github": 484,
-      "npm": 400,
-      "openvsx": 84
+      "npm": 406,
+      "openvsx": 78
     },
     "byCategory": {
-      "design": 302,
-      "audio": 150,
-      "code": 126,
-      "extensions": 109,
+      "design": 304,
+      "audio": 149,
+      "code": 130,
+      "extensions": 102,
       "fonts": 90,
-      "video": 79,
-      "tools": 59,
-      "color": 29,
-      "textures": 24
+      "video": 78,
+      "tools": 60,
+      "color": 30,
+      "textures": 25
     },
     "byLicense": {
-      "MIT": 662,
+      "MIT": 664,
       "Apache-2.0": 106,
-      "GPL-3.0": 55,
-      "AGPL-3.0": 29,
+      "GPL-3.0": 54,
+      "AGPL-3.0": 28,
       "OFL-1.1": 19,
       "BSD-3-Clause": 16,
       "ISC": 13,
       "CC0-1.0": 13,
-      "BSD-2-Clause": 10,
       "LGPL-2.1": 10,
-      "GPL-2.0": 10,
-      "LGPL-3.0": 6,
+      "BSD-2-Clause": 9,
+      "GPL-2.0": 9,
+      "LGPL-3.0": 7,
       "MPL-2.0": 5,
-      "Zlib": 4,
+      "Zlib": 5,
       "Unlicense": 3,
       "CC-BY-4.0": 2,
       "CC-BY-SA-4.0": 2,
@@ -76,15 +76,15 @@
     ]
   },
   "run": {
-    "discovered": 1153,
-    "added": 1153,
+    "discovered": 1132,
+    "added": 1132,
     "kept": 968,
     "addedInQueue": 32,
-    "dropped": 1121,
+    "dropped": 1100,
     "pruned": 0,
     "bySource": {
-      "github": 559,
-      "npm": 590,
+      "github": 544,
+      "npm": 584,
       "openvsx": 4
     },
     "queries": {
@@ -96,7 +96,7 @@
     "errors": []
   },
   "curation": {
-    "lastRunAt": "2027-01-01T13:01:30.245Z",
+    "lastRunAt": "2027-01-02T11:41:07.207Z",
     "promoted": 25,
     "quarantined": 7,
     "metricsFile": "tools/inbox/curation-metrics.json"

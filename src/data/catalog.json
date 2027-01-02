@@ -1,6 +1,6 @@
 {
-  "version": "2027.01.01",
-  "updated": "2027-01-01",
+  "version": "2027.01.02",
+  "updated": "2027-01-02",
   "categories": [
     {
       "id": "fonts",
@@ -59226,6 +59226,1368 @@
       "repo": "https://github.com/abhinandan-kushwaha/react-native-gifted-charts",
       "media": {
         "poster": "https://opengraph.githubassets.com/1/abhinandan-kushwaha/react-native-gifted-charts"
+      }
+    },
+    {
+      "id": "design-orillusion",
+      "title": "orillusion",
+      "category": "design",
+      "origin": "external",
+      "author": "Orillusion",
+      "summary": "Orillusion is a pure Web3D rendering engine which is fully developed based on the WebGPU standard.",
+      "description": "Orillusion is a pure Web3D rendering engine which is fully developed based on the WebGPU standard. Proyecto de código abierto mantenido por Orillusion bajo licencia MIT (5,233 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "3d",
+        "graphics",
+        "html5",
+        "javascript",
+        "orillusion",
+        "typescript"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "orillusion",
+        "url": "https://github.com/Orillusion/orillusion",
+        "editor": "Orillusion",
+        "thanks": "Gracias a Orillusion por publicar orillusion con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "OR",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/Orillusion/orillusion",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/Orillusion/orillusion"
+      }
+    },
+    {
+      "id": "video-compresso",
+      "title": "compressO",
+      "category": "video",
+      "origin": "external",
+      "author": "codeforreal1",
+      "summary": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux.",
+      "description": "Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. Proyecto de código abierto mantenido por codeforreal1 bajo licencia AGPL-3.0 (5,116 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "ffmpeg",
+        "image-processing",
+        "rust",
+        "tauri",
+        "typescript",
+        "v"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "AGPL-3.0",
+      "licenseNote": "GNU AGPL 3.0: copyleft fuerte también en uso como servicio en red.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "compressO",
+        "url": "https://github.com/codeforreal1/compressO",
+        "editor": "codeforreal1",
+        "thanks": "Gracias a codeforreal1 por publicar compressO con una licencia abierta (AGPL-3.0)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "CO",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/codeforreal1/compressO",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/codeforreal1/compressO"
+      }
+    },
+    {
+      "id": "tools-antemeridiem",
+      "title": "antemeridiem",
+      "category": "tools",
+      "origin": "external",
+      "author": "mark-when",
+      "summary": "Ante Meridiem - markwhen and markdown editor.",
+      "description": "Ante Meridiem - markwhen and markdown editor. Proyecto de código abierto mantenido por mark-when bajo licencia MIT (4,887 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "calendar",
+        "editor",
+        "events",
+        "gantt",
+        "gantt-chart",
+        "gantt-diagram"
+      ],
+      "formats": [
+        "Standalone",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Escritorio",
+        "Flujo creativo"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "antemeridiem",
+        "url": "https://github.com/mark-when/antemeridiem",
+        "editor": "mark-when",
+        "thanks": "Gracias a mark-when por publicar antemeridiem con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "AN",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/mark-when/antemeridiem",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/mark-when/antemeridiem"
+      }
+    },
+    {
+      "id": "audio-picard",
+      "title": "picard",
+      "category": "audio",
+      "origin": "external",
+      "author": "metabrainz",
+      "summary": "Picard is a cross-platform music tagger powered by the MusicBrainz database.",
+      "description": "Picard is a cross-platform music tagger powered by the MusicBrainz database. Proyecto de código abierto mantenido por metabrainz bajo licencia GPL-2.0 (5,454 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "acoustid",
+        "audio",
+        "id3",
+        "music",
+        "music-tagger",
+        "musicbrainz"
+      ],
+      "formats": [
+        "Código fuente",
+        "Audio"
+      ],
+      "license": "GPL-2.0",
+      "licenseNote": "GNU GPL 2.0: software libre con copyleft fuerte.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Audio digital",
+        "Producción sonora"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "picard",
+        "url": "https://github.com/metabrainz/picard",
+        "editor": "metabrainz",
+        "thanks": "Gracias a metabrainz por publicar picard con una licencia abierta (GPL-2.0)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "PI",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/metabrainz/picard",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/metabrainz/picard"
+      }
+    },
+    {
+      "id": "design-pts",
+      "title": "pts",
+      "category": "design",
+      "origin": "external",
+      "author": "williamngan",
+      "summary": "A library for visualization and creative-coding.",
+      "description": "A library for visualization and creative-coding. Proyecto de código abierto mantenido por williamngan bajo licencia Apache-2.0 (5,387 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "art",
+        "canvas",
+        "creative-coding",
+        "design",
+        "generative",
+        "generative-art"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "pts",
+        "url": "https://github.com/williamngan/pts",
+        "editor": "williamngan",
+        "thanks": "Gracias a williamngan por publicar pts con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "PT",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/williamngan/pts",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/williamngan/pts"
+      }
+    },
+    {
+      "id": "design-shaders",
+      "title": "shaders",
+      "category": "design",
+      "origin": "external",
+      "author": "paper-design",
+      "summary": "Zero-dependency canvas shaders that can be installed from npm or designed in Paper.",
+      "description": "Zero-dependency canvas shaders that can be installed from npm or designed in Paper. Proyecto de código abierto mantenido por paper-design bajo licencia Apache-2.0 (4,237 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "react",
+        "shaders",
+        "webgl"
+      ],
+      "formats": [
+        "SVG",
+        "Código fuente"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Diseño gráfico",
+        "Interfaces"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "shaders",
+        "url": "https://github.com/paper-design/shaders",
+        "editor": "paper-design",
+        "thanks": "Gracias a paper-design por publicar shaders con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "SH",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/paper-design/shaders",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/paper-design/shaders"
+      }
+    },
+    {
+      "id": "font-opentype-js",
+      "title": "opentype.js",
+      "category": "fonts",
+      "origin": "external",
+      "author": "opentypejs",
+      "summary": "Read and write OpenType fonts using JavaScript.",
+      "description": "Read and write OpenType fonts using JavaScript. Proyecto de código abierto mantenido por opentypejs bajo licencia MIT (5,067 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "font",
+        "glyphs",
+        "javascript",
+        "kerning",
+        "nodejs",
+        "opentype"
+      ],
+      "formats": [
+        "OTF",
+        "TTF",
+        "WOFF2"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "CSS",
+        "Escritorio",
+        "Web"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "opentype.js",
+        "url": "https://github.com/opentypejs/opentype.js",
+        "editor": "opentypejs",
+        "thanks": "Gracias a opentypejs por publicar opentype.js con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "type",
+        "label": "Aa",
+        "family": "sans",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/opentypejs/opentype.js",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/opentypejs/opentype.js"
+      }
+    },
+    {
+      "id": "code-pannellum",
+      "title": "pannellum",
+      "category": "code",
+      "origin": "external",
+      "author": "mpetroff",
+      "summary": "Pannellum is a lightweight, free, and open source panorama viewer for the web.",
+      "description": "Pannellum is a lightweight, free, and open source panorama viewer for the web. Proyecto de código abierto mantenido por mpetroff bajo licencia MIT (4,948 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "javascript",
+        "library",
+        "panorama",
+        "webgl"
+      ],
+      "formats": [
+        "Código fuente",
+        "Web"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "pannellum",
+        "url": "https://github.com/mpetroff/pannellum",
+        "editor": "mpetroff",
+        "thanks": "Gracias a mpetroff por publicar pannellum con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "PA",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/mpetroff/pannellum",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/mpetroff/pannellum"
+      }
+    },
+    {
+      "id": "ext-code-settings-sync",
+      "title": "code-settings-sync",
+      "category": "extensions",
+      "origin": "external",
+      "author": "shanalikhan",
+      "summary": "🌴💪 Synchronize your Visual Studio Code Settings Across Multiple Machines using GitHub GIST 💪🌴.",
+      "description": "🌴💪 Synchronize your Visual Studio Code Settings Across Multiple Machines using GitHub GIST 💪🌴. Proyecto de código abierto mantenido por shanalikhan bajo licencia MIT (4,093 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "gist",
+        "github-gist",
+        "settings-sync",
+        "sync",
+        "visual-studio-code",
+        "vscode-extension"
+      ],
+      "formats": [
+        "VSIX",
+        "Open VSX"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "VS Code",
+        "VSCodium"
+      ],
+      "compatibility": [
+        "Editor de código",
+        "Open VSX"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "code-settings-sync",
+        "url": "https://github.com/shanalikhan/code-settings-sync",
+        "editor": "shanalikhan",
+        "thanks": "Gracias a shanalikhan por publicar code-settings-sync con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "icons",
+        "label": "CS",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/shanalikhan/code-settings-sync",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/shanalikhan/code-settings-sync"
+      }
+    },
+    {
+      "id": "video-awesome-image-video-prompts",
+      "title": "awesome-image-video-prompts",
+      "category": "video",
+      "origin": "external",
+      "author": "ai-boost",
+      "summary": "Copy-ready prompts for the leading AI video and image models, each with its real output and source. Plus agent recipes for editing video.",
+      "description": "Copy-ready prompts for the leading AI video and image models, each with its real output and source. Plus agent recipes for editing video. Proyecto de código abierto mantenido por ai-boost bajo licencia GPL-3.0 (3,726 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "agents",
+        "ai-video",
+        "ai-video-editing",
+        "awesome",
+        "awesome-list",
+        "ffmpeg"
+      ],
+      "formats": [
+        "Código fuente",
+        "Video"
+      ],
+      "license": "GPL-3.0",
+      "licenseNote": "GNU GPL 3.0: software libre con copyleft fuerte.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Postproducción",
+        "Flujo audiovisual"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "awesome-image-video-prompts",
+        "url": "https://github.com/ai-boost/awesome-image-video-prompts",
+        "editor": "ai-boost",
+        "thanks": "Gracias a ai-boost por publicar awesome-image-video-prompts con una licencia abierta (GPL-3.0)."
+      },
+      "preview": {
+        "kind": "frames",
+        "label": "AI",
+        "palette": [
+          "#17121a",
+          "#f4eff5",
+          "#7c5a86"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/ai-boost/awesome-image-video-prompts",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/ai-boost/awesome-image-video-prompts"
+      }
+    },
+    {
+      "id": "audio-finetune",
+      "title": "FineTune",
+      "category": "audio",
+      "origin": "external",
+      "author": "ronitsingh10",
+      "summary": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.",
+      "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource. Proyecto de código abierto mantenido por ronitsingh10 bajo licencia GPL-3.0 (10,534 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "audio",
+        "audio-control",
+        "audio-utility",
+        "autoeq",
+        "equalizer",
+        "macos"
+      ],
+      "formats": [
+        "Código fuente",
+        "Audio"
+      ],
+      "license": "GPL-3.0",
+      "licenseNote": "GNU GPL 3.0: software libre con copyleft fuerte.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Audio digital",
+        "Producción sonora"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "FineTune",
+        "url": "https://github.com/ronitsingh10/FineTune",
+        "editor": "ronitsingh10",
+        "thanks": "Gracias a ronitsingh10 por publicar FineTune con una licencia abierta (GPL-3.0)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "FI",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/ronitsingh10/FineTune",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/ronitsingh10/FineTune"
+      }
+    },
+    {
+      "id": "code-rio",
+      "title": "rio",
+      "category": "code",
+      "origin": "external",
+      "author": "rio-labs",
+      "summary": "WebApps in pure Python. No JavaScript, HTML and CSS needed.",
+      "description": "WebApps in pure Python. No JavaScript, HTML and CSS needed. Proyecto de código abierto mantenido por rio-labs bajo licencia Apache-2.0 (3,653 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "app",
+        "crud-application",
+        "data-analysis",
+        "data-science",
+        "data-visualization",
+        "developer-tools"
+      ],
+      "formats": [
+        "Código fuente",
+        "Web"
+      ],
+      "license": "Apache-2.0",
+      "licenseNote": "Apache 2.0: uso comercial y modificación con avisos de licencia y patentes.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "rio",
+        "url": "https://github.com/rio-labs/rio",
+        "editor": "rio-labs",
+        "thanks": "Gracias a rio-labs por publicar rio con una licencia abierta (Apache-2.0)."
+      },
+      "preview": {
+        "kind": "code",
+        "label": "RI",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/rio-labs/rio",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/rio-labs/rio"
+      }
+    },
+    {
+      "id": "tools-quiver",
+      "title": "quiver",
+      "category": "tools",
+      "origin": "external",
+      "author": "varkor",
+      "summary": "A modern commutative diagram editor for the web.",
+      "description": "A modern commutative diagram editor for the web. Proyecto de código abierto mantenido por varkor bajo licencia MIT (3,648 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "category-theory",
+        "commutative",
+        "commutative-diagrams",
+        "diagram",
+        "editor",
+        "fletcher"
+      ],
+      "formats": [
+        "Standalone",
+        "Código fuente"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Escritorio",
+        "Flujo creativo"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "quiver",
+        "url": "https://github.com/varkor/quiver",
+        "editor": "varkor",
+        "thanks": "Gracias a varkor por publicar quiver con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "QU",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/varkor/quiver",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/varkor/quiver"
+      }
+    },
+    {
+      "id": "audio-soundswitch",
+      "title": "SoundSwitch",
+      "category": "audio",
+      "origin": "external",
+      "author": "Belphemur",
+      "summary": "C# application to switch default playing device. Download: https://soundswitch.aaflalo.me/.",
+      "description": "C# application to switch default playing device. Download: https://soundswitch.aaflalo.me/. Proyecto de código abierto mantenido por Belphemur bajo licencia GPL-3.0 (3,602 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "audio",
+        "notifications",
+        "playback-devices",
+        "sound",
+        "switch",
+        "windows"
+      ],
+      "formats": [
+        "Código fuente",
+        "Audio"
+      ],
+      "license": "GPL-3.0",
+      "licenseNote": "GNU GPL 3.0: software libre con copyleft fuerte.",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "Audio digital",
+        "Producción sonora"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "SoundSwitch",
+        "url": "https://github.com/Belphemur/SoundSwitch",
+        "editor": "Belphemur",
+        "thanks": "Gracias a Belphemur por publicar SoundSwitch con una licencia abierta (GPL-3.0)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "SO",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/Belphemur/SoundSwitch",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/Belphemur/SoundSwitch"
+      }
+    },
+    {
+      "id": "font-vazirmatn",
+      "title": "vazirmatn",
+      "category": "fonts",
+      "origin": "external",
+      "author": "rastikerdar",
+      "summary": "Vazirmatn is a Persian/Arabic font. وزیرمتن یک فونت فارسی/عربی است.",
+      "description": "Vazirmatn is a Persian/Arabic font. وزیرمتن یک فونت فارسی/عربی است. Proyecto de código abierto mantenido por rastikerdar bajo licencia OFL-1.1 (3,426 estrellas en GitHub), incorporado mediante curación automática desde GitHub.",
+      "tags": [
+        "arabic",
+        "farsi",
+        "font",
+        "persian",
+        "typeface"
+      ],
+      "formats": [
+        "OTF",
+        "TTF",
+        "WOFF2"
+      ],
+      "license": "OFL-1.1",
+      "licenseNote": "SIL Open Font License 1.1: fuente libre para uso comercial y derivación abierta.",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "compatibility": [
+        "CSS",
+        "Escritorio",
+        "Web"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "vazirmatn",
+        "url": "https://github.com/rastikerdar/vazirmatn",
+        "editor": "rastikerdar",
+        "thanks": "Gracias a rastikerdar por publicar vazirmatn con una licencia abierta (OFL-1.1)."
+      },
+      "preview": {
+        "kind": "type",
+        "label": "Aa",
+        "family": "sans",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/rastikerdar/vazirmatn",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/rastikerdar/vazirmatn"
+      }
+    },
+    {
+      "id": "design-react-svg-credit-card-payment-icons",
+      "title": "react-svg-credit-card-payment-icons",
+      "category": "design",
+      "origin": "external",
+      "author": "marco.oliveira",
+      "summary": "React components library with 6 styles, 120 icons, TypeScript support, and a variety of types and formats for easy integration into React applications.",
+      "description": "React components library with 6 styles, 120 icons, TypeScript support, and a variety of types and formats for easy integration into React applications. Proyecto de código abierto mantenido por marco.oliveira bajo licencia MIT (173,088 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "paypal",
+        "svg",
+        "paymenticons",
+        "mastercard",
+        "credit-card",
+        "icons"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "react-svg-credit-card-payment-icons",
+        "url": "https://www.npmjs.com/package/react-svg-credit-card-payment-icons",
+        "editor": "marco.oliveira",
+        "thanks": "Gracias a marco.oliveira por publicar react-svg-credit-card-payment-icons con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "grid",
+        "label": "RS",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/marcovoliveira/svg-credit-card-payment-icons",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/marcovoliveira/svg-credit-card-payment-icons"
+      }
+    },
+    {
+      "id": "audio-arraypress-waveform-player",
+      "title": "@arraypress/waveform-player",
+      "category": "audio",
+      "origin": "external",
+      "author": "arraypress",
+      "summary": "Lightweight, customizable audio player with waveform visualization.",
+      "description": "Lightweight, customizable audio player with waveform visualization. Proyecto de código abierto mantenido por arraypress bajo licencia MIT (128,745 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "audio",
+        "player",
+        "waveform",
+        "visualization",
+        "music",
+        "sound"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@arraypress/waveform-player",
+        "url": "https://www.npmjs.com/package/@arraypress/waveform-player",
+        "editor": "arraypress",
+        "thanks": "Gracias a arraypress por publicar @arraypress/waveform-player con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "wave",
+        "label": "WP",
+        "palette": [
+          "#1a1210",
+          "#f6efe6",
+          "#c4472c"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/waveformplayer/waveform-player",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/waveformplayer/waveform-player"
+      }
+    },
+    {
+      "id": "ext-lingua-franca",
+      "title": "Lingua Franca",
+      "category": "extensions",
+      "origin": "external",
+      "author": "lf-lang",
+      "summary": "Lingua Franca for Visual Studio Code. Provides lints, code completion and navigation, interactive diagrams, and more.",
+      "description": "Lingua Franca for Visual Studio Code. Provides lints, code completion and navigation, interactive diagrams, and more. Proyecto de código abierto mantenido por lf-lang bajo licencia BSD-2-Clause (290,104 descargas en Open VSX), incorporado mediante curación automática desde Open VSX.",
+      "tags": [
+        "concurrency",
+        "coordination",
+        "diagrams",
+        "lflang",
+        "lingua franca",
+        "polyglot"
+      ],
+      "formats": [
+        "VSIX",
+        "Open VSX"
+      ],
+      "license": "BSD-2-Clause",
+      "licenseNote": "BSD 2-Clause: redistribución permitida conservando copyright y licencia.",
+      "platforms": [
+        "VS Code",
+        "VSCodium"
+      ],
+      "compatibility": [
+        "Editor de código",
+        "Open VSX"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "Lingua Franca",
+        "url": "https://open-vsx.org/extension/lf-lang/vscode-lingua-franca",
+        "editor": "lf-lang",
+        "thanks": "Gracias a lf-lang por publicar Lingua Franca con una licencia abierta (BSD-2-Clause)."
+      },
+      "preview": {
+        "kind": "icons",
+        "label": "LF",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/lf-lang/vscode-lingua-franca",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/lf-lang/vscode-lingua-franca"
+      }
+    },
+    {
+      "id": "ext-ayu",
+      "title": "Ayu",
+      "category": "extensions",
+      "origin": "external",
+      "author": "teabyii",
+      "summary": "A simple theme with bright colors and comes in three versions — dark, light and mirage for all day long comfortable work.",
+      "description": "A simple theme with bright colors and comes in three versions — dark, light and mirage for all day long comfortable work. Proyecto de código abierto mantenido por teabyii bajo licencia MIT (287,868 descargas en Open VSX), incorporado mediante curación automática desde Open VSX.",
+      "tags": [
+        "ayu",
+        "color-theme",
+        "icon-theme",
+        "theme"
+      ],
+      "formats": [
+        "VSIX",
+        "Open VSX"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "VS Code",
+        "VSCodium"
+      ],
+      "compatibility": [
+        "Editor de código",
+        "Open VSX"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "Ayu",
+        "url": "https://open-vsx.org/extension/teabyii/ayu",
+        "editor": "teabyii",
+        "thanks": "Gracias a teabyii por publicar Ayu con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "icons",
+        "label": "AY",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/ayu-theme/vscode-ayu",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/ayu-theme/vscode-ayu"
+      }
+    },
+    {
+      "id": "ext-dotrush",
+      "title": "DotRush",
+      "category": "extensions",
+      "origin": "external",
+      "author": "nromanov",
+      "summary": "Lightweight C# development environment for Visual Studio Code.",
+      "description": "Lightweight C# development environment for Visual Studio Code. Proyecto de código abierto mantenido por nromanov bajo licencia MIT (277,570 descargas en Open VSX), incorporado mediante curación automática desde Open VSX.",
+      "tags": [
+        ".net",
+        "c#",
+        "color-theme",
+        "csharp",
+        "debuggers",
+        "dotnet"
+      ],
+      "formats": [
+        "VSIX",
+        "Open VSX"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "VS Code",
+        "VSCodium"
+      ],
+      "compatibility": [
+        "Editor de código",
+        "Open VSX"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "DotRush",
+        "url": "https://open-vsx.org/extension/nromanov/dotrush",
+        "editor": "nromanov",
+        "thanks": "Gracias a nromanov por publicar DotRush con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "icons",
+        "label": "DO",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/janeysprings/dotrush",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/janeysprings/dotrush"
+      }
+    },
+    {
+      "id": "ext-rumdl-markdown-linter",
+      "title": "rumdl - Markdown Linter",
+      "category": "extensions",
+      "origin": "external",
+      "author": "rvben",
+      "summary": "Fast Rust-based Markdown linter with real-time diagnostics and auto-fixes.",
+      "description": "Fast Rust-based Markdown linter with real-time diagnostics and auto-fixes. Proyecto de código abierto mantenido por rvben bajo licencia MIT (221,825 descargas en Open VSX), incorporado mediante curación automática desde Open VSX.",
+      "tags": [
+        "auto-fix",
+        "chatagent",
+        "diagnostics",
+        "fast",
+        "instructions",
+        "keybindings"
+      ],
+      "formats": [
+        "VSIX",
+        "Open VSX"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "VS Code",
+        "VSCodium"
+      ],
+      "compatibility": [
+        "Editor de código",
+        "Open VSX"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "rumdl - Markdown Linter",
+        "url": "https://open-vsx.org/extension/rvben/rumdl",
+        "editor": "rvben",
+        "thanks": "Gracias a rvben por publicar rumdl - Markdown Linter con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "icons",
+        "label": "RM",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/rvben/rumdl-vscode",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/rvben/rumdl-vscode"
+      }
+    },
+    {
+      "id": "ext-markdown-inline-preview",
+      "title": "Markdown Inline Preview",
+      "category": "extensions",
+      "origin": "external",
+      "author": "markdown-inline-preview",
+      "summary": "Notion-like Markdown editing for Cursor / VSCode — inline decorations, slash commands, smart navigation.",
+      "description": "Notion-like Markdown editing for Cursor / VSCode — inline decorations, slash commands, smart navigation. Proyecto de código abierto mantenido por markdown-inline-preview bajo licencia MIT (205,742 descargas en Open VSX), incorporado mediante curación automática desde Open VSX.",
+      "tags": [
+        "checkbox",
+        "keybindings",
+        "markdown",
+        "md",
+        "notion",
+        "obsidian"
+      ],
+      "formats": [
+        "VSIX",
+        "Open VSX"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "VS Code",
+        "VSCodium"
+      ],
+      "compatibility": [
+        "Editor de código",
+        "Open VSX"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "Markdown Inline Preview",
+        "url": "https://open-vsx.org/extension/markdown-inline-preview/markdown-inline-preview",
+        "editor": "markdown-inline-preview",
+        "thanks": "Gracias a markdown-inline-preview por publicar Markdown Inline Preview con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "icons",
+        "label": "MI",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/kkaiki/markdown-inline-preview",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/kkaiki/markdown-inline-preview"
+      }
+    },
+    {
+      "id": "ext-vscode-great-icons",
+      "title": "VSCode Great Icons",
+      "category": "extensions",
+      "origin": "external",
+      "author": "emmanuelbeziat",
+      "summary": "A big pack of icons (200+) for your files.",
+      "description": "A big pack of icons (200+) for your files. Proyecto de código abierto mantenido por emmanuelbeziat bajo licencia MIT (174,910 descargas en Open VSX), incorporado mediante curación automática desde Open VSX.",
+      "tags": [
+        "customization",
+        "icon-theme",
+        "icons",
+        "theme"
+      ],
+      "formats": [
+        "VSIX",
+        "Open VSX"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "VS Code",
+        "VSCodium"
+      ],
+      "compatibility": [
+        "Editor de código",
+        "Open VSX"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "VSCode Great Icons",
+        "url": "https://open-vsx.org/extension/emmanuelbeziat/vscode-great-icons",
+        "editor": "emmanuelbeziat",
+        "thanks": "Gracias a emmanuelbeziat por publicar VSCode Great Icons con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "icons",
+        "label": "VG",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/emmanuelbeziat/vscode-great-icons",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/emmanuelbeziat/vscode-great-icons"
+      }
+    },
+    {
+      "id": "font-csstools-postcss-font-format-keywords",
+      "title": "@csstools/postcss-font-format-keywords",
+      "category": "fonts",
+      "origin": "external",
+      "author": "romainmenke",
+      "summary": "Use unquoted format on @font-face CSS definitions.",
+      "description": "Use unquoted format on @font-face CSS definitions. Proyecto de código abierto mantenido por romainmenke bajo licencia MIT (7,739,912 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "css",
+        "embedded-opentype",
+        "font",
+        "font-format-keywords",
+        "format",
+        "opentype"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@csstools/postcss-font-format-keywords",
+        "url": "https://www.npmjs.com/package/@csstools/postcss-font-format-keywords",
+        "editor": "romainmenke",
+        "thanks": "Gracias a romainmenke por publicar @csstools/postcss-font-format-keywords con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "type",
+        "label": "Aa",
+        "family": "sans",
+        "palette": [
+          "#0b0b0c",
+          "#f4f1e9",
+          "#c8ff3d"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/csstools/postcss-plugins",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/csstools/postcss-plugins"
+      }
+    },
+    {
+      "id": "color-rc-component-color-picker",
+      "title": "@rc-component/color-picker",
+      "category": "color",
+      "origin": "external",
+      "author": "zombiej",
+      "summary": "React Color Picker.",
+      "description": "React Color Picker. Proyecto de código abierto mantenido por zombiej bajo licencia MIT (4,792,873 descargas semanales en npm), incorporado mediante curación automática desde npm.",
+      "tags": [
+        "react",
+        "react-component",
+        "react-mentions",
+        "color-picker"
+      ],
+      "formats": [
+        "JS",
+        "npm"
+      ],
+      "license": "MIT",
+      "licenseNote": "MIT: uso, modificación y redistribución conservando el aviso de copyright y la licencia.",
+      "platforms": [
+        "Web",
+        "Node.js"
+      ],
+      "compatibility": [
+        "Navegador",
+        "Node.js"
+      ],
+      "cost": "none",
+      "account": "none",
+      "source": {
+        "site": "@rc-component/color-picker",
+        "url": "https://www.npmjs.com/package/@rc-component/color-picker",
+        "editor": "zombiej",
+        "thanks": "Gracias a zombiej por publicar @rc-component/color-picker con una licencia abierta (MIT)."
+      },
+      "preview": {
+        "kind": "swatch",
+        "label": "CP",
+        "palette": [
+          "#11161c",
+          "#eef2f4",
+          "#3c6e8f"
+        ]
+      },
+      "updated": "2027-01-02",
+      "verified": "2027-01-02",
+      "repo": "https://github.com/react-component/color-picker",
+      "media": {
+        "poster": "https://opengraph.githubassets.com/1/react-component/color-picker"
       }
     }
   ]
